@@ -1,0 +1,1512 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-vbnet-mars-2004/----de-uitvoeringsthreads.html">
+      
+      
+        <link rel="prev" href="toegang-tot-de-databases.html">
+      
+      
+        <link rel="next" href="programmeren-tcp-ip.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>8. De uitvoeringsthreads - Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#8-de-uitvoeringsthreads" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden" class="md-header__button md-logo" aria-label="Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              8.     De uitvoeringsthreads
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-vbnet-mars-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden" class="md-nav__button md-logo" aria-label="Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Inleiding tot de programmeertaal VB.NET aan de hand van voorbeelden
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-vbnet-mars-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welkom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="inleiding.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-basis-van-de-taal-vbnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De basis van de taal VB.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="klassen-structuren-interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Klassen, structuren, interfaces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="veelgebruikte-klassen-van-net.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Veelgebruikte klassen van .NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="grafische-interfaces-met-vbnet-en-vsnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Grafische interfaces met VB.NET en VS.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gebeurtenissen-beheren.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Gebeurtenissen beheren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="toegang-tot-de-databases.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Toegang tot de databases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.     De uitvoeringsthreads
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="----de-uitvoeringsthreads.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.     De uitvoeringsthreads
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#81-inleiding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1. Inleiding
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#82-aanmaken-van-uitvoeringsthreads" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2. Aanmaken van uitvoeringsthreads
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#83-het-belang-van-threads" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3. Het belang van threads
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#84-toegang-tot-gedeelde-bronnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4. Toegang tot gedeelde bronnen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#85-exclusieve-toegang-tot-een-gedeelde-hulpbron" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.5. Exclusieve toegang tot een gedeelde hulpbron
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#86-synchronisatie-op-basis-van-gebeurtenissen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.6. Synchronisatie op basis van gebeurtenissen
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="programmeren-tcp-ip.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Programmeren TCP-IP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="webservices.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Webservices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wordt-vervolgd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Wordt vervolgd…
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="8-de-uitvoeringsthreads">8. <span style="color: #365f91">De uitvoeringsthreads</span></h1>
+<h2 id="81-inleiding">8.1. <span style="color: #4f81bd">Inleiding</span></h2>
+<p>Wanneer een applicatie wordt gestart, wordt deze uitgevoerd in een uitvoeringsstroom die een <strong>thread</strong> wordt genoemd. De klasse .NET die een <em>thread</em> modelleert, is de klasse <em>System.Threading.Thread</em> en heeft de volgende definitie:</p>
+<p><img src="images/100000000000022B0000009C8D3F3E58.png" width="555" height="156" style="width:14.683cm;height:4.128cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022B0000009C8D3F3E58.png" /></p>
+<p>We zullen slechts enkele eigenschappen en methoden van deze klasse gebruiken:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>CurrentThread - propriété statique
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft de thread die momenteel wordt uitgevoerd</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Name - propriété d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">naam van de thread</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>isAlive - propriété d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft aan of de thread actief is (true) of niet (false)</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Start - méthode d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">start de uitvoering van een thread</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Abort - méthode d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">stopt de uitvoering van een thread definitief</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Sleep(n) - méthode statique
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">stopt de uitvoering van een thread gedurende n milliseconden</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Suspend() - méthode d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">schort de uitvoering van een thread tijdelijk op</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Resume() - méthode d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">hervat de uitvoering van een onderbroken thread</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Join() - méthode d&#39;objet
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">blokkerende bewerking – wacht tot de thread is voltooid om door te gaan naar de volgende instructie</div></td></tr></table>
+
+<p>Laten we eens kijken naar een eerste toepassing die het bestaan van een hoofduitvoeringsthread laat zien, namelijk degene waarin de functie <em>Main</em> van een klasse wordt uitgevoerd:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; gebruik van threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Module</span> thread1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> Main()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; huidige thread initialiseren</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> main <span style="color:#0000ff">As</span> Thread = Thread.CurrentThread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; weergave</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Thread courant : &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; de naam wordt gewijzigd</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        main.Name = &quot;main&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; controle</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Thread courant : &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; oneindige lus</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">While</span> <span style="color:#0000ff">True</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; weergave</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Out.WriteLine((main.Name + &quot; : &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; tijdelijke stop</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">While</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Module</span></span></span>
+</code></pre></div>
+
+<p>De schermresultaten:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>dos&gt;thread1
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>Thread courant :
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>Thread courant : main
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>main : 06:13:55
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>main : 06:13:56
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>main : 06:13:57
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>main : 06:13:58
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>main : 06:13:59
+</code></pre></div>
+<p>Het voorgaande voorbeeld illustreert de volgende punten:</p>
+<ul>
+  <li>de functie <i>Main </i>wordt correct uitgevoerd in een thread
+  </li>
+  <li>men heeft toegang tot de kenmerken van deze thread via <i>Thread.CurrentThread</i>
+  </li>
+  <li>de rol van de methode <i>Sleep</i>. Hier gaat de thread die <i>Main</i> uitvoert regelmatig 1 seconde in slaapstand tussen twee weergaven.
+  </li>
+</ul>
+
+<h2 id="82-aanmaken-van-uitvoeringsthreads">8.2. <span style="color: #4f81bd">Aanmaken van uitvoeringsthreads</span></h2>
+<p>Er zijn toepassingen mogelijk waarbij stukken code „gelijktijdig“ in verschillende uitvoeringsthreads worden uitgevoerd. Wanneer men zegt dat thread&#x27;en gelijktijdig worden uitgevoerd, is dat vaak een verkeerde benaming. Als de machine slechts één processor heeft, zoals nog vaak het geval is, delen de thread&#x27;en deze processor: ze beschikken er om de beurt gedurende een kort moment (enkele milliseconden) over. Dit wekt de illusie van parallelle uitvoering. De tijd die aan een <em>thread</em> wordt toegewezen, hangt af van verschillende factoren, waaronder de prioriteit ervan, die een standaardwaarde heeft maar ook programmatisch kan worden ingesteld. Wanneer een <em>thread</em> de processor tot zijn beschikking heeft, gebruikt hij deze normaal gesproken gedurende de volledige tijd die hem is toegewezen. Hij kan deze echter ook vroegtijdig vrijgeven:</p>
+<ul>
+  <li>door te wachten op een gebeurtenis (<i>wait, join, suspend</i>)
+  </li>
+  <li>door gedurende een bepaalde tijd in slaapstand te gaan (<i>sleep</i>)
+  </li>
+</ul>
+
+<ol>
+  <li>Een <b>thread T </b>wordt eerst aangemaakt door de constructor 
+  </li>
+</ol>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Public Sub New(ByVal start As ThreadStart)
+</code></pre></div>
+<p><em>ThreadStart</em> is van het type delegate en definieert het prototype van een functie zonder parameters:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Public Delegate Sub ThreadStart()
+</code></pre></div>
+<p>Een klassieke constructie ziet er als volgt uit:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kd">dim</span><span class="w"> </span><span class="nv">T</span><span class="w"> </span><span class="n">as</span><span class="w"> </span><span class="n">Thread</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">Thread</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">ThreadStart</span><span class="p">(</span><span class="n">run</span><span class="p">))</span><span class="err">;</span>
+</code></pre></div>
+<p>De functie <em>run, die</em> als parameter wordt doorgegeven, wordt uitgevoerd bij het starten van de thread.</p>
+<ol>
+  <li>De uitvoering van thread T wordt gestart door <b>T.Start()</b>: de functie [run] die aan de constructor van T wordt doorgegeven, wordt vervolgens door de thread T uitgevoerd. Het programma dat de instructie <i>T.start()</i> uitvoert, wacht niet tot de taak T is voltooid: het gaat onmiddellijk verder met de volgende instructie. Er zijn dan twee taken die parallel worden uitgevoerd. Deze moeten vaak met elkaar kunnen communiceren om te weten hoe ver het gezamenlijke werk is gevorderd. Dit is het probleem van de synchronisatie van threads.
+  </li>
+</ol>
+
+<ol>
+  <li>Eenmaal gestart, wordt de thread autonoom uitgevoerd. Deze stopt wanneer de functie <i>start </i>die hij uitvoert, zijn werk heeft voltooid.
+  </li>
+</ol>
+
+<ol>
+  <li>Er kunnen bepaalde signalen naar taak T worden gestuurd:
+    <ol>
+      <li><b>T.Suspend() </b>geeft aan dat hij tijdelijk moet stoppen
+      </li>
+      <li><b>T.Resume() </b>geeft aan dat de taak zijn werk moet hervatten
+      </li>
+      <li><b>T.Abort() </b>geeft aan dat de taak definitief moet stoppen
+      </li>
+    </ol>
+  </li>
+</ol>
+
+<ol>
+  <li>Je kunt ook wachten tot de taak is voltooid met <b>T.join()</b>. Dit is een blokkerende instructie: het programma dat deze uitvoert, wordt geblokkeerd totdat taak T zijn werk heeft voltooid. Dit is een manier om te synchroniseren.
+  </li>
+</ol>
+
+<p>Laten we het volgende programma eens bekijken:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Module</span> thread2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> Main()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; huidige thread initialiseren</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> main <span style="color:#0000ff">As</span> Thread = Thread.CurrentThread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; de thread een naam toekennen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        main.Name = &quot;main&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; uitvoeringsthreads aanmaken</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> tâches(4) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> tâches.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; de thread i wordt aangemaakt</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> affiche))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; de naam van de thread wordt vastgelegd</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i).Name = &quot;tache_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; de thread i wordt gestart</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; einde van de hoofdfunctie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;fin du thread &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> affiche()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; weergave van het begin van de uitvoering</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Début d&#x27;exécution de la méthode affiche dans le Thread &quot; + Thread.CurrentThread.Name + &quot; : &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; 1 seconde in slaapstand</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; weergave einde uitvoering</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Fin d&#x27;exécution de la méthode affiche dans le Thread &quot; + Thread.CurrentThread.Name + &quot; : &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Module</span></span></span>
+</code></pre></div>
+
+<p>De hoofdthread, die de functie <em>Main</em> uitvoert, maakt 5 andere threads aan die de statische methode <em>affiche</em> moeten uitvoeren. De resultaten zijn als volgt:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>dos&gt;thread2
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>fin du thread main
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:27:53
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:27:53
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:27:53
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:27:53
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:27:53
+<a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:27:54
+<a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:27:54
+<a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:27:54
+<a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:27:54
+<a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:27:54
+</code></pre></div>
+<p>Deze resultaten zijn zeer leerzaam:</p>
+<ul>
+  <li>allereerst zien we dat het starten van een thread geen blokkering veroorzaakt. De methode <i>Main </i>heeft de uitvoering van 5 threads parallel gestart en was zelf al klaar voordat de threads klaar waren. De bewerking
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>             &#39; de thread i wordt gestart
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>            tâches(i).Start()
+</code></pre></div>
+<p>start de uitvoering van de thread <em>tâches[i]</em>, maar zodra dit is gebeurd, gaat de uitvoering onmiddellijk verder met de volgende instructie, zonder te wachten tot de thread is voltooid.</p>
+<ul>
+  <li>Alle aangemaakte threads moeten de methode <i>affiche</i> uitvoeren. De uitvoervolgorde is onvoorspelbaar. Ook al lijkt de uitvoervolgorde in het voorbeeld de volgorde van de uitvoerverzoeken te volgen, hieruit kunnen geen algemene conclusies worden getrokken. Het besturingssysteem beschikt hier over 6 threads en één processor. Het verdeelt de processor over deze 6 threads volgens zijn eigen regels.
+  </li>
+  <li>In de resultaten zien we een gevolg van de methode <i>Sleep</i>. In het voorbeeld is het thread 0 die als eerste de methode <i>affiche</i> uitvoert. Het bericht dat de uitvoering begint, wordt weergegeven, waarna de methode <i>Sleep</i> wordt uitgevoerd, die de thread gedurende 1 seconde opschort. De thread verliest dan de processor, die daardoor beschikbaar komt voor een andere thread. Het voorbeeld laat zien dat thread 1 de processor krijgt. Thread 1 volgt hetzelfde traject, net als de andere threads. Wanneer de slaapperiode van 1 seconde van thread 0 is verstreken, kan de uitvoering ervan worden hervat. Het systeem wijst de processor aan deze thread toe en deze kan de uitvoering van de methode <i>affiche</i> voltooien.
+  </li>
+</ul>
+
+<p>Laten we ons programma aanpassen om de methode <em>Main</em> af te ronden met de instructies:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>         &#39; einde van de hand
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>        Console.Out.WriteLine((&quot;fin du thread &quot; + main.Name))
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>        Environment.Exit(0)
+</code></pre></div>
+<p>De uitvoer van het nieuwe programma is:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>fin du thread main
+</code></pre></div>
+<p>De threads die door de functie <em>Main</em> zijn aangemaakt, worden niet uitgevoerd. Dit is de instructie</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>        Environment.Exit(0)
+</code></pre></div>
+<p>die hiervoor zorgt: deze verwijdert alle threads van de applicatie en niet alleen de thread <em>Main</em>. De oplossing voor dit probleem is dat de methode <em>Main</em> wacht tot de door haar aangemaakte threads zijn voltooid, voordat ze zelf wordt beëindigd. Dit kan worden gedaan met de methode <em>Join</em> van de klasse <em>Thread</em>:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">         &#x27; wachten op het einde van de uitvoering van alle threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> tâches.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; wachten op het einde van de uitvoering van thread i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tâches(i).Join()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i        &#x27;for</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         &#x27; einde van de hoofdprocedure</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;fin du thread &quot; + main.Name))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Environment.Exit(0)</span></span>
+</code></pre></div>
+
+<p>Dit levert dan de volgende resultaten op:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:34:48
+<a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:34:48
+<a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:34:48
+<a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:34:48
+<a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>Début d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:34:48
+<a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_2 : 05:34:50
+<a id="__codelineno-18-7" name="__codelineno-18-7" href="#__codelineno-18-7"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_1 : 05:34:50
+<a id="__codelineno-18-8" name="__codelineno-18-8" href="#__codelineno-18-8"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_3 : 05:34:50
+<a id="__codelineno-18-9" name="__codelineno-18-9" href="#__codelineno-18-9"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_0 : 05:34:50
+<a id="__codelineno-18-10" name="__codelineno-18-10" href="#__codelineno-18-10"></a>Fin d&#39;exécution de la méthode affiche dans le Thread tache_4 : 05:34:50
+<a id="__codelineno-18-11" name="__codelineno-18-11" href="#__codelineno-18-11"></a>fin du thread main
+</code></pre></div>
+<h2 id="83-het-belang-van-threads">8.3. <span style="color: #4f81bd">Het belang van threads</span></h2>
+<p>Nu we hebben aangetoond dat er standaard één thread bestaat – namelijk degene die de methode <em>Main</em> uitvoert – en nu we weten hoe we andere threads kunnen aanmaken, gaan we even stilstaan bij het nut van threads voor ons en bij de reden waarom we ze hier behandelen. Er is een soort applicaties die zich goed lenen voor het gebruik van threads, namelijk client-server-applicaties op het internet. In zo’n toepassing beantwoordt een server op een machine S1 verzoeken van clients op externe machines C1, C2, …, Cn.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003C300000142887AC200.png" width="482" height="161" style="display:inline-block; margin:4px;width:12.741cm;height:4.26cm;" class="odt-zoomable" data-zoom-src="images/10000000000003C300000142887AC200.png" /></td></tr></table>
+
+<p>We maken dagelijks gebruik van internettoepassingen die aan dit schema voldoen: webservices, e-mail, het raadplegen van forums, bestandsoverdracht... In het bovenstaande schema moet de server S1 de clients Ci gelijktijdig bedienen. Als we het voorbeeld nemen van een server FTP (File Transfer Protocol) die bestanden aan zijn clients levert, weten we dat een bestandsoverdracht soms meerdere uren kan duren. Het is natuurlijk uitgesloten dat één client de server zo lang in zijn eentje monopoliseert. Wat gewoonlijk gebeurt, is dat de server evenveel uitvoeringsthreads aanmaakt als er clients zijn. Elke thread is dan verantwoordelijk voor een specifieke client. Aangezien de processor cyclisch wordt verdeeld over alle actieve threads van de machine, besteedt de server een beetje tijd aan elke client, waardoor de gelijktijdigheid van de dienstverlening wordt gewaarborgd.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003F0000002123A8BF4BB.png" width="504" height="265" style="display:inline-block; margin:4px;width:13.335cm;height:7.011cm;" class="odt-zoomable" data-zoom-src="images/10000000000003F0000002123A8BF4BB.png" /></td></tr></table>
+
+<h2 id="84-toegang-tot-gedeelde-bronnen">8.4. <span style="color: #4f81bd">Toegang tot gedeelde bronnen</span></h2>
+<p>In het hierboven genoemde client-servervoorbeeld bedient elke thread een client grotendeels onafhankelijk. Toch kan het voorkomen dat de threads moeten samenwerken om de door hun client gevraagde dienst te verlenen, met name bij de toegang tot gedeelde bronnen. Het bovenstaande schema doet denken aan de loketten van een grote overheidsinstantie, bijvoorbeeld een postkantoor, waar bij elk loket een medewerker een klant bedient. Stel dat deze medewerkers af en toe kopieën moeten maken van documenten die hun klanten meebrengen en dat er slechts één kopieermachine is. Twee medewerkers kunnen de kopieermachine niet tegelijkertijd gebruiken. Als medewerker i merkt dat de kopieermachine door medewerker j wordt gebruikt, moet hij wachten. Deze situatie wordt ‘toegang tot een gedeelde hulpbron’ genoemd en is in de informatica vrij lastig te beheren. Laten we het volgende voorbeeld nemen:</p>
+<ul>
+  <li>een applicatie genereert n threads, waarbij n als parameter wordt doorgegeven
+  </li>
+  <li>de gedeelde hulpbron is een teller die door elke gegenereerde thread moet worden verhoogd
+  </li>
+  <li>Aan het einde van de toepassing wordt de waarde van de teller weergegeven. We zouden dus n moeten vinden.
+  </li>
+</ul>
+
+<p>Het programma ziet er als volgt uit:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; gebruik van threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> thread3</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; klassevariabelen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> cptrThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overloads</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main(<span style="color:#0000ff">ByVal</span> args() <span style="color:#0000ff">As</span> [String])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; gebruiksaanwijzing</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> syntaxe <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span> = &quot;pg nbThreads&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> nbMaxThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 100</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; controle van het aantal argumenten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">If</span> args.Length &lt;&gt; 1 <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; fout</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Error.WriteLine(syntaxe)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; afsluiten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Environment.Exit(1)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; controle van de kwaliteit van het argument</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> nbThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            nbThreads = <span style="color:#0000ff">Integer</span>.Parse(args(0))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">If</span> nbThreads &lt; 1 <span style="color:#0000ff">Or</span> nbThreads &gt; nbMaxThreads <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">Throw</span> <span style="color:#0000ff">New</span> Exception</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Catch</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; fout</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Error.WriteLine(&quot;Nombre de threads incorrect (entre 1 et &quot; &amp; nbMaxThreads &amp; &quot;)&quot;)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; einde</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Environment.Exit(2)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; aanmaken en genereren van threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> threads(nbThreads - 1) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; aanmaken</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> incrémente))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; naamgeving</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Name = &quot;tache_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; starten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; wachten tot de threads zijn voltooid</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Join()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i        <span style="font-weight:bold;color:#ff0000">&#x27; affichage compteur</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Nombre de threads générés : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> incrémente()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; verhoogt de threadteller</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; teller uitlezen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> valeur <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = cptrThreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; opvolging</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; + DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a lu la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; wachten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; teller verhogen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        cptrThreads = valeur + 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; opvolging</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; &amp; DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a écrit la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Class</span></span></span>
+</code></pre></div>
+
+<p>We zullen niet verder ingaan op het gedeelte over het genereren van threads, dat we al hebben behandeld. Laten we ons in plaats daarvan richten op de methode <em>incrémente</em>, die door elke thread wordt gebruikt om de statische teller <em>cptrThreads</em> te verhogen.</p>
+<ol>
+  <li>de teller wordt uitgelezen
+  </li>
+  <li>de thread stopt 1 s. Hij verliest dus de processor
+  </li>
+  <li>de teller wordt verhoogd
+  </li>
+</ol>
+
+<p>Stap 2 is er alleen om de thread te dwingen de processor te verliezen. Deze wordt vervolgens aan een andere thread toegewezen. In de praktijk is er geen garantie dat een thread niet wordt onderbroken tussen het moment waarop hij de teller leest en het moment waarop hij deze met 1 verhoogt. Het risico bestaat dat de processor wordt vrijgegeven tussen het moment waarop de waarde van de teller wordt uitgelezen en het moment waarop de met 1 verhoogde waarde wordt geschreven. De verhogingsbewerking bestaat namelijk uit meerdere elementaire instructies op processorniveau die kunnen worden onderbroken. Stap 2, waarbij de thread één seconde in slaapstand gaat, is er dus alleen om dit risico te systematiseren. De verkregen resultaten zijn als volgt:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>dos&gt;thread3 5
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>A 05:44:34, le thread tache_0 a lu la valeur du compteur : 0
+<a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>A 05:44:34, le thread tache_1 a lu la valeur du compteur : 0
+<a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>A 05:44:34, le thread tache_2 a lu la valeur du compteur : 0
+<a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>A 05:44:34, le thread tache_3 a lu la valeur du compteur : 0
+<a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>A 05:44:34, le thread tache_4 a lu la valeur du compteur : 0
+<a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>A 05:44:35, le thread tache_0 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>A 05:44:35, le thread tache_1 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>A 05:44:35, le thread tache_2 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>A 05:44:35, le thread tache_3 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-11" name="__codelineno-19-11" href="#__codelineno-19-11"></a>A 05:44:35, le thread tache_4 a écrit la valeur du compteur : 1
+<a id="__codelineno-19-12" name="__codelineno-19-12" href="#__codelineno-19-12"></a>Nombre de threads générés : 1
+</code></pre></div>
+<p>Als we deze resultaten bekijken, zien we duidelijk wat er gebeurt:</p>
+<ul>
+  <li>een eerste thread leest de teller af. Hij vindt 0.
+  </li>
+  <li>hij stopt 1 s en geeft de processor dus vrij
+  </li>
+  <li>een tweede thread neemt vervolgens de processor over en leest ook de waarde van de teller. Deze staat nog steeds op 0, aangezien de vorige thread deze nog niet heeft verhoogd. Ook deze stopt 1 s.
+  </li>
+  <li>In 1 seconde hebben alle 5 threads de tijd gehad om langs te komen en allemaal de waarde 0 te lezen.
+  </li>
+  <li>Wanneer ze een voor een weer actief worden, zullen ze de waarde 0 die ze hebben gelezen verhogen en de waarde 1 in de teller schrijven, wat door het hoofdprogramma (Main) wordt bevestigd.
+  </li>
+</ul>
+
+<p>Waar komt het probleem vandaan? De tweede thread heeft een verkeerde waarde gelezen omdat de eerste thread was onderbroken voordat hij zijn taak had voltooid, namelijk het bijwerken van de teller in het venster. Dit brengt ons bij het begrip ‘kritieke resource’ en ‘kritieke sectie’ van een programma: </p>
+<ul>
+  <li>een kritieke resource is een resource die slechts door één thread tegelijk kan worden bezet. In dit geval is de kritieke resource de teller. 
+  </li>
+  <li>Een kritieke sectie van een programma is een reeks instructies in de uitvoeringsstroom van een thread waarin deze toegang heeft tot een kritieke resource. Er moet worden gewaarborgd dat deze thread tijdens deze kritieke sectie als enige toegang heeft tot de resource.
+  </li>
+</ul>
+
+<h2 id="85-exclusieve-toegang-tot-een-gedeelde-hulpbron">8.5. <span style="color: #4f81bd">Exclusieve toegang tot een gedeelde hulpbron</span></h2>
+<p>In ons voorbeeld is de kritieke sectie de code tussen het uitlezen van de teller en het schrijven van de nieuwe waarde:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">         &#x27; meteraflezing</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> valeur <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = cptrThreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; in afwachting</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; teller verhogen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        cptrThreads = valeur + 1</span></span>
+</code></pre></div>
+
+<p>Om deze code uit te voeren, moet een thread gegarandeerd als enige actief zijn. De thread mag wel worden onderbroken, maar tijdens die onderbreking mag geen andere thread dezelfde code uitvoeren. Het platform .NET biedt verschillende hulpmiddelen om te zorgen dat kritieke codegedeelten slechts door één thread tegelijk worden uitgevoerd. We gebruiken hiervoor de klasse <strong>Mutex</strong>:</p>
+<p><img src="images/1000000000000227000000D09EE4EEDC.png" width="551" height="208" style="width:14.577cm;height:5.503cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000227000000D09EE4EEDC.png" /></p>
+<p>We gebruiken hier alleen de volgende constructors en methoden:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>public Mutex()
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt een M-synchronisatieobject aan</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>public bool WaitOne()
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">De thread T1 die de bewerking <i>M.WaitOne()</i> uitvoert, vraagt de eigendom van het synchronisatieobject M aan. Als de mutex M door geen enkele thread wordt vastgehouden (wat in het begin het geval is), wordt deze „toegewezen” aan de thread T1 die erom heeft gevraagd. Als even later een thread T2 dezelfde bewerking uitvoert, wordt deze geblokkeerd. Een mutex kan namelijk slechts aan één thread toebehoren. De thread wordt gedeblokkeerd zodra de thread T1 de mutex M vrijgeeft die hij in bezit heeft. Zo kunnen meerdere threads geblokkeerd raken terwijl ze wachten op de mutex M.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>public void
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>ReleaseMutex()
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">De thread T1 die de bewerking <i>M.ReleaseMutex()</i> uitvoert, geeft de bezit van de mutex M.Lorsque op; de thread T1 verliest de processor, waarna het systeem deze kan toewijzen aan een van de threads die op de mutex M wachten. Slechts één thread zal deze op zijn beurt krijgen; de andere threads die op M wachten, blijven geblokkeerd</div></td></tr></table>
+
+<p>Een mutex M regelt de toegang tot een gedeelde bron R. Een thread vraagt de bron R aan via <em>M.WaitOne()</em> en geeft deze terug via <em>M.ReleaseMutex()</em>. Een kritiek gedeelte van de code dat slechts door één thread tegelijk mag worden uitgevoerd, is een gedeelde bron. De uitvoering van de kritieke sectie kan als volgt worden gesynchroniseerd:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>M.WaitOne()
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>&#39; alleen deze thread komt hier binnen
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>&#39; kritieke sectie
+<a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>....
+<a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>M.ReleaseMutex()
+</code></pre></div>
+<p>waarbij M een object <em>Mutex</em> is. Men mag natuurlijk nooit vergeten een <em>Mutex</em> vrij te geven dat niet langer nodig is, zodat een andere thread de kritieke sectie kan betreden; anders zullen de threads die wachten op een nooit vrijgegeven mutex nooit toegang krijgen tot de processor. Bovendien moet een deadlock-situatie (<em>deadlock</em>) worden vermeden, waarbij twee threads op elkaar wachten. Laten we de volgende acties bekijken die elkaar in de tijd opvolgen:</p>
+<ul>
+  <li>een thread T1 verkrijgt de eigendom van een mutex M1 om toegang te krijgen tot een gedeelde bron R1
+  </li>
+  <li>een thread T2 verkrijgt de eigendom van een mutex M2 om toegang te krijgen tot een gedeelde bron R2
+  </li>
+  <li>de thread T1 vraagt de mutex M2 aan. Hij wordt geblokkeerd.
+  </li>
+  <li>De thread T2 vraagt de mutex M1 aan. Hij is geblokkeerd.
+  </li>
+</ul>
+
+<p>Hier wachten de threads T1 en T2 op elkaar. Dit komt voor wanneer threads twee gedeelde bronnen nodig hebben: de bron R1, die wordt beheerd door de mutex M1, en de bron R2, die wordt beheerd door de mutex M2. Een mogelijke oplossing is om beide resources tegelijkertijd aan te vragen met behulp van één enkele mutex M. Dit is echter niet altijd mogelijk, bijvoorbeeld als dit leidt tot een langdurige bezetting van een kostbare resource. Een andere oplossing is dat een thread die M1 bezit en M2 niet kan verkrijgen, vervolgens M1 vrijgeeft om een deadlock te voorkomen. Als we wat we zojuist hebben gezien toepassen op het vorige voorbeeld, ziet onze toepassing er als volgt uit:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; gebruik van threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> thread4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; klassevariabelen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> cptrThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0    <span style="font-weight:bold;color:#ff0000">&#x27; compteur de threads</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> autorisation <span style="color:#0000ff">As</span> Mutex</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overloads</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main(<span style="color:#0000ff">ByVal</span> args() <span style="color:#0000ff">As</span> [String])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; gebruiksaanwijzing</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> syntaxe <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span> = &quot;pg nbThreads&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> nbMaxThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 100</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; controle van het aantal argumenten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">If</span> args.Length &lt;&gt; 1 <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; fout</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Error.WriteLine(syntaxe)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; afsluiten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Environment.Exit(1)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; controle van de kwaliteit van het argument</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> nbThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            nbThreads = <span style="color:#0000ff">Integer</span>.Parse(args(0))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">If</span> nbThreads &lt; 1 <span style="color:#0000ff">Or</span> nbThreads &gt; nbMaxThreads <span style="color:#0000ff">Then</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">Throw</span> <span style="color:#0000ff">New</span> Exception</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">End</span> <span style="color:#0000ff">If</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Catch</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">End</span> <span style="color:#0000ff">Try</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; initialisatie van de toegangsautorisatie tot een kritieke sectie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        autorisation = <span style="color:#0000ff">New</span> Mutex</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; aanmaken en genereren van threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> threads(nbThreads) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; aanmaken</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> incrémente))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; naamgeving</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Name = &quot;tache_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; starten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; wachten tot de threads zijn voltooid</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            threads(i).Join()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; teller weergeven</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;Nombre de threads générés : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> incrémente()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; verhoogt de threadteller</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; toestemming gevraagd om de kritieke sectie te betreden</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        autorisation.WaitOne()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; teller uitlezen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> valeur <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = cptrThreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; opvolging</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; &amp; DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a lu la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; wachten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; teller verhogen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        cptrThreads = valeur + 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; opvolging</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine((&quot;A &quot; &amp; DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot;, le thread &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a écrit la valeur du compteur : &quot; &amp; cptrThreads))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; toegang wordt verleend</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        autorisation.ReleaseMutex()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Class</span></span></span>
+</code></pre></div>
+
+<p>De verkregen resultaten komen overeen met wat verwacht werd:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>dos&gt;thread4 5
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>A 05:51:10, le thread tache_0 a lu la valeur du compteur : 0
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>A 05:51:11, le thread tache_0 a écrit la valeur du compteur : 1
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>A 05:51:11, le thread tache_1 a lu la valeur du compteur : 1
+<a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>A 05:51:12, le thread tache_1 a écrit la valeur du compteur : 2
+<a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a>A 05:51:12, le thread tache_2 a lu la valeur du compteur : 2
+<a id="__codelineno-24-7" name="__codelineno-24-7" href="#__codelineno-24-7"></a>A 05:51:13, le thread tache_2 a écrit la valeur du compteur : 3
+<a id="__codelineno-24-8" name="__codelineno-24-8" href="#__codelineno-24-8"></a>A 05:51:13, le thread tache_3 a lu la valeur du compteur : 3
+<a id="__codelineno-24-9" name="__codelineno-24-9" href="#__codelineno-24-9"></a>A 05:51:14, le thread tache_3 a écrit la valeur du compteur : 4
+<a id="__codelineno-24-10" name="__codelineno-24-10" href="#__codelineno-24-10"></a>A 05:51:14, le thread tache_4 a lu la valeur du compteur : 4
+<a id="__codelineno-24-11" name="__codelineno-24-11" href="#__codelineno-24-11"></a>A 05:51:15, le thread tache_4 a écrit la valeur du compteur : 5
+<a id="__codelineno-24-12" name="__codelineno-24-12" href="#__codelineno-24-12"></a>Nombre de threads générés : 5
+</code></pre></div>
+<h2 id="86-synchronisatie-op-basis-van-gebeurtenissen">8.6. <span style="color: #4f81bd">Synchronisatie op basis van gebeurtenissen</span></h2>
+<p>Laten we eens kijken naar de volgende situatie, die soms ook wel de <strong>producent-consument</strong>-situatie wordt genoemd. </p>
+<ol>
+  <li>We hebben een tabel waarin bepaalde processen gegevens opslaan (de producenten) en andere deze gegevens ophalen (de consumenten). 
+  </li>
+  <li>De producenten zijn onderling gelijk, maar sluiten elkaar uit: er kan slechts één producent tegelijk zijn gegevens in de array plaatsen.
+  </li>
+  <li>De consumenten zijn onderling gelijk maar sluiten elkaar uit: er kan slechts één lezer tegelijk de gegevens uit de tabel lezen.
+  </li>
+  <li>Een consument kan de gegevens uit de tabel pas lezen wanneer een producent er gegevens in heeft geplaatst, en een producent kan pas nieuwe gegevens in de tabel plaatsen wanneer de gegevens die erin staan, zijn verbruikt.
+  </li>
+</ol>
+
+<p>In deze uiteenzetting kunnen we twee gedeelde bronnen onderscheiden:</p>
+<ol>
+    <ol>
+      <li>de tabel die kan worden bewerkt
+      </li>
+      <li>de tabel voor lezen
+      </li>
+    </ol>
+</ol>
+
+<p>De toegang tot deze twee gedeelde bronnen kan worden geregeld door middel van mutexen, zoals eerder besproken, één voor elke bron. Zodra een consument de tabel in leesmodus heeft verkregen, moet hij controleren of er daadwerkelijk gegevens in staan. Hiervoor wordt een gebeurtenis gebruikt om hem hiervan op de hoogte te stellen. Evenzo moet een producent die de tabel in schrijfmodus heeft verkregen, wachten tot een consument deze heeft leeggemaakt. Ook hier wordt weer een gebeurtenis gebruikt.</p>
+<p>De gebruikte gebeurtenissen maken deel uit van de klasse <em>AutoResetEvent</em>:</p>
+<p><img src="images/1000000000000224000000DCE09F5CC4.png" width="548" height="220" style="width:14.497cm;height:5.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000224000000DCE09F5CC4.png" /></p>
+<p>Dit type gebeurtenis is vergelijkbaar met een booleaanse waarde, maar voorkomt actieve of semi-actieve wachttijden. Als het schrijfrecht dus wordt gecontroleerd door een booleaanse waarde <em>peutEcrire</em>, zal een producent vóór het schrijven een code uitvoeren zoals:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>while(peutEcrire==false)        &#39; attente active
+</code></pre></div>
+<p>of</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>while(peutEcrire==false) &#39; attente semi-active
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>    Thread.Sleep(100)                &#39; attente de 100ms
+<a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>end while
+</code></pre></div>
+<p>Bij de eerste methode belast de thread de processor onnodig. Bij de tweede methode controleert de thread elke 100 ms de status van de booleaanse variabele <em>peutEcrire</em>. Met de klasse <em>AutoResetEvent</em> kan dit nog verder worden verbeterd: de thread vraagt om gewekt te worden zodra de gebeurtenis waarop hij wacht, heeft plaatsgevonden:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>AutoEvent peutEcrire=new AutoResetEvent(false)        &#39; peutEcrire=false;
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>....
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>peutEcrire.WaitOne() &#39; le thread attend que l&#39;évt peutEcrire passe à vrai
+</code></pre></div>
+<p>De bewerking </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>AutoEvent peutEcrire=new AutoResetEvent(false)        &#39; peutEcrire=false;
+</code></pre></div>
+<p>initialiseert de booleaanse variabele <em>peutEcrire</em> tot <em>false</em>. De bewerking</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>peutEcrire.WaitOne() &#39; le thread attend que l&#39;évt peutEcrire passe à vrai
+</code></pre></div>
+<p>wordt uitgevoerd door een thread en zorgt ervoor dat deze doorloopt als de booleaanse waarde <em>peutEcrire</em> waar is, of anders wordt geblokkeerd totdat deze waar wordt. Een andere thread zal deze op waar zetten via de bewerking  <em>peutEcrire.Set()</em> of op onwaar via de bewerking <em>peutEcrire.Reset()</em>.</p>
+<p>Het producent-consumentprogramma is als volgt:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; gebruik van lees- en schrijfthreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; illustreert het gelijktijdige gebruik van gedeelde bronnen en synchronisatie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27; gebruik van threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Threading</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> lececr</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; klassevariabelen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> data(5) <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>    <span style="font-weight:bold;color:#ff0000">&#x27; ressource partagée entre threads lecteur et threads écrivain</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> lecteur <span style="color:#0000ff">As</span> Mutex    <span style="font-weight:bold;color:#ff0000">&#x27; variable de synchronisation pour lire le tableau</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> écrivain <span style="color:#0000ff">As</span> Mutex    <span style="font-weight:bold;color:#ff0000">&#x27; variable de synchronisation pour écrire dans le tableau</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> objRandom <span style="color:#0000ff">As</span> <span style="color:#0000ff">New</span> Random(DateTime.Now.Second)    <span style="font-weight:bold;color:#ff0000">&#x27; un générateur de nombres aléatoires</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> peutLire <span style="color:#0000ff">As</span> AutoResetEvent    <span style="font-weight:bold;color:#ff0000">&#x27; signale qu&#x27;on peut lire le contenu de data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Shared</span> peutEcrire <span style="color:#0000ff">As</span> AutoResetEvent</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main(<span style="color:#0000ff">ByVal</span> args() <span style="color:#0000ff">As</span> [String])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het aantal te genereren threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Const</span> nbThreads <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span> = 3</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; initialisatie van vlaggen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire = <span style="color:#0000ff">New</span> AutoResetEvent(<span style="color:#0000ff">False</span>)        <span style="font-weight:bold;color:#ff0000">&#x27; on ne peut pas encore lire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire = <span style="color:#0000ff">New</span> AutoResetEvent(<span style="color:#0000ff">True</span>)        <span style="font-weight:bold;color:#ff0000">&#x27; on peut déjà écrire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; initialisatie van synchronisatievariabelen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        lecteur = <span style="color:#0000ff">New</span> Mutex         <span style="font-weight:bold;color:#ff0000">&#x27; synchronise les lecteurs</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        écrivain = <span style="color:#0000ff">New</span> Mutex         <span style="font-weight:bold;color:#ff0000">&#x27; synchronise les écrivains</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; aanmaken van lezer-threads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> lecteurs(nbThreads) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; aanmaken</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            lecteurs(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> lire))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            lecteurs(i).Name = &quot;lecteur_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; starten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            lecteurs(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; aanmaken van schrijfthreads</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> écrivains(nbThreads) <span style="color:#0000ff">As</span> Thread</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> nbThreads - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; aanmaken</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            écrivains(i) = <span style="color:#0000ff">New</span> Thread(<span style="color:#0000ff">New</span> ThreadStart(<span style="color:#0000ff">AddressOf</span> écrire))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            écrivains(i).Name = &quot;écrivain_&quot; &amp; i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; starten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            écrivains(i).Start()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;einde hand</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine(&quot;fin de Main...&quot;)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; de inhoud van de tabel lezen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> lire()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; kritieke sectie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        lecteur.WaitOne()        <span style="font-weight:bold;color:#ff0000">&#x27; un seul lecteur peut passer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire.WaitOne()        <span style="font-weight:bold;color:#ff0000">&#x27; on doit pouvoir lire</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; tabel lezen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> data.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;1 seconde wachten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; weergave</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Out.WriteLine((DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot; : Le lecteur &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a lu le nombre &quot; &amp; data(i)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; kan niet meer worden gelezen</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire.Reset()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; schrijven is mogelijk</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire.Set()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; einde kritieke sectie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        lecteur.ReleaseMutex()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &#x27; in de tabel schrijven</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> écrire()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; kritieke sectie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; slechts één schrijver mag door</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        écrivain.WaitOne()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; we moeten wachten op schrijftoestemming</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire.WaitOne()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; schrijven in tabel</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">For</span> i = 0 <span style="color:#0000ff">To</span> data.Length - 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27;1 seconde wachten</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Thread.Sleep(1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &#x27; weergave</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            data(i) = objRandom.Next(0, 1000)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            Console.Out.WriteLine((DateTime.Now.ToString(&quot;hh:mm:ss&quot;) &amp; &quot; : L&#x27;écrivain &quot; &amp; Thread.CurrentThread.Name &amp; &quot; a écrit le nombre &quot; &amp; data(i)))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Next</span> i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; schrijven is niet meer mogelijk</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutEcrire.Reset()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27; lezen is mogelijk</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        peutLire.Set()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;einde kritieke sectie</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        écrivain.ReleaseMutex()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">Class</span></span></span>
+</code></pre></div>
+
+<p>De uitvoering levert de volgende resultaten op:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>dos&gt;lececr
+<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>fin de Main...
+<a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a>05:56:56 : L&#39;écrivain écrivain_0 a écrit le nombre 459
+<a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a>05:56:57 : L&#39;écrivain écrivain_0 a écrit le nombre 955
+<a id="__codelineno-30-5" name="__codelineno-30-5" href="#__codelineno-30-5"></a>05:56:58 : L&#39;écrivain écrivain_0 a écrit le nombre 212
+<a id="__codelineno-30-6" name="__codelineno-30-6" href="#__codelineno-30-6"></a>05:56:59 : L&#39;écrivain écrivain_0 a écrit le nombre 297
+<a id="__codelineno-30-7" name="__codelineno-30-7" href="#__codelineno-30-7"></a>05:57:00 : L&#39;écrivain écrivain_0 a écrit le nombre 37
+<a id="__codelineno-30-8" name="__codelineno-30-8" href="#__codelineno-30-8"></a>05:57:01 : L&#39;écrivain écrivain_0 a écrit le nombre 623
+<a id="__codelineno-30-9" name="__codelineno-30-9" href="#__codelineno-30-9"></a>05:57:02 : Le lecteur lecteur_0 a lu le nombre 459
+<a id="__codelineno-30-10" name="__codelineno-30-10" href="#__codelineno-30-10"></a>05:57:03 : Le lecteur lecteur_0 a lu le nombre 955
+<a id="__codelineno-30-11" name="__codelineno-30-11" href="#__codelineno-30-11"></a>05:57:04 : Le lecteur lecteur_0 a lu le nombre 212
+<a id="__codelineno-30-12" name="__codelineno-30-12" href="#__codelineno-30-12"></a>05:57:05 : Le lecteur lecteur_0 a lu le nombre 297
+<a id="__codelineno-30-13" name="__codelineno-30-13" href="#__codelineno-30-13"></a>05:57:06 : Le lecteur lecteur_0 a lu le nombre 37
+<a id="__codelineno-30-14" name="__codelineno-30-14" href="#__codelineno-30-14"></a>05:57:07 : Le lecteur lecteur_0 a lu le nombre 623
+<a id="__codelineno-30-15" name="__codelineno-30-15" href="#__codelineno-30-15"></a>05:57:08 : L&#39;écrivain écrivain_1 a écrit le nombre 549
+<a id="__codelineno-30-16" name="__codelineno-30-16" href="#__codelineno-30-16"></a>05:57:09 : L&#39;écrivain écrivain_1 a écrit le nombre 34
+<a id="__codelineno-30-17" name="__codelineno-30-17" href="#__codelineno-30-17"></a>05:57:10 : L&#39;écrivain écrivain_1 a écrit le nombre 781
+<a id="__codelineno-30-18" name="__codelineno-30-18" href="#__codelineno-30-18"></a>05:57:11 : L&#39;écrivain écrivain_1 a écrit le nombre 555
+<a id="__codelineno-30-19" name="__codelineno-30-19" href="#__codelineno-30-19"></a>05:57:12 : L&#39;écrivain écrivain_1 a écrit le nombre 812
+<a id="__codelineno-30-20" name="__codelineno-30-20" href="#__codelineno-30-20"></a>05:57:13 : L&#39;écrivain écrivain_1 a écrit le nombre 406
+<a id="__codelineno-30-21" name="__codelineno-30-21" href="#__codelineno-30-21"></a>05:57:14 : Le lecteur lecteur_1 a lu le nombre 549
+<a id="__codelineno-30-22" name="__codelineno-30-22" href="#__codelineno-30-22"></a>05:57:15 : Le lecteur lecteur_1 a lu le nombre 34
+<a id="__codelineno-30-23" name="__codelineno-30-23" href="#__codelineno-30-23"></a>05:57:16 : Le lecteur lecteur_1 a lu le nombre 781
+<a id="__codelineno-30-24" name="__codelineno-30-24" href="#__codelineno-30-24"></a>05:57:17 : Le lecteur lecteur_1 a lu le nombre 555
+<a id="__codelineno-30-25" name="__codelineno-30-25" href="#__codelineno-30-25"></a>05:57:18 : Le lecteur lecteur_1 a lu le nombre 812
+<a id="__codelineno-30-26" name="__codelineno-30-26" href="#__codelineno-30-26"></a>05:57:19 : Le lecteur lecteur_1 a lu le nombre 406
+<a id="__codelineno-30-27" name="__codelineno-30-27" href="#__codelineno-30-27"></a>05:57:20 : L&#39;écrivain écrivain_2 a écrit le nombre 442
+<a id="__codelineno-30-28" name="__codelineno-30-28" href="#__codelineno-30-28"></a>05:57:21 : L&#39;écrivain écrivain_2 a écrit le nombre 83
+<a id="__codelineno-30-29" name="__codelineno-30-29" href="#__codelineno-30-29"></a>^C
+</code></pre></div>
+<p>De volgende punten vallen op:</p>
+<ul>
+  <li>er is inderdaad slechts één lezer tegelijk, hoewel deze de processor verliest in de kritieke sectie <i>lire</i>
+  </li>
+  <li>er is inderdaad slechts één schrijver tegelijk, hoewel deze de processor verliest in de kritieke sectie <i>écrire</i>
+  </li>
+  <li>een lezer leest alleen wanneer er iets te lezen valt in de tabel
+  </li>
+  <li>een schrijver schrijft alleen wanneer de tabel volledig is gelezen
+  </li>
+</ul>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze cursus-tutorial, geschreven door <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld volgens de voorwaarden van de
+        <em>Creative Commons Naamsvermelding – Geen commercieel gebruik –
+        Gelijk delen 3.0 Ongewijzigd</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
