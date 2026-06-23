@@ -1452,18 +1452,18 @@
 <p><img src="images/1000000000000233000000B0949875BE.png" width="563" height="176" style="width:14.894cm;height:4.657cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000233000000B0949875BE.png" /></p>
 <p>De meeste methoden van de klasse zijn statisch. Laten we eens kijken naar de methoden die voor ons van belang zijn:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>Overloads Public Shared Function
-<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a> GetHostByAddress(ByVal address As
-<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a> String) As IPHostEntry
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span>
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="w"> </span><span class="nf">GetHostByAddress</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">address</span><span class="w"> </span><span class="ow">As</span>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">IPHostEntry</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Geeft een adres <i>IPHostEntry</i> terug op basis van een adres IP in de vorm &quot;I1.I2.I3.I4&quot;. Genereert een uitzondering als de machine <i>address </i>niet kan worden gevonden.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Public Shared Function
-<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a> GetHostByName(ByVal hostName As
-<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a> String) As IPHostEntry
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span>
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="w"> </span><span class="nf">GetHostByName</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">hostName</span><span class="w"> </span><span class="ow">As</span>
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">IPHostEntry</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft een adres <i>IPHostEntry</i> terug op basis van een machinenaam. Er wordt een uitzondering gegenereerd als de machine <i>name </i>niet kan worden gevonden.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Public Shared Function 
-<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>GetHostName() As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="nf">GetHostName</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft de naam van de machine waarop het programma dat deze instructie uitvoert, draait</div></td></tr></table>
 
@@ -1472,16 +1472,16 @@
 
 <p>De eigenschappen die voor ons van belang zijn:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Public Property AddressList 
-<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>As IPAddress ()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">AddressList</span><span class="w"> </span>
+<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="ow">As</span><span class="w"> </span><span class="n">IPAddress</span><span class="w"> </span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Lijst met IP-adressen van een machine. Als een IP-adres verwijst naar één en slechts één fysieke machine, kan een fysieke machine dan meerdere IP-adressen hebben? Dit is het geval als de machine meerdere netwerkkaarten heeft die verbinding maken met verschillende netwerken.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Public Property Aliases 
-<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>As String ()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">Aliases</span><span class="w"> </span>
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="w"> </span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">lijst met aliassen van een machine, die kan worden aangeduid met een hoofdnaam en aliassen</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>Public Property HostName 
-<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">HostName</span><span class="w"> </span>
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de naam van de machine, indien deze er een heeft</div></td></tr></table>
 
@@ -1526,7 +1526,7 @@
 <a id="__codelineno-28-36" name="__codelineno-28-36" href="#__codelineno-28-36"></a>Machine recherchée (fin pour arrêter) : fin
 </code></pre></div>
 <p>Het programma is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1666,15 +1666,15 @@
 <p><img src="images/100000000000010E000000643D433665.png" width="270" height="100" style="width:7.142cm;height:2.646cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010E000000643D433665.png" /></p>
 <p>De constructors, methoden en eigenschappen die voor ons van belang zijn, zijn de volgende:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>Public Sub New(ByVal hostname
-<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a> As String,ByVal port As Integer)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">hostname</span>
+<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">port</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt een TCP-verbinding met de server die draait op de opgegeven poort (<i>port</i>) van de opgegeven machine (<i>hostname</i>). Bijvoorbeeld: <i>new TcpClient(&quot;istia.univ-angers.fr&quot;, 80) </i>om verbinding te maken met poort 80 van de machine <i>istia.univ-angers.fr</i></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>Public Sub Close()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Close</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">verbreekt de verbinding met de TCP-server</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>Public Function GetStream()
-<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a> As NetworkStream
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">GetStream</span><span class="p">()</span>
+<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">NetworkStream</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">verkrijgt een <b>NetworkStream</b>-stream voor lezen en schrijven naar de server. Deze stream maakt de communicatie tussen client en server mogelijk.</div></td></tr></table>
 
@@ -1737,18 +1737,18 @@
 <p><img src="images/100000000000011400000055DC502105.png" width="276" height="85" style="width:7.301cm;height:2.249cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011400000055DC502105.png" /></p>
 <p>De constructors, methoden en eigenschappen die voor ons van belang zijn, zijn de volgende:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>Public Sub New(ByVal localaddr 
-<a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a>As IPAddress,ByVal port As Integer)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">localaddr</span><span class="w"> </span>
+<a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a><span class="ow">As</span><span class="w"> </span><span class="n">IPAddress</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">port</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt een service aan, TCP, die wacht (<i>listen</i>) op verzoeken van clients op een als parameter doorgegeven poort (<i>port</i>), de zogenaamde luisterpoort van de lokale machine met adres IP localadr.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>Public Function AcceptTcpClient() 
-<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>As TcpClient
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">AcceptTcpClient</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a><span class="ow">As</span><span class="w"> </span><span class="n">TcpClient</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">accepteert het verzoek van een klant. Geeft als resultaat een object <i>TcpClient </i>dat is gekoppeld aan een andere poort, de zogenaamde servicepoort.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>Public Sub Start()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Start</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">begint te luisteren naar verzoeken van klanten</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>Public Sub Stop()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Stop</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">stopt met het luisteren naar verzoeken van klanten</div></td></tr></table>
 
@@ -1781,7 +1781,7 @@
 </code></pre></div>
 
 <p>De klasse <em>Service</em> is een <em>thread</em> die er als volgt uit zou kunnen zien:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> Service</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> liaisonClient <span style="color:#0000ff">As</span> TcpClient    <span style="font-weight:bold;color:#ff0000">&#x27; liaison avec le client</span></span></span>
@@ -1831,7 +1831,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>serveurEcho port
 </code></pre></div>
 <p>De server draait op de poort die als parameter wordt doorgegeven. Hij stuurt de aanvraag die de client hem heeft gestuurd gewoon terug naar de client. Het programma ziet er als volgt uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1981,7 +1981,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>clientEcho nomServeur port
 </code></pre></div>
 <p>Hij maakt verbinding met de machine <em>nomServeur</em> op poort <em>port</em> en stuurt vervolgens tekstregels naar de server, die deze als echo terugstuurt.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -2314,7 +2314,7 @@
 <a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a>&lt;-- Content-Type: text/html
 </code></pre></div>
 <p>geven aan de client door dat hij 11251 bytes zal ontvangen die de tekst HTML (HyperText Markup Language) vertegenwoordigen en dat de verbinding na afloop van de verzending zal worden verbroken. We hebben hier dus te maken met een zeer handige TCP-client. In feite bestaat deze client al op de machines, waar hij <em>telnet</em> heet, maar het was interessant om hem zelf te schrijven. Het programma van de generieke TCP-client is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Net.Sockets</span></span>
@@ -2644,7 +2644,7 @@
 <p>Als we hierboven <em>Affichage/Source</em> invoeren om te zien wat de browser heeft ontvangen, krijgen we:</p>
 <p><img src="images/10000000000001780000009D297D1B44.png" width="376" height="157" style="width:9.947cm;height:4.154cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001780000009D297D1B44.png" /></p>
 <p>dat wil zeggen precies wat we vanaf de generieke server hebben verzonden. De code van de generieke server TCP is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Net</span></span>
@@ -2900,7 +2900,7 @@
 <a id="__codelineno-72-14" name="__codelineno-72-14" href="#__codelineno-72-14"></a><span class="s">lcome.htm&quot;</span><span class="p">&gt;</span>ici<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>.<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
 </code></pre></div>
 <p>We krijgen hetzelfde resultaat als met HEAD, met daarnaast de hoofdtekst van de pagina HTML. Het programma is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Net.Sockets</span></span>
@@ -3045,7 +3045,7 @@
 <a id="__codelineno-73-35" name="__codelineno-73-35" href="#__codelineno-73-35"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </code></pre></div>
 <p>Het programma is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Net.Sockets</span></span>
@@ -3201,17 +3201,17 @@
   </li>
 </ul>
 
-<div class="highlight"><pre><span></span><code><a id="__codelineno-74-1" name="__codelineno-74-1" href="#__codelineno-74-1"></a><span class="w">     </span><span class="c1">// fabrikant 1</span>
-<a id="__codelineno-74-2" name="__codelineno-74-2" href="#__codelineno-74-2"></a><span class="w">    </span><span class="nx">Public</span><span class="w"> </span><span class="nx">Sub</span><span class="w"> </span><span class="nx">New</span><span class="p">(</span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">LIMITES</span><span class="p">()</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">Decimal</span><span class="p">,</span><span class="w"> </span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">COEFFR</span><span class="p">()</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">Decimal</span><span class="p">,</span><span class="w"> </span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">COEFFN</span><span class="p">()</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">Decimal</span><span class="p">)</span>
-<a id="__codelineno-74-3" name="__codelineno-74-3" href="#__codelineno-74-3"></a><span class="w">         </span><span class="s1">&#39; initialiseert de drie limiettabellen, coeffR, coeffN, op basis van</span>
-<a id="__codelineno-74-4" name="__codelineno-74-4" href="#__codelineno-74-4"></a><span class="s1">         &#39;</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="nx">parameters</span><span class="w"> </span><span class="nx">die</span><span class="w"> </span><span class="nx">aan</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="kr">constructor</span><span class="w"> </span><span class="nx">zijn</span><span class="w"> </span><span class="nx">doorgegeven</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-74-1" name="__codelineno-74-1" href="#__codelineno-74-1"></a><span class="w">     </span><span class="o">//</span><span class="w"> </span><span class="n">fabrikant</span><span class="w"> </span><span class="mi">1</span>
+<a id="__codelineno-74-2" name="__codelineno-74-2" href="#__codelineno-74-2"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">LIMITES</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Decimal</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">COEFFR</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Decimal</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">COEFFN</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Decimal</span><span class="p">)</span>
+<a id="__codelineno-74-3" name="__codelineno-74-3" href="#__codelineno-74-3"></a><span class="w">         </span><span class="c">&#39; initialiseert de drie limiettabellen, coeffR, coeffN, op basis van</span>
+<a id="__codelineno-74-4" name="__codelineno-74-4" href="#__codelineno-74-4"></a><span class="w">         </span><span class="c">&#39; de parameters die aan de constructor zijn doorgegeven</span>
 </code></pre></div>
 <ul>
   <li>een fabrikant aan wie de naam DSN uit een database ODBC wordt doorgegeven
   </li>
 </ul>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&#x27; constructor 2</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    Public Sub New(ByVal DSNimpots As String, ByVal Timpots As String, ByVal colLimites As String, ByVal colCoeffR As String, ByVal colCoeffN As String)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; initialiseert de drie limietarrays, coeffR, coeffN, op basis van</span></span>
@@ -3236,7 +3236,7 @@
 <a id="__codelineno-75-13" name="__codelineno-75-13" href="#__codelineno-75-13"></a>impôt=22506 F
 </code></pre></div>
 <p>Hier bevonden het testprogramma en het object <em>impôt</em> zich op dezelfde machine. We zijn van plan om het testprogramma en het object <em>impôt</em> op verschillende machines te plaatsen. We krijgen dan een client-server-toepassing waarbij het externe object <em>impôt</em> als server fungeert. De nieuwe klasse heet <em>ServeurImpots</em> en is afgeleid van de klasse <em>impôt</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> ServeurImpots</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Inherits</span> impôt</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -3259,7 +3259,7 @@
 </code></pre></div>
 
 <p>De enige nieuwe parameter in de constructor is de poort waarop naar verzoeken van clients wordt geluisterd. De overige parameters worden rechtstreeks doorgegeven aan de basisklasse <em>impôt</em>. De belasting-server wordt aangestuurd door commando’s die via het toetsenbord worden ingevoerd. Daarom maken we een thread aan om deze commando’s te lezen. Er zijn twee mogelijke commando’s: <em>start</em> om de service te starten en <em>stop</em> om deze definitief te stoppen. De methode <em>admin</em> die deze commando’s afhandelt, is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> admin()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; leest de via het toetsenbord ingevoerde beheeropdrachten voor de server</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; in een eindeloze lus</span></span>
@@ -3294,7 +3294,7 @@
 </code></pre></div>
 
 <p>Als het via het toetsenbord ingevoerde commando <em>start</em> is, wordt een thread gestart die luistert naar verzoeken van clients. Als het ingevoerde commando <em>stop</em> is, worden alle threads gestopt. De luisterthread voert de methode <em>ecoute</em> uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> ecoute()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; thread voor het afluisteren van verzoeken van clients</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; de luisterservice wordt aangemaakt</span></span>
@@ -3340,7 +3340,7 @@
   </li>
 </ol>
 
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; -------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; verzorgt de dienstverlening aan een klant van de belastingserver</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> traiteClientImpots</span></span>
@@ -3366,7 +3366,7 @@
 </ol>
 
 <p>Vorm 1 maakt de berekening van een belasting mogelijk, vorm 2 verbreekt de verbinding tussen client en server.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; Run-methode</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> Run()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; levert de dienst aan de client</span></span>
@@ -3420,7 +3420,7 @@
 </code></pre></div>
 
 <p>De belastingberekening wordt uitgevoerd door de methode <em>calculerImpôt</em>, die als parameter de tabel met velden van het verzoek van de klant ontvangt. De geldigheid van het verzoek wordt gecontroleerd en eventueel wordt de belasting berekend en teruggestuurd naar de klant.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; belastingberekening</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> calculerImpôt(<span style="color:#0000ff">ByVal</span> champs() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; verwerkt de aanvraag: berekening gehuwden nbEnfants salaireAnnuel</span></span>
@@ -3468,7 +3468,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-76-1" name="__codelineno-76-1" href="#__codelineno-76-1"></a>dos&gt;vbc /r:impots.dll /r:system.dll /t:library srvimpots.vb
 </code></pre></div>
 <p>waarbij <em>impots.dll</em> de code van de klasse <em>impôt</em> bevat. Een testprogramma zou er als volgt uit kunnen zien:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.IO</span></span>

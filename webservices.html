@@ -986,7 +986,7 @@
 </ul>
 
 <p>De door VS.NET gegenereerde code is als volgt:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Web.Services</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;System.Web.Services.WebService(<span style="color:#0000ff">Namespace</span> := &quot;http://tempuri.org/demo/Service1&quot;)&gt; _</span></span>
@@ -1077,7 +1077,7 @@
 </code></pre></div>
 
 <p>Op basis van het bovenstaande maken we de code opschoner, zodat deze er als volgt uitziet:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Web.Services</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;System.Web.Services.WebService(<span style="color:#0000ff">Namespace</span>:=&quot;st.istia.univ-angers.fr&quot;)&gt; _</span></span>
@@ -1173,7 +1173,7 @@
 <p>We gaan nu kijken hoe we een webservice kunnen schrijven zonder gebruik te maken van VS.NET.</p>
 <h3 id="1032-versie-2">10.3.2. <span style="color: #4f81bd">Versie 2</span></h3>
 <p>In het vorige voorbeeld heeft VS.NET veel dingen helemaal zelf gedaan. Is het mogelijk om een webservice te bouwen zonder deze tool? Het antwoord is ja, en dat laten we nu zien. Met een teksteditor bouwen we de volgende webservice:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Web.Services</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;System.Web.Services.WebService(<span style="color:#0000ff">Namespace</span>:=&quot;st.istia.univ-angers.fr&quot;)&gt; _</span></span>
@@ -1237,18 +1237,18 @@
 <span class="normal"><a href="#__codelineno-8-9"> 9</a></span>
 <span class="normal"><a href="#__codelineno-8-10">10</a></span>
 <span class="normal"><a href="#__codelineno-8-11">11</a></span>
-<span class="normal"><a href="#__codelineno-8-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1"></a><span class="o">&lt;%</span><span class="err">@</span><span class="w"> </span><span class="n">WebService</span><span class="w"> </span><span class="n">Language</span><span class="o">=</span><span class="s">&quot;vb&quot;</span><span class="w"> </span><span class="n">class</span><span class="o">=</span><span class="s">&quot;Bonjour3&quot;</span><span class="o">%&gt;</span>
+<span class="normal"><a href="#__codelineno-8-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1"></a><span class="na">&lt;%@ WebService Language=&quot;vb&quot; class=&quot;Bonjour3&quot;%&gt;</span>
 <a id="__codelineno-8-2" name="__codelineno-8-2"></a>
-<a id="__codelineno-8-3" name="__codelineno-8-3"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.Web.Services</span>
 <a id="__codelineno-8-4" name="__codelineno-8-4"></a>
-<a id="__codelineno-8-5" name="__codelineno-8-5"></a><span class="o">&lt;</span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">WebService</span><span class="p">(</span><span class="n">Namespace</span><span class="p">:</span><span class="o">=</span><span class="s">&quot;st.istia.univ-angers.fr&quot;</span><span class="p">)</span><span class="o">&gt;</span><span class="w"> </span><span class="n">_</span>
-<a id="__codelineno-8-6" name="__codelineno-8-6"></a><span class="n">Public</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="n">Bonjour3</span>
-<a id="__codelineno-8-7" name="__codelineno-8-7"></a><span class="w">    </span><span class="n">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">WebService</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5"></a><span class="na">&lt;System.Web.Services.WebService(Namespace:=&quot;st.istia.univ-angers.fr&quot;)&gt;</span><span class="w"> </span>_
+<a id="__codelineno-8-6" name="__codelineno-8-6"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">Bonjour3</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7"></a><span class="w">    </span><span class="k">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">WebService</span>
 <a id="__codelineno-8-8" name="__codelineno-8-8"></a>
-<a id="__codelineno-8-9" name="__codelineno-8-9"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">WebMethod</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span><span class="n">Public</span><span class="w"> </span><span class="n">Function</span><span class="w"> </span><span class="n">getBonjour</span><span class="p">()</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">String</span>
-<a id="__codelineno-8-10" name="__codelineno-8-10"></a><span class="w">        </span><span class="n">Return</span><span class="w"> </span><span class="s">&quot;bonjour en version3 !&quot;</span>
-<a id="__codelineno-8-11" name="__codelineno-8-11"></a><span class="w">    </span><span class="n">End</span><span class="w"> </span><span class="n">Function</span>
-<a id="__codelineno-8-12" name="__codelineno-8-12"></a><span class="n">End</span><span class="w"> </span><span class="n">Class</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">WebMethod</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">getBonjour</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="s">&quot;bonjour en version3 !&quot;</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12"></a><span class="k">End</span><span class="w"> </span><span class="k">Class</span>
 </code></pre></div></td></tr></table></div>
 <p>We zien dat de broncode van de webservice nu rechtstreeks in het bronbestand van <strong>demo3.asmx</strong> staat. De instructie </p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>&lt;%@ WebService Language=&quot;vb&quot; class=&quot;Bonjour3&quot;%&gt;
@@ -1288,7 +1288,7 @@
 </ol>
 
 <p>De code VB.NET van deze dienst is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ WebService language=&quot;VB&quot; <span style="color:#0000ff">class</span>=operations %&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">imports</span> system.web.services</span></span>
@@ -1346,10 +1346,10 @@
 <p>We krijgen een webpagina te zien met een link voor elk van de methoden die zijn gedefinieerd in de webservice <em>operations</em>. Laten we de link <em>ajouter</em> volgen:</p>
 <p><img src="images/10000000000002DE000001832F0FF58A.png" width="680" height="358" style="width:17.981cm;height:9.479cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002DE000001832F0FF58A.png" /></p>
 <p>Op de pagina die we te zien krijgen, wordt ons voorgesteld om de methode <em>ajouter</em> te testen door de twee benodigde argumenten <em>a</em> en <em>b</em> in te voeren. Laten we de definitie van de methode <em>ajouter</em> nog eens bekijken:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="w">      </span><span class="o">&lt;</span><span class="n">WebMethod</span><span class="o">&gt;</span><span class="w">  </span><span class="n">_</span>
-<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">      </span><span class="n">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">)</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span>
-<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">         </span><span class="n">Return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span>
-<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">      </span><span class="n">End</span><span class="w"> </span><span class="n">Function</span><span class="w"> </span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="na">      &lt;WebMethod&gt;</span><span class="w">  </span>_
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">      </span><span class="k">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">         </span><span class="k">Return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="w">      </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
 </code></pre></div>
 <p>Merk op dat de pagina de namen van de argumenten <em>a</em> en <em>b</em> heeft overgenomen die in de definitie van de methode worden gebruikt. We klikken op de knop <em>Appeler</em> en krijgen het volgende antwoord in een apart browservenster:</p>
 <p><img src="images/10000000000001F60000005E76737610.png" width="502" height="94" style="width:13.28cm;height:2.487cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F60000005E76737610.png" /></p>
@@ -1566,7 +1566,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>[résultat=13]
 </code></pre></div>
 <p>Laten we de code van onze client eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Net.Sockets</span></span>
@@ -1689,7 +1689,7 @@
 </code></pre></div>
 
 <p>Dit zijn zaken die we al meerdere keren zijn tegengekomen en die geen speciale toelichting behoeven. Laten we nu de code van de methode <em>executeFonction</em> bekijken, waar de nieuwe elementen zitten:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; executeFonction</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> executeFonction(<span style="color:#0000ff">ByVal</span> [IN] <span style="color:#0000ff">As</span> StreamReader, <span style="color:#0000ff">ByVal</span> OUT <span style="color:#0000ff">As</span> StreamWriter, <span style="color:#0000ff">ByVal</span> uri <span style="color:#0000ff">As</span> Uri, <span style="color:#0000ff">ByVal</span> fonction <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> a <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> b <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; voert functie(a,b) uit op de webservice met URI URI</span></span>
@@ -1926,7 +1926,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>[résultat=13]
 </code></pre></div>
 <p>Het einde van de clientcode is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; opstellen van de reguliere expressie om het resultaat te vinden</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; in de responsstroom van de webserver</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> modèle <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span> = &quot;&lt;double xmlns=&quot;&quot;st.istia.univ-angers.fr&quot;&quot;&gt;(.+?)&lt;/double&gt;&quot;</span></span>
@@ -2048,7 +2048,7 @@
 <a id="__codelineno-39-8" name="__codelineno-39-8" href="#__codelineno-39-8"></a>--&gt;
 </code></pre></div>
 <p>De code waarmee ze worden gegenereerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; executeFonction</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> executeFonction(<span style="color:#0000ff">ByVal</span> [IN] <span style="color:#0000ff">As</span> StreamReader, <span style="color:#0000ff">ByVal</span> OUT <span style="color:#0000ff">As</span> StreamWriter, <span style="color:#0000ff">ByVal</span> uri <span style="color:#0000ff">As</span> Uri, <span style="color:#0000ff">ByVal</span> fonction <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> a <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> b <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; voert de functie(a,b) uit op de webservice met URI URI</span></span>
@@ -2174,7 +2174,7 @@
 </code></pre></div>
 
 <p>Zodra de grootte N van het antwoord XML bekend is, leest de client N tekens uit de responsstroom van de server, splitst de opgehaalde tekenreeks op in tekstregels om deze op het scherm weer te geven en zoekt daarin naar de tag XML van het resultaat: <em>&lt;ajouterResult&gt;7&lt;/ajouterResult&gt;</em> en deze weer te geven:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; opstellen van de reguliere expressie om het resultaat te vinden</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; in de responsstroom van de webserver</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> modèle <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span> = &quot;&lt;&quot; + fonction + &quot;Result&gt;(.+?)&lt;/&quot; + fonction + &quot;Result&gt;&quot;</span></span>
@@ -2215,7 +2215,7 @@
 <p>De clienttoepassing zou zich tot de client-server-interface wenden om verzoeken aan de webservice te doen. Deze zou alle benodigde netwerkcommunicatie met de server afhandelen en het verkregen resultaat teruggeven aan de clienttoepassing. De clienttoepassing zou zich dan niet meer bezig hoeven te houden met de communicatie met de server, wat het schrijven ervan aanzienlijk zou vergemakkelijken.</p>
 <h3 id="1071-de-inkapselingsklasse">10.7.1. <span style="color: #4f81bd">De inkapselingsklasse</span></h3>
 <p>Na wat we in de voorgaande paragrafen hebben gezien, zijn we nu goed op de hoogte van de netwerkcommunicatie tussen de client en de server. We hebben zelfs drie methoden bekeken. We kiezen ervoor om de methode SOAP te inkapselen. De klasse ziet er als volgt uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Net.Sockets</span></span>
@@ -2424,18 +2424,18 @@
 </code></pre></div>
 
 <p>We zien hier niets nieuws ten opzichte van wat we al hebben gezien. We hebben simpelweg de code van de client SOAP die we hebben bestudeerd, overgenomen en enigszins aangepast om er een klasse van te maken. Deze heeft een constructor en twee methoden:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; maker</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>(<span style="color:#0000ff">ByVal</span> uriString <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> verbose <span style="color:#0000ff">As</span> <span style="color:#0000ff">Boolean</span>)</span></span>
 </code></pre></div>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">     &#x27; executeFonction</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Function</span> executeFonction(<span style="color:#0000ff">ByVal</span> fonction <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> a <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> b <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>) <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; de verbinding met de server wordt verbroken</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> Close()</span></span>
 </code></pre></div>
@@ -2486,7 +2486,7 @@
 <p>Laten we een eerste client bekijken.</p>
 <h3 id="1072-een-console-client">10.7.2. <span style="color: #4f81bd">Een console-client</span></h3>
 <p>We nemen hier de client SOAP die we eerder hebben bekeken toen de klasse clientSOAP nog niet bestond, en passen deze aan zodat hij nu gebruikmaakt van deze klasse:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.IO</span></span>
@@ -2730,7 +2730,7 @@
 <p><img src="images/100000000000018E00000080F7B162CE.png" width="398" height="128" style="width:10.529cm;height:3.387cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018E00000080F7B162CE.png" /></p>
 <p><img src="images/100000000000018F000000880AF09F0A.png" width="399" height="136" style="width:10.555cm;height:3.598cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018F000000880AF09F0A.png" /></p>
 <p>Hieronder volgt de code van de applicatie. We hebben de code van het formulier weggelaten, aangezien die hier niet van belang is.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27;naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Windows.Forms</span></span>
@@ -2877,60 +2877,60 @@
 <a id="__codelineno-59-9" name="__codelineno-59-9" href="#__codelineno-59-9"></a>04/03/2004  17:17                6 663 operations.vb
 </code></pre></div>
 <p>De tool <em>wsdl</em> genereert een bronbestand VB.NET (optie /language=vb) met de naam van de klasse die de webservice implementeert, in dit geval <em>operations</em>. Laten we een deel van de gegenereerde code bekijken:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a><span class="c1">&#39;------------------------------------------------------------------------------</span>
-<a id="__codelineno-60-2" name="__codelineno-60-2" href="#__codelineno-60-2"></a><span class="c1">&#39; &lt;automatisch gegenereerd&gt;</span>
-<a id="__codelineno-60-3" name="__codelineno-60-3" href="#__codelineno-60-3"></a><span class="c1">&#39;      Deze code is gegenereerd door een tool.</span>
-<a id="__codelineno-60-4" name="__codelineno-60-4" href="#__codelineno-60-4"></a><span class="c1">&#39;      Runtime-versie: 1.1.4322.573</span>
-<a id="__codelineno-60-5" name="__codelineno-60-5" href="#__codelineno-60-5"></a><span class="c1">&#39;</span>
-<a id="__codelineno-60-6" name="__codelineno-60-6" href="#__codelineno-60-6"></a><span class="c1">&#39;      Wijzigingen aan dit bestand kunnen tot onjuist gedrag leiden en gaan verloren als </span>
-<a id="__codelineno-60-7" name="__codelineno-60-7" href="#__codelineno-60-7"></a><span class="c1">&#39;      de code opnieuw wordt gegenereerd.</span>
-<a id="__codelineno-60-8" name="__codelineno-60-8" href="#__codelineno-60-8"></a><span class="c1">&#39; &lt;/autogenerated&gt;</span>
-<a id="__codelineno-60-9" name="__codelineno-60-9" href="#__codelineno-60-9"></a><span class="c1">&#39;------------------------------------------------------------------------------</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a><span class="c">&#39;------------------------------------------------------------------------------</span>
+<a id="__codelineno-60-2" name="__codelineno-60-2" href="#__codelineno-60-2"></a><span class="c">&#39; &lt;automatisch gegenereerd&gt;</span>
+<a id="__codelineno-60-3" name="__codelineno-60-3" href="#__codelineno-60-3"></a><span class="c">&#39;      Deze code is gegenereerd door een tool.</span>
+<a id="__codelineno-60-4" name="__codelineno-60-4" href="#__codelineno-60-4"></a><span class="c">&#39;      Runtime-versie: 1.1.4322.573</span>
+<a id="__codelineno-60-5" name="__codelineno-60-5" href="#__codelineno-60-5"></a><span class="c">&#39;</span>
+<a id="__codelineno-60-6" name="__codelineno-60-6" href="#__codelineno-60-6"></a><span class="c">&#39;      Wijzigingen aan dit bestand kunnen tot onjuist gedrag leiden en gaan verloren als </span>
+<a id="__codelineno-60-7" name="__codelineno-60-7" href="#__codelineno-60-7"></a><span class="c">&#39;      de code opnieuw wordt gegenereerd.</span>
+<a id="__codelineno-60-8" name="__codelineno-60-8" href="#__codelineno-60-8"></a><span class="c">&#39; &lt;/autogenerated&gt;</span>
+<a id="__codelineno-60-9" name="__codelineno-60-9" href="#__codelineno-60-9"></a><span class="c">&#39;------------------------------------------------------------------------------</span>
 <a id="__codelineno-60-10" name="__codelineno-60-10" href="#__codelineno-60-10"></a>
-<a id="__codelineno-60-11" name="__codelineno-60-11" href="#__codelineno-60-11"></a><span class="n">Option</span><span class="w"> </span><span class="n">Strict</span><span class="w"> </span><span class="n">Off</span>
-<a id="__codelineno-60-12" name="__codelineno-60-12" href="#__codelineno-60-12"></a><span class="k">Option</span><span class="w"> </span><span class="k">Explicit</span><span class="w"> </span><span class="n">On</span>
+<a id="__codelineno-60-11" name="__codelineno-60-11" href="#__codelineno-60-11"></a><span class="kd">Option</span><span class="w"> </span><span class="kd">Strict</span><span class="w"> </span><span class="kd">Off</span>
+<a id="__codelineno-60-12" name="__codelineno-60-12" href="#__codelineno-60-12"></a><span class="kd">Option</span><span class="w"> </span><span class="kd">Explicit</span><span class="w"> </span><span class="kd">On</span>
 <a id="__codelineno-60-13" name="__codelineno-60-13" href="#__codelineno-60-13"></a>
-<a id="__codelineno-60-14" name="__codelineno-60-14" href="#__codelineno-60-14"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span>
-<a id="__codelineno-60-15" name="__codelineno-60-15" href="#__codelineno-60-15"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">ComponentModel</span>
-<a id="__codelineno-60-16" name="__codelineno-60-16" href="#__codelineno-60-16"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Diagnostics</span>
-<a id="__codelineno-60-17" name="__codelineno-60-17" href="#__codelineno-60-17"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span>
-<a id="__codelineno-60-18" name="__codelineno-60-18" href="#__codelineno-60-18"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">Protocols</span>
-<a id="__codelineno-60-19" name="__codelineno-60-19" href="#__codelineno-60-19"></a><span class="n">Imports</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Xml</span><span class="p">.</span><span class="n">Serialization</span>
+<a id="__codelineno-60-14" name="__codelineno-60-14" href="#__codelineno-60-14"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System</span>
+<a id="__codelineno-60-15" name="__codelineno-60-15" href="#__codelineno-60-15"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.ComponentModel</span>
+<a id="__codelineno-60-16" name="__codelineno-60-16" href="#__codelineno-60-16"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.Diagnostics</span>
+<a id="__codelineno-60-17" name="__codelineno-60-17" href="#__codelineno-60-17"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.Web.Services</span>
+<a id="__codelineno-60-18" name="__codelineno-60-18" href="#__codelineno-60-18"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.Web.Services.Protocols</span>
+<a id="__codelineno-60-19" name="__codelineno-60-19" href="#__codelineno-60-19"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.Xml.Serialization</span>
 <a id="__codelineno-60-20" name="__codelineno-60-20" href="#__codelineno-60-20"></a>
-<a id="__codelineno-60-21" name="__codelineno-60-21" href="#__codelineno-60-21"></a><span class="c1">&#39;</span>
-<a id="__codelineno-60-22" name="__codelineno-60-22" href="#__codelineno-60-22"></a><span class="c1">&#39;Deze broncode is automatisch gegenereerd door wsdl, Versie=1.1.4322.573.</span>
-<a id="__codelineno-60-23" name="__codelineno-60-23" href="#__codelineno-60-23"></a><span class="c1">&#39;</span>
+<a id="__codelineno-60-21" name="__codelineno-60-21" href="#__codelineno-60-21"></a><span class="c">&#39;</span>
+<a id="__codelineno-60-22" name="__codelineno-60-22" href="#__codelineno-60-22"></a><span class="c">&#39;Deze broncode is automatisch gegenereerd door wsdl, Versie=1.1.4322.573.</span>
+<a id="__codelineno-60-23" name="__codelineno-60-23" href="#__codelineno-60-23"></a><span class="c">&#39;</span>
 <a id="__codelineno-60-24" name="__codelineno-60-24" href="#__codelineno-60-24"></a>
-<a id="__codelineno-60-25" name="__codelineno-60-25" href="#__codelineno-60-25"></a><span class="c1">&#39;&lt;remarks/&gt;</span>
-<a id="__codelineno-60-26" name="__codelineno-60-26" href="#__codelineno-60-26"></a><span class="o">&lt;</span><span class="n">System</span><span class="p">.</span><span class="n">Diagnostics</span><span class="p">.</span><span class="n">DebuggerStepThroughAttribute</span><span class="p">(),</span><span class="w">  </span><span class="n">_</span>
-<a id="__codelineno-60-27" name="__codelineno-60-27" href="#__codelineno-60-27"></a><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">ComponentModel</span><span class="p">.</span><span class="n">DesignerCategoryAttribute</span><span class="p">(</span><span class="s2">&quot;code&quot;</span><span class="p">),</span><span class="w">  </span><span class="n">_</span>
-<a id="__codelineno-60-28" name="__codelineno-60-28" href="#__codelineno-60-28"></a><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">WebServiceBindingAttribute</span><span class="p">(</span><span class="n">Name</span><span class="p">:</span><span class="o">=</span><span class="s2">&quot;operationsSoap&quot;</span><span class="p">,</span><span class="w"> </span><span class="err">[Namespace]:=&quot;st.istia.univ-angers.fr&quot;)&gt;  _</span>
-<a id="__codelineno-60-29" name="__codelineno-60-29" href="#__codelineno-60-29"></a><span class="k">Public</span><span class="w"> </span><span class="kd">Class</span><span class="w"> </span><span class="nc">operations</span>
-<a id="__codelineno-60-30" name="__codelineno-60-30" href="#__codelineno-60-30"></a><span class="w">    </span><span class="n">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">Protocols</span><span class="p">.</span><span class="n">SoapHttpClientProtocol</span>
+<a id="__codelineno-60-25" name="__codelineno-60-25" href="#__codelineno-60-25"></a><span class="c">&#39;&lt;remarks/&gt;</span>
+<a id="__codelineno-60-26" name="__codelineno-60-26" href="#__codelineno-60-26"></a><span class="o">&lt;</span><span class="n">System</span><span class="p">.</span><span class="n">Diagnostics</span><span class="p">.</span><span class="n">DebuggerStepThroughAttribute</span><span class="p">(),</span><span class="w">  </span>_
+<a id="__codelineno-60-27" name="__codelineno-60-27" href="#__codelineno-60-27"></a><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">ComponentModel</span><span class="p">.</span><span class="n">DesignerCategoryAttribute</span><span class="p">(</span><span class="s">&quot;code&quot;</span><span class="p">),</span><span class="w">  </span>_
+<a id="__codelineno-60-28" name="__codelineno-60-28" href="#__codelineno-60-28"></a><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">WebServiceBindingAttribute</span><span class="p">(</span><span class="n">Name</span><span class="p">:</span><span class="o">=</span><span class="s">&quot;operationsSoap&quot;</span><span class="p">,</span><span class="w"> </span><span class="o">[</span><span class="n">Namespace</span><span class="o">]</span><span class="p">:</span><span class="o">=</span><span class="s">&quot;st.istia.univ-angers.fr&quot;</span><span class="p">)</span><span class="o">&gt;</span><span class="w">  </span>_
+<a id="__codelineno-60-29" name="__codelineno-60-29" href="#__codelineno-60-29"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">operations</span>
+<a id="__codelineno-60-30" name="__codelineno-60-30" href="#__codelineno-60-30"></a><span class="w">    </span><span class="k">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">Protocols</span><span class="p">.</span><span class="n">SoapHttpClientProtocol</span>
 <a id="__codelineno-60-31" name="__codelineno-60-31" href="#__codelineno-60-31"></a>
-<a id="__codelineno-60-32" name="__codelineno-60-32" href="#__codelineno-60-32"></a><span class="w">     </span><span class="c1">&#39;&lt;opmerkingen/&gt;</span>
-<a id="__codelineno-60-33" name="__codelineno-60-33" href="#__codelineno-60-33"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="kd">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
-<a id="__codelineno-60-34" name="__codelineno-60-34" href="#__codelineno-60-34"></a><span class="w">        </span><span class="n">MyBase</span><span class="p">.</span><span class="k">New</span>
-<a id="__codelineno-60-35" name="__codelineno-60-35" href="#__codelineno-60-35"></a><span class="w">        </span><span class="n">Me</span><span class="p">.</span><span class="n">Url</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;http://localhost/operations/operations.asmx&quot;</span>
+<a id="__codelineno-60-32" name="__codelineno-60-32" href="#__codelineno-60-32"></a><span class="w">     </span><span class="c">&#39;&lt;opmerkingen/&gt;</span>
+<a id="__codelineno-60-33" name="__codelineno-60-33" href="#__codelineno-60-33"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
+<a id="__codelineno-60-34" name="__codelineno-60-34" href="#__codelineno-60-34"></a><span class="w">        </span><span class="k">MyBase</span><span class="p">.</span><span class="n">New</span>
+<a id="__codelineno-60-35" name="__codelineno-60-35" href="#__codelineno-60-35"></a><span class="w">        </span><span class="k">Me</span><span class="p">.</span><span class="n">Url</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;http://localhost/operations/operations.asmx&quot;</span>
 <a id="__codelineno-60-36" name="__codelineno-60-36" href="#__codelineno-60-36"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
 <a id="__codelineno-60-37" name="__codelineno-60-37" href="#__codelineno-60-37"></a>
-<a id="__codelineno-60-38" name="__codelineno-60-38" href="#__codelineno-60-38"></a><span class="w">     </span><span class="c1">&#39;&lt;opmerkingen/&gt;</span>
-<a id="__codelineno-60-39" name="__codelineno-60-39" href="#__codelineno-60-39"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">Protocols</span><span class="p">.</span><span class="n">SoapDocumentMethodAttribute</span><span class="p">(</span><span class="s2">&quot;st.istia.univ-angers.fr/ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">RequestNamespace</span><span class="p">:</span><span class="o">=</span><span class="s2">&quot;st.istia.univ-angers.fr&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ResponseNamespace</span><span class="p">:</span><span class="o">=</span><span class="s2">&quot;st.istia.univ-angers.fr&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">Use</span><span class="p">:</span><span class="o">=</span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">Description</span><span class="p">.</span><span class="n">SoapBindingUse</span><span class="p">.</span><span class="n">Literal</span><span class="p">,</span><span class="w"> </span><span class="n">ParameterStyle</span><span class="p">:</span><span class="o">=</span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">Services</span><span class="p">.</span><span class="n">Protocols</span><span class="p">.</span><span class="n">SoapParameterStyle</span><span class="p">.</span><span class="n">Wrapped</span><span class="p">)</span><span class="o">&gt;</span><span class="w">  </span><span class="n">_</span>
+<a id="__codelineno-60-38" name="__codelineno-60-38" href="#__codelineno-60-38"></a><span class="w">     </span><span class="c">&#39;&lt;opmerkingen/&gt;</span>
+<a id="__codelineno-60-39" name="__codelineno-60-39" href="#__codelineno-60-39"></a><span class="na">    &lt;System.Web.Services.Protocols.SoapDocumentMethodAttribute(&quot;st.istia.univ-angers.fr/ajouter&quot;, RequestNamespace:=&quot;st.istia.univ-angers.fr&quot;, ResponseNamespace:=&quot;st.istia.univ-angers.fr&quot;, Use:=System.Web.Services.Description.SoapBindingUse.Literal, ParameterStyle:=System.Web.Services.Protocols.SoapParameterStyle.Wrapped)&gt;</span><span class="w">  </span>_
 <a id="__codelineno-60-40" name="__codelineno-60-40" href="#__codelineno-60-40"></a>
-<a id="__codelineno-60-41" name="__codelineno-60-41" href="#__codelineno-60-41"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="kd">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">)</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span>
-<a id="__codelineno-60-42" name="__codelineno-60-42" href="#__codelineno-60-42"></a><span class="w">        </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">results</span><span class="p">()</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Object</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Me</span><span class="p">.</span><span class="n">Invoke</span><span class="p">(</span><span class="s2">&quot;ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="n">Object</span><span class="p">()</span><span class="w"> </span><span class="err">{a, b})</span>
-<a id="__codelineno-60-43" name="__codelineno-60-43" href="#__codelineno-60-43"></a><span class="w">        </span><span class="n">Return</span><span class="w"> </span><span class="n">CType</span><span class="p">(</span><span class="n">results</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="n">Double</span><span class="p">)</span>
+<a id="__codelineno-60-41" name="__codelineno-60-41" href="#__codelineno-60-41"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-60-42" name="__codelineno-60-42" href="#__codelineno-60-42"></a><span class="w">        </span><span class="k">Dim</span><span class="w"> </span><span class="n">results</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">Invoke</span><span class="p">(</span><span class="s">&quot;ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="kt">Object</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">})</span>
+<a id="__codelineno-60-43" name="__codelineno-60-43" href="#__codelineno-60-43"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="k">CType</span><span class="p">(</span><span class="n">results</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="kt">Double</span><span class="p">)</span>
 <a id="__codelineno-60-44" name="__codelineno-60-44" href="#__codelineno-60-44"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
 <a id="__codelineno-60-45" name="__codelineno-60-45" href="#__codelineno-60-45"></a>
-<a id="__codelineno-60-46" name="__codelineno-60-46" href="#__codelineno-60-46"></a><span class="w">     </span><span class="c1">&#39;&lt;opmerkingen/&gt;</span>
-<a id="__codelineno-60-47" name="__codelineno-60-47" href="#__codelineno-60-47"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="kd">Function</span><span class="w"> </span><span class="nf">Beginajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">callback</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">AsyncCallback</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">asyncState</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Object</span><span class="p">)</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">IAsyncResult</span>
-<a id="__codelineno-60-48" name="__codelineno-60-48" href="#__codelineno-60-48"></a><span class="w">        </span><span class="n">Return</span><span class="w"> </span><span class="n">Me</span><span class="p">.</span><span class="n">BeginInvoke</span><span class="p">(</span><span class="s2">&quot;ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="n">Object</span><span class="p">()</span><span class="w"> </span><span class="err">{a, b}, callback, asyncState)</span>
+<a id="__codelineno-60-46" name="__codelineno-60-46" href="#__codelineno-60-46"></a><span class="w">     </span><span class="c">&#39;&lt;opmerkingen/&gt;</span>
+<a id="__codelineno-60-47" name="__codelineno-60-47" href="#__codelineno-60-47"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Beginajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">callback</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">AsyncCallback</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">asyncState</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">IAsyncResult</span>
+<a id="__codelineno-60-48" name="__codelineno-60-48" href="#__codelineno-60-48"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">BeginInvoke</span><span class="p">(</span><span class="s">&quot;ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="kt">Object</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">},</span><span class="w"> </span><span class="n">callback</span><span class="p">,</span><span class="w"> </span><span class="n">asyncState</span><span class="p">)</span>
 <a id="__codelineno-60-49" name="__codelineno-60-49" href="#__codelineno-60-49"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
 <a id="__codelineno-60-50" name="__codelineno-60-50" href="#__codelineno-60-50"></a>
-<a id="__codelineno-60-51" name="__codelineno-60-51" href="#__codelineno-60-51"></a><span class="w">     </span><span class="c1">&#39;&lt;opmerkingen/&gt;</span>
-<a id="__codelineno-60-52" name="__codelineno-60-52" href="#__codelineno-60-52"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="kd">Function</span><span class="w"> </span><span class="nf">Endajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">asyncResult</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">IAsyncResult</span><span class="p">)</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span>
-<a id="__codelineno-60-53" name="__codelineno-60-53" href="#__codelineno-60-53"></a><span class="w">        </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">results</span><span class="p">()</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Object</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Me</span><span class="p">.</span><span class="n">EndInvoke</span><span class="p">(</span><span class="n">asyncResult</span><span class="p">)</span>
-<a id="__codelineno-60-54" name="__codelineno-60-54" href="#__codelineno-60-54"></a><span class="w">        </span><span class="n">Return</span><span class="w"> </span><span class="n">CType</span><span class="p">(</span><span class="n">results</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="n">Double</span><span class="p">)</span>
+<a id="__codelineno-60-51" name="__codelineno-60-51" href="#__codelineno-60-51"></a><span class="w">     </span><span class="c">&#39;&lt;opmerkingen/&gt;</span>
+<a id="__codelineno-60-52" name="__codelineno-60-52" href="#__codelineno-60-52"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Endajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">asyncResult</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">IAsyncResult</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-60-53" name="__codelineno-60-53" href="#__codelineno-60-53"></a><span class="w">        </span><span class="k">Dim</span><span class="w"> </span><span class="n">results</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">EndInvoke</span><span class="p">(</span><span class="n">asyncResult</span><span class="p">)</span>
+<a id="__codelineno-60-54" name="__codelineno-60-54" href="#__codelineno-60-54"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="k">CType</span><span class="p">(</span><span class="n">results</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="kt">Double</span><span class="p">)</span>
 <a id="__codelineno-60-55" name="__codelineno-60-55" href="#__codelineno-60-55"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
 <a id="__codelineno-60-56" name="__codelineno-60-56" href="#__codelineno-60-56"></a><span class="p">....</span>
 </code></pre></div>
@@ -2941,22 +2941,22 @@
 <p>De klasse draagt de naam <em>operations</em> van de webservice waarvoor deze is ontwikkeld. Deze is afgeleid van de klasse <em>SoapHttpClientProtocol</em>:</p>
 <p><img src="images/1000000000000206000000A96A6A0660.png" width="518" height="169" style="width:13.704cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000206000000A96A6A0660.png" /></p>
 <p>Onze proxyklasse heeft één constructor:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>    Public Sub New()
-<a id="__codelineno-62-2" name="__codelineno-62-2" href="#__codelineno-62-2"></a>        MyBase.New
-<a id="__codelineno-62-3" name="__codelineno-62-3" href="#__codelineno-62-3"></a>        Me.Url = &quot;http://localhost/operations/operations.asmx&quot;
-<a id="__codelineno-62-4" name="__codelineno-62-4" href="#__codelineno-62-4"></a>    End Sub
+<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
+<a id="__codelineno-62-2" name="__codelineno-62-2" href="#__codelineno-62-2"></a><span class="w">        </span><span class="k">MyBase</span><span class="p">.</span><span class="n">New</span>
+<a id="__codelineno-62-3" name="__codelineno-62-3" href="#__codelineno-62-3"></a><span class="w">        </span><span class="k">Me</span><span class="p">.</span><span class="n">Url</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;http://localhost/operations/operations.asmx&quot;</span>
+<a id="__codelineno-62-4" name="__codelineno-62-4" href="#__codelineno-62-4"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
 </code></pre></div>
 <p>De constructor wijst aan het attribuut <em>url</em> de waarde URL toe van de webservice die aan de proxy is gekoppeld. De hierboven genoemde klasse <em>operations</em> definieert het attribuut <em>url</em> zelf niet. Dit wordt overgenomen van de klasse waarvan de proxy is afgeleid: <em>System.Web.Services.Protocols.SoapHttpClientProtocol</em>. Laten we nu eens kijken wat er betrekking heeft op de methode <em>ajouter</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="kd">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">)</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span>
-<a id="__codelineno-63-2" name="__codelineno-63-2" href="#__codelineno-63-2"></a><span class="w">        </span><span class="kd">Dim</span><span class="w"> </span><span class="nv">results</span><span class="p">()</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Object</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Me</span><span class="p">.</span><span class="n">Invoke</span><span class="p">(</span><span class="s2">&quot;ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="n">Object</span><span class="p">()</span><span class="w"> </span><span class="err">{a, b})</span>
-<a id="__codelineno-63-3" name="__codelineno-63-3" href="#__codelineno-63-3"></a><span class="w">        </span><span class="n">Return</span><span class="w"> </span><span class="n">CType</span><span class="p">(</span><span class="n">results</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="n">Double</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-63-2" name="__codelineno-63-2" href="#__codelineno-63-2"></a><span class="w">        </span><span class="k">Dim</span><span class="w"> </span><span class="n">results</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">Invoke</span><span class="p">(</span><span class="s">&quot;ajouter&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="kt">Object</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">})</span>
+<a id="__codelineno-63-3" name="__codelineno-63-3" href="#__codelineno-63-3"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="k">CType</span><span class="p">(</span><span class="n">results</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span><span class="kt">Double</span><span class="p">)</span>
 <a id="__codelineno-63-4" name="__codelineno-63-4" href="#__codelineno-63-4"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
 </code></pre></div>
 <p>We zien dat deze dezelfde handtekening heeft als in de webservice <em>operations,</em> waar deze als volgt was gedefinieerd:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a><span class="w">      </span><span class="o">&lt;</span><span class="n">WebMethod</span><span class="o">&gt;</span><span class="w">  </span><span class="n">_</span>
-<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a><span class="w">      </span><span class="n">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span><span class="p">)</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Double</span>
-<a id="__codelineno-64-3" name="__codelineno-64-3" href="#__codelineno-64-3"></a><span class="w">         </span><span class="n">Return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span>
-<a id="__codelineno-64-4" name="__codelineno-64-4" href="#__codelineno-64-4"></a><span class="w">      </span><span class="n">End</span><span class="w"> </span><span class="n">Function</span><span class="w"> </span><span class="err">&#39;</span><span class="n">ajouter</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a><span class="na">      &lt;WebMethod&gt;</span><span class="w">  </span>_
+<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a><span class="w">      </span><span class="k">Function</span><span class="w"> </span><span class="nf">ajouter</span><span class="p">(</span><span class="n">a</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-64-3" name="__codelineno-64-3" href="#__codelineno-64-3"></a><span class="w">         </span><span class="k">Return</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">b</span>
+<a id="__codelineno-64-4" name="__codelineno-64-4" href="#__codelineno-64-4"></a><span class="w">      </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="c">&#39;ajouter</span>
 </code></pre></div>
 <p>De manier waarop deze klasse met de webservice communiceert, wordt hier niet weergegeven. Deze communicatie wordt volledig afgehandeld door de bovenliggende klasse <em>System.Web.Services.Protocols.SoapHttpClientProtocol</em>. In de proxy staat alleen wat deze onderscheidt van andere proxy’s:</p>
 <ul>
@@ -2992,7 +2992,7 @@
 <a id="__codelineno-67-16" name="__codelineno-67-16" href="#__codelineno-67-16"></a>fin
 </code></pre></div>
 <p>De code van de klant is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; naamruimten</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.IO</span></span>
@@ -3191,7 +3191,7 @@
 </code></pre></div>
 <p>waarbij <em>ConfigurationSettings</em> een klasse is in de naamruimte <em>System.Configuration</em>.</p>
 <p>Laten we deze techniek eens testen op de volgende webservice:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ WebService language=&quot;VB&quot; <span style="color:#0000ff">class</span>=personne %&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Web.Services</span></span>
@@ -3246,7 +3246,7 @@
 <p>We pakken de inmiddels bekende applicatie IMPOTS weer op. De laatste keer dat we ermee werkten, hadden we er een externe server van gemaakt die via internet kon worden aangeroepen. Nu maken we er een webservice van.</p>
 <h3 id="10101-de-webservice">10.10.1. <span style="color: #4f81bd">De webservice</span></h3>
 <p>We gaan uit van de klasse <em>impôt</em> die in het hoofdstuk over databases is aangemaakt en die is opgebouwd op basis van de informatie in een database ODBC:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3349,7 +3349,7 @@
 </code></pre></div>
 
 <p>In de webservice mag alleen een constructor zonder parameters worden gebruikt. Daarom wordt de constructor van de klasse als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; constructor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; initialiseert de drie limiettabellen, coeffR, coeffN, op basis van</span></span>
@@ -3369,7 +3369,7 @@
 </code></pre></div>
 
 <p>De vijf parameters van de constructor van de vorige klasse worden nu ingelezen uit het bestand <em>web.config</em> van de webservice. De code van het bronbestand <em>impots.asmx</em> is als volgt. Deze bevat het grootste deel van de vorige code. We hebben alleen de codegedeelten die specifiek zijn voor de webservice gemarkeerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ WebService language=&quot;VB&quot; class=impots %&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; aanmaken van een webdienst voor belastingen</span></span>
@@ -3523,7 +3523,7 @@
 </code></pre></div>
 
 <p>Bij een eerste poging om de service <em>impots</em> te laden, meldde de compiler dat hij de naamruimte <em>Microsoft.Data.Odbc, die</em> in de richtlijn wordt gebruikt, niet kon vinden:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-73-1" name="__codelineno-73-1" href="#__codelineno-73-1"></a>Imports Microsoft.Data.Odbc
+<div class="highlight"><pre><span></span><code><a id="__codelineno-73-1" name="__codelineno-73-1" href="#__codelineno-73-1"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">Microsoft.Data.Odbc</span>
 </code></pre></div>
 <p>Na raadpleging van de documentatie</p>
 <ul>
@@ -3621,7 +3621,7 @@
 <a id="__codelineno-77-12" name="__codelineno-77-12" href="#__codelineno-77-12"></a>impôt=22504 F
 </code></pre></div>
 <p>Het programma <em>testimpots</em> maakte toen gebruik van de klassieke klasse <em>impôt,</em> die in het bestand <em>impots.dll</em> stond. De programmacode van <em>testimpots.vb</em> was als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -3734,7 +3734,7 @@
 </ul>
 
 <p>De nieuwe code is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> Microsoft.VisualBasic</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>

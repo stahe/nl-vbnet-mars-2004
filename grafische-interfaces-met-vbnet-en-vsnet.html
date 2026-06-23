@@ -1024,7 +1024,7 @@
 <h2 id="51-de-basisprincipes-van-grafische-gebruikersinterfaces">5.1. <span style="color: #4f81bd">De basisprincipes van grafische gebruikersinterfaces</span></h2>
 <h3 id="511-een-eenvoudig-venster">5.1.1. <span style="color: #4f81bd">Een eenvoudig venster</span></h3>
 <p>Laten we eens kijken naar de volgende code:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1062,11 +1062,11 @@
 <p>Tijdens de uitvoering wordt het volgende venster weergegeven:</p>
 <p><img src="images/100000000000012A000000636831A929.png" width="298" height="99" style="width:7.883cm;height:2.619cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012A000000636831A929.png" /></p>
 <p>Een grafische interface is doorgaans afgeleid van de basisklasse <em>System.Windows.Forms.Form</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Public Class Form1
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    Inherits Form
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">Form1</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="k">Inherits</span><span class="w"> </span><span class="n">Form</span>
 </code></pre></div>
 <p>De basisklasse <em>Form</em> definieert een basisvenster met knoppen voor sluiten, vergroten/verkleinen, een aanpasbare grootte, ... en beheert de gebeurtenissen op deze grafische objecten. Hier specialiseren we de basisklasse door er een titel en de breedte (300) en hoogte (100) aan toe te wijzen. Dit gebeurt in de constructor:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; venstertitel</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Me</span>.Text = &quot;Mon premier formulaire&quot;</span></span>
@@ -1083,7 +1083,7 @@
 <p>Er wordt een formulier van het type <em>Form1</em> aangemaakt en weergegeven, waarna de applicatie luistert naar gebeurtenissen die op het formulier plaatsvinden (muisklikken, muisbewegingen, ...) en de gebeurtenissen uitvoert die door het formulier worden ondersteund. In dit geval verwerkt ons formulier geen andere gebeurtenissen dan die welke worden verwerkt door de basisklasse <em>Form</em> (klikken op knoppen voor sluiten, vergroten/verkleinen, het venster vergroten of verkleinen, het venster verplaatsen, enz.).</p>
 <h3 id="512-een-formulier-met-een-knop">5.1.2. <span style="color: #4f81bd">Een formulier met een knop</span></h3>
 <p>Laten we nu een knop aan ons venster toevoegen:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1153,13 +1153,13 @@
 </code></pre></div>
 
 <p>De eigenschap <em>Location</em> stelt de coördinaten (110,20) van de linkerbovenhoek van de knop in met behulp van een structuur <em>Point</em>. De breedte en hoogte van de knop worden ingesteld op (80,30) met behulp van een structuur <em>Size</em>. Met de eigenschap <em>Text</em> van de knop kan de tekst van de knop worden ingesteld. De klasse ‘knop’ heeft een Click-gebeurtenis die als volgt is gedefinieerd:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Public Event Click As EventHandler
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Event</span><span class="w"> </span><span class="n">Click</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">EventHandler</span>
 </code></pre></div>
 <p>waarbij <em>EventHandler</em> een „gedelegeerde” functie is met de volgende signatuur:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">Public</span><span class="w"> </span><span class="n">Delegate</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">EventHandler</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">Object</span><span class="p">,</span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">EventArgs</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Delegate</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">EventHandler</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">EventArgs</span><span class="p">)</span>
 </code></pre></div>
 <p>Dit betekent dat de gebeurtenishandler [Click] voor de knop de handtekening van de gedelegeerde functie [EventHandler] moet hebben. Wanneer hier op de knop <em>cmdTest</em> wordt geklikt, wordt de methode <em>cmdTest_Click</em> aangeroepen. Deze is als volgt gedefinieerd, in overeenstemming met het voorgaande sjabloon <em>EventHandler</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; gebeurtenisbeheerder</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> cmdTest_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> evt <span style="color:#0000ff">As</span> EventArgs)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; er is op de knop geklikt – dit wordt gemeld</span></span>
@@ -1176,7 +1176,7 @@
 <a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>dos&gt;frm2
 </code></pre></div>
 <p>De klasse <em>MessageBox</em> wordt gebruikt om berichten in een venster weer te geven. We hebben hier de constructor gebruikt </p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Overloads Public Shared Function Show(ByVal owner As IWin32Window,ByVal text As String,ByVal caption As String,ByVal buttons As MessageBoxButtons,ByVal icon As MessageBoxIcon) As DialogResult
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Show</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">owner</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">IWin32Window</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">text</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">caption</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">buttons</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">MessageBoxButtons</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">icon</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">MessageBoxIcon</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">DialogResult</span>
 </code></pre></div>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>text</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">het weer te geven bericht</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>caption</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de titel van het venster</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>buttons</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de knoppen in het venster</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>icon</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">het pictogram in het venster</div></td></tr></table>
 
@@ -1235,7 +1235,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <p>De methode <em>Show</em> is een statische methode die een resultaat van het type System.Windows.Forms.DialogResult retourneert, wat een opsomming is:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">public enum </span>System.Windows.Forms.DialogResult 
 {
     Abort = 0x00000003, 
@@ -1250,9 +1250,9 @@
 </code></pre></div>
 
 <p>Om te weten op welke knop de gebruiker heeft gedrukt om het venster van het type <em>MessageBox</em> te sluiten, schrijven we:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="kd">dim</span><span class="w"> </span><span class="nv">res</span><span class="w"> </span><span class="n">as</span><span class="w"> </span><span class="n">DialogResult</span><span class="o">=</span><span class="n">MessageBox</span><span class="p">.</span><span class="n">Show</span><span class="p">(..)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="k">dim</span><span class="w"> </span><span class="n">res</span><span class="w"> </span><span class="ow">as</span><span class="w"> </span><span class="n">DialogResult</span><span class="o">=</span><span class="n">MessageBox</span><span class="p">.</span><span class="n">Show</span><span class="p">(..)</span>
 <a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="k">if</span><span class="w"> </span><span class="n">res</span><span class="o">=</span><span class="n">DialogResult</span><span class="p">.</span><span class="n">Yes</span><span class="w"> </span><span class="k">then</span>
-<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="c1">&#39; er is op de knop &#39;Ja&#39; gedrukt</span>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="c">&#39; er is op de knop &#39;Ja&#39; gedrukt</span>
 <a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a><span class="p">...</span>
 <a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a><span class="k">end</span><span class="w"> </span><span class="k">if</span>
 </code></pre></div>
@@ -1322,7 +1322,7 @@
 <p>Dit venster kan worden vergroot, geminimaliseerd, in grootte worden aangepast en gesloten.</p>
 <h3 id="524-de-door-vsnet-gegenereerde-code">5.2.4. <span style="color: #4f81bd">De door VS.NET gegenereerde code</span></h3>
 <p>Laten we eens kijken naar de code (<em>Affichage/Code</em>) van onze applicatie:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> Form1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Inherits</span> System.Windows.Forms.Form</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -1365,11 +1365,11 @@
 </code></pre></div>
 
 <p>Een grafische interface is afgeleid van de basisklasse <em>System.Windows.Forms.Form</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Public Class Form1
-<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>    Inherits System.Windows.Forms.Form
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">Form1</span>
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="w">    </span><span class="k">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Windows</span><span class="p">.</span><span class="n">Forms</span><span class="p">.</span><span class="n">Form</span>
 </code></pre></div>
 <p>De basisklasse <em>Form</em> definieert een basisvenster met knoppen voor sluiten, vergroten/verkleinen, een aanpasbare grootte, ... en beheert de gebeurtenissen op deze grafische objecten. De constructor van het formulier maakt gebruik van een methode <em>InitializeComponent</em> waarin de besturingselementen van het formulier worden aangemaakt en geïnitialiseerd.</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">MyBase</span>.New()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -1381,7 +1381,7 @@
 </code></pre></div>
 
 <p>Alle andere taken in de constructor kunnen worden uitgevoerd na het aanroepen van <em>InitializeComponent</em>. De methode <em>InitializeComponent</em> </p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> InitializeComponent()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27;Form1</span></span>
@@ -1399,15 +1399,15 @@
 <p><img src="images/1000000000000128000000571D50B518.png" width="296" height="87" style="width:7.83cm;height:2.302cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000128000000571D50B518.png" /></p>
 <h3 id="525-compileren-in-een-dos-venster">5.2.5. <span style="color: #4f81bd">Compileren in een DOS-venster</span></h3>
 <p>Laten we nu eens proberen deze toepassing te compileren en uit te voeren in een DOS-venster:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>dos&gt;dir form1.vb
-<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>14/03/2004  11:53               514 Form1.vb
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="n">dos</span><span class="o">&gt;</span><span class="n">dir</span><span class="w"> </span><span class="n">form1</span><span class="p">.</span><span class="n">vb</span>
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="mi">14</span><span class="o">/</span><span class="mi">03</span><span class="o">/</span><span class="mi">2004</span><span class="w">  </span><span class="mi">11</span><span class="p">:</span><span class="mi">53</span><span class="w">               </span><span class="mi">514</span><span class="w"> </span><span class="n">Form1</span><span class="p">.</span><span class="n">vb</span>
 <a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>
-<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>dos&gt;vbc /r:system.dll /r:system.windows.forms.dll form1.vb
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a><span class="n">dos</span><span class="o">&gt;</span><span class="n">vbc</span><span class="w"> </span><span class="o">/</span><span class="n">r</span><span class="p">:</span><span class="n">system</span><span class="p">.</span><span class="n">dll</span><span class="w"> </span><span class="o">/</span><span class="n">r</span><span class="p">:</span><span class="n">system</span><span class="p">.</span><span class="n">windows</span><span class="p">.</span><span class="n">forms</span><span class="p">.</span><span class="n">dll</span><span class="w"> </span><span class="n">form1</span><span class="p">.</span><span class="n">vb</span>
 <a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>
-<a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a>vbc : error BC30420: &#39;Sub Main&#39; est introuvable dans &#39;Form1&#39;.
+<a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a><span class="n">vbc</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="k">error</span><span class="w"> </span><span class="n">BC30420</span><span class="p">:</span><span class="w"> </span><span class="c">&#39;Sub Main&#39; est introuvable dans &#39;Form1&#39;.</span>
 </code></pre></div>
 <p>De compiler geeft aan dat hij de procedure [Main] niet kan vinden. Dit komt doordat VS.NET deze niet heeft gegenereerd. We zijn deze echter al tegengekomen in de voorgaande voorbeelden. Ze heeft de volgende vorm:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; de app wordt gestart</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Application.Run(<span style="color:#0000ff">New</span> Form1) &#x27; où Form1 est le formulaire</span></span>
@@ -1424,7 +1424,7 @@
 <a id="__codelineno-25-7" name="__codelineno-25-7" href="#__codelineno-25-7"></a>        ~~~~~~~~~~~
 </code></pre></div>
 <p>Deze keer is de naam [Application] niet bekend. Dit betekent simpelweg dat we de naamruimte [System.Windows.Forms] niet hebben geïmporteerd. Laten we de volgende instructie toevoegen:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Imports System.Windows.Forms
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System.Windows.Forms</span>
 </code></pre></div>
 <p>en vervolgens opnieuw compileren:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>dos&gt;vbc /r:system.dll /r:system.windows.forms.dll form1.vb
@@ -1443,7 +1443,7 @@
 <p>De optie /m:form2 geeft aan dat de uit te voeren klasse de klasse met de naam [form2] is.</p>
 <h3 id="526-gebeurtenisafhandeling">5.2.6. <span style="color: #4f81bd">Gebeurtenisafhandeling</span></h3>
 <p>Zodra het formulier wordt weergegeven, luistert de toepassing naar gebeurtenissen die op het formulier plaatsvinden (klikken, muisbewegingen, ...) en laat ze uitvoeren die door het formulier worden afgehandeld. In dit geval ondersteunt ons formulier geen andere gebeurtenissen dan die welke worden ondersteund door de basisklasse <em>Form</em> (klikken op knoppen voor sluiten, vergroten/verkleinen, wijzigen van de venstergrootte, verplaatsen van het venster, ...). Het gegenereerde formulier maakt gebruik van een attribuut <em>components</em> dat nergens wordt gebruikt. De methode <em>dispose</em> heeft hier eveneens geen functie. Hetzelfde geldt voor bepaalde gebruikte naamruimten (<em>Collections, ComponentModel, Data</em>) en voor de naamruimte die voor het project is gedefinieerd: <em>projet1</em>. Daarom kan de code in dit voorbeeld worden vereenvoudigd tot het volgende:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Drawing</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System.Windows.Forms</span></span>
@@ -1559,7 +1559,7 @@
 <p>Sluit het venster. Nu moeten we nog de procedure schrijven die wordt geactiveerd wanneer op de knop wordt geklikt: <em>Afficher</em>. </p>
 <h3 id="532-beheer-van-gebeurtenissen-in-een-formulier">5.3.2. <span style="color: #4f81bd">Beheer van gebeurtenissen in een formulier</span></h3>
 <p>Laten we eens kijken naar de code die door de grafische ontwerper is gegenereerd:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> frmSaisiesBoutons</span></span>
@@ -1602,7 +1602,7 @@
 <p>Lijst (2) is de lijst met gebeurtenissen die gekoppeld zijn aan de in (1) geselecteerde component:</p>
 <p><img src="images/1000000000000233000000FE0E441A07.png" width="563" height="254" style="width:14.894cm;height:6.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000233000000FE0E441A07.png" /></p>
 <p>Een van de gebeurtenissen die aan de component is gekoppeld, wordt vetgedrukt weergegeven (hier: Click). Dit is de standaardgebeurtenis van de component. U kunt de handler voor deze specifieke gebeurtenis openen door te dubbelklikken op de component in het <strong>ontwerpvenster</strong>. VB.net genereert dan automatisch het skelet van de gebeurtenishandler in het codevenster en plaatst de gebruiker daarop. De handlers van de andere gebeurtenissen zijn te openen in het codevenster door de component in de lijst (1) en de gebeurtenis in (2) te selecteren. VB.net genereert dan het skelet van de gebeurtenishandler of plaatst de cursor erop als deze al was gegenereerd:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnAfficher_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> System.Object, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) <span style="color:#0000ff">Handles</span> btnAfficher.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
@@ -1623,7 +1623,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een object <i>EventArgs </i>dat de details van de gebeurtenis bevat</div></td></tr></table>
 
 <p>We zullen hier geen van deze parameters gebruiken. We hoeven nu alleen nog maar de code aan te vullen. Hier willen we een dialoogvenster weergeven met daarin de inhoud van het veld <em>txtSaisie</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnAfficher_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; de tekst weergeven die in het invoerveld is ingevoerd TxtSaisie</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        MessageBox.Show(&quot;texte saisi= &quot; + txtsaisie.Text, &quot;Vérification de la saisie&quot;, MessageBoxButtons.OK, MessageBoxIcon.Information)</span></span>
@@ -1634,7 +1634,7 @@
 <p><img src="images/10000000000001A5000000902E3884F6.png" width="421" height="144" style="width:11.137cm;height:3.81cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A5000000902E3884F6.png" /></p>
 <h3 id="533-een-andere-methode-om-gebeurtenissen-te-beheren">5.3.3. <span style="color: #4f81bd">Een andere methode om gebeurtenissen te beheren</span></h3>
 <p>Voor de knop btnAfficher heeft VS.NET de volgende code gegenereerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> InitializeComponent()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        ...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">&#x27;</span></span></span>
@@ -1657,7 +1657,7 @@
 </code></pre></div>
 
 <p>We kunnen de procedure <strong>btnAfficher_Click</strong> op een andere manier koppelen aan <strong>de Click-gebeurtenis</strong> van de knop <strong>btnAfficher</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> InitializeComponent()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        ...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">&#x27;</span></span></span>
@@ -1696,7 +1696,7 @@
   </li>
 </ul>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnAfficher_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> System.Object, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) handles E1, E2, ..., En</span></span>
 </code></pre></div>
 
@@ -1729,7 +1729,7 @@
 <p>De gebeurtenis <em>Load</em> vindt plaats nog voordat het formulier wordt weergegeven. De gebeurtenis <em>Closing</em> vindt plaats wanneer het formulier wordt gesloten. Dit sluiten kan nog programmatisch worden tegengehouden. We maken een formulier met de naam <em>Form1</em> zonder componenten:</p>
 <p><img src="images/100000000000012A000000760F61BAF0.png" width="298" height="118" style="width:7.883cm;height:3.122cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012A000000760F61BAF0.png" /></p>
 <p>We verwerken de drie voorgaande gebeurtenissen:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> Form1_Load(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) <span style="color:#0000ff">Handles</span> <span style="color:#0000ff">MyBase</span>.Load</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het formulier wordt voor het eerst geladen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        MessageBox.Show(&quot;Evt Load&quot;, &quot;Load&quot;)</span></span>
@@ -1760,7 +1760,7 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>nr.</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>type</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>naam</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>rol</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">TextBox</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">txtSaisie</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">invoerveld</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Label</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">lblControle</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft de tekst van 1 in realtime weer</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Knop</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">cmdEffacer</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om de velden 1 en 2 te wissen</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">4</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Knop</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">cmdQuitter</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om de applicatie te verlaten</div></td></tr></table>
 
 <p>De relevante code voor deze applicatie is die van de gebeurtenishandlers:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">  &#x27; klik op de knop &#x27;Afsluiten&#x27;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> cmdQuitter_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> cmdQuitter.Click</span></span>
@@ -1813,7 +1813,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">indien gelijk aan true, zal de Tab-toets een tabstop in de tekst genereren</div></td></tr></table>
 
 <p>De relevante code is die welke de klik op de knop [Ajouter] verwerkt en die welke de wijziging van het invoerveld [txtAjout] verwerkt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; eventueel btnAjouter_Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnAjouter_Click1(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnAjouter.Click</span></span>
@@ -1846,7 +1846,7 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><i>Public Sub New()</i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt een leeg ComboBox-object aan</div></td></tr></table>
 
 <p>De elementen van ComboBox zijn beschikbaar in de eigenschap <em>Items</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>Public ReadOnly Property Items As ComboBox.ObjectCollection
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">Items</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">ComboBox</span><span class="p">.</span><span class="n">ObjectCollection</span>
 </code></pre></div>
 <p>Dit is een geïndexeerde eigenschap, waarbij <em>Items(i)</em> verwijst naar het i-de element van de combobox. Stel dat <em>C</em> een combobox is en <em>C.Items</em> de lijst met elementen. We hebben de volgende eigenschappen:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">aantal elementen van de combobox</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
@@ -1891,7 +1891,7 @@
 </code></pre></div>
 
 <p>We verwerken de gebeurtenis <em>SelectedIndexChanged</em> van de keuzelijst die aangeeft dat er een nieuw item is geselecteerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> cmbNombres_SelectedIndexChanged(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> cmbNombres.SelectedIndexChanged</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het geselecteerde element is gewijzigd – we geven het weer</span></span>
@@ -1928,7 +1928,7 @@
 </ul>
 
 <p>Onder de bovenstaande voorwaarden moeten alle knoppen bij het opstarten van de applicatie uitgeschakeld zijn. De eigenschap <em>Enabled</em> van de knoppen moet dan worden ingesteld op <em>false</em>. Dit kan tijdens het ontwerpen worden gedaan, waardoor de bijbehorende code in de methode <em>InitializeComponent</em> wordt gegenereerd, of we kunnen dit zelf in de constructor doen, zoals hieronder:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het formulier wordt voor het eerst aangemaakt</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        InitializeComponent()</span></span>
@@ -1943,7 +1943,7 @@
 </code></pre></div>
 
 <p>De status van de knop <em>Ajouter</em> wordt bepaald door de inhoud van het invoerveld. Met de gebeurtenis <em>TextChanged</em> kunnen we de wijzigingen in deze inhoud volgen:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; wijziging in tekstinvoerveld</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> txtSaisie_TextChanged(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> txtSaisie.TextChanged</span></span>
@@ -1954,7 +1954,7 @@
 </code></pre></div>
 
 <p>De status van de overdrachtsknoppen hangt af van het feit of er al dan niet een item is geselecteerd in de lijst die ze beheren:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; wijziging van het geselecteerde element zonder listbox1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> listBox1_SelectedIndexChanged(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> listBox1.SelectedIndexChanged</span></span>
@@ -1974,7 +1974,7 @@
 </code></pre></div>
 
 <p>De code die hoort bij het klikken op de knop <em>Ajouter</em> is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; klik op de knop Toevoegen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnAjouter_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnAjouter.Click</span></span>
@@ -1990,7 +1990,7 @@
 </code></pre></div>
 
 <p>Let op de methode <em>Focus</em>, waarmee de „focus” op een formulierveld kan worden geplaatst. De code die hoort bij het klikken op de knoppen <em>Effacer</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; klik op knop Wissen1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnEffacer1_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnEffacer1.Click</span></span>
@@ -2008,7 +2008,7 @@
 </code></pre></div>
 
 <p>De code om de geselecteerde elementen van de ene lijst naar de andere over te zetten:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; klik op knop knop1naar2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btn1TO2_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btn1TO2.Click</span></span>
@@ -2048,7 +2048,7 @@
 </code></pre></div>
 
 <p>Allereerst maken we een methode aan</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> transfert(<span style="color:#0000ff">ByVal</span> l1 <span style="color:#0000ff">As</span> ListBox, <span style="color:#0000ff">ByVal</span> l2 <span style="color:#0000ff">As</span> ListBox)</span></span>
 </code></pre></div>
 
@@ -2059,7 +2059,7 @@
 </code></pre></div>
 
 <p>De eigenschap <em>SelectedIndex</em> heeft de waarde -1 als er momenteel geen item is geselecteerd. In de procedures</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnXTOY_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnXTOY.Click</span></span>
 </code></pre></div>
@@ -2073,7 +2073,7 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>nr.</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>type</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>naam</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>rol</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">RadioButton</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">radioButton1</div><div style="margin:0 0 0.5em 0">radioButton2</div><div style="margin:0 0 0.5em 0">radioButton3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3 keuzerondjes</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">CheckBox</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">chechBox1</div><div style="margin:0 0 0.5em 0">chechBox2</div><div style="margin:0 0 0.5em 0">chechBox3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3 selectievakjes</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ListBox</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">lstValeurs</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een lijst</div></td></tr></table>
 
 <p>Als we de drie keuzerondjes achter elkaar plaatsen, maken ze standaard deel uit van dezelfde groep. Wanneer er dus één is aangevinkt, zijn de andere dat niet. De gebeurtenis die voor deze zes besturingselementen van belang is, is de gebeurtenis <em>CheckChanged,</em> die aangeeft dat de status van het selectievakje of het keuzerondje is gewijzigd. Deze status wordt in beide gevallen weergegeven door de booleaanse eigenschap <em>Check</em>, die, indien waar, aangeeft dat het besturingselement is aangevinkt. We hebben hier één enkele methode gebruikt om de zes gebeurtenissen <em>CheckChanged</em> te verwerken, namelijk de methode <em>affiche</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">  &#x27; weergeeft</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> affiche(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> checkBox1.CheckedChanged, checkBox2.CheckedChanged, checkBox3.CheckedChanged, _</span></span>
@@ -2142,7 +2142,7 @@
 </code></pre></div>
 
 <p>De handler die de waardeveranderingen van regelaar 1 bijhoudt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; beheer van regelaar hscrollbar1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> hScrollBar1_Scroll(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.Windows.Forms.ScrollEventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> hScrollBar1.Scroll</span></span>
@@ -2154,7 +2154,7 @@
 </code></pre></div>
 
 <p>De handler die de waardeveranderingen van regelaar 2 volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; beheer van de schuifbalk hscrollbar2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> hScrollBar2_Scroll(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.Windows.Forms.ScrollEventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> hScrollBar2.Scroll</span></span>
@@ -2165,7 +2165,7 @@
 </code></pre></div>
 
 <p>De manager die de veranderingen in de besturing <em>incrémenteur</em> bijhoudt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; beheer van de incrementator</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> incrémenteur_ValueChanged(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> incrémenteur.ValueChanged</span></span>
@@ -2210,7 +2210,7 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>nr.</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>type</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>naam</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>rol</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Label</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">lblPosition</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om de positie van de muis in formulier 1, lijst 2 of knop 3 weer te geven</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ListBox</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">lstEvts</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om andere muisgebeurtenissen weer te geven dan MouseMove</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Knop</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">btnEffacer</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om de inhoud van 2 te wissen</div></td></tr></table>
 
 <p>De gebeurtenishandlers zijn als volgt. Om de muisbewegingen op de drie besturingselementen te volgen, schrijven we slechts één handler:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; evt. form1_mousemove</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> Form1_MouseMove(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> System.Object, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.Windows.Forms.MouseEventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> <span style="color:#0000ff">MyBase</span>.MouseMove, lstEvts.MouseMove, btnEffacer.MouseMove, lstEvts.MouseMove</span></span>
@@ -2233,7 +2233,7 @@
 </code></pre></div>
 
 <p>Om bovendien de muisbewegingen (in en uit) op lijst 2 te detecteren, verwerken we de gebeurtenissen <strong>MouseEnter</strong> en <strong>MouseLeave</strong> uit diezelfde lijst:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; event lstEvts_MouseEnter</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> lstEvts_MouseEnter(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> System.Object, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> lstEvts.MouseEnter</span></span>
@@ -2255,7 +2255,7 @@
 
 <p><img src="images/100000000000012F000000656A499DE5.png" width="303" height="101" style="width:8.015cm;height:2.672cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012F000000656A499DE5.png" /></p>
 <p>Om klikken op het formulier te verwerken, verwerken we de gebeurtenissen <em>MouseDown</em> en <em>MouseUp</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; gebeurtenis Form1_MouseDown</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> Form1_MouseDown(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> System.Object, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.Windows.Forms.MouseEventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> <span style="color:#0000ff">MyBase</span>.MouseDown</span></span>
@@ -2271,7 +2271,7 @@
 
 <p><img src="images/10000000000000D70000005FC02CE181.png" width="215" height="95" style="width:5.689cm;height:2.514cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D70000005FC02CE181.png" /></p>
 <p>Tot slot de code voor de klikhandler op de knop <em>Effacer</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; gebeurtenis btnEffacer_Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnEffacer_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> System.Object, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnEffacer.Click</span></span>
@@ -2307,14 +2307,14 @@
 <p>Als je de applicatie start met Ctrl-F5, krijg je een formulier te zien met een menu dat voorlopig nog niets doet. De menuopties worden behandeld als componenten: ze hebben eigenschappen en gebeurtenissen. Selecteer in [fenêtre de code] de component mnuA1 en selecteer vervolgens de bijbehorende gebeurtenissen:</p>
 <p><img src="images/100000000000023A0000009F2841D833.png" width="570" height="159" style="width:15.079cm;height:4.207cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000023A0000009F2841D833.png" /></p>
 <p>Als hierboven de gebeurtenis <em>Click</em> wordt gegenereerd, genereert VS.NET automatisch de volgende procedure:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> mnuA1_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) <span style="color:#0000ff">Handles</span> mnuA.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">....</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
 </code></pre></div>
 
 <p>We zouden op deze manier voor alle menuopties te werk kunnen gaan. Hier kan voor alle opties dezelfde procedure worden gebruikt. Daarom hernoemen we de vorige procedure <em>naar affiche</em> en definiëren we de gebeurtenissen die deze procedure afhandelt:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> affiche(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> mnuA1.Click, mnuA2.Click, mnuB1.Click, mnuB2.Click, mnuB31.Click, mnuB32.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; geeft in TextBox de naam van het geselecteerde submenu weer</span></span>
@@ -2325,7 +2325,7 @@
 <p>Bij deze methode geven we alleen de eigenschap <em>Text</em> van de menuoptie weer bij de bron van de gebeurtenis. De bron van de gebeurtenis <em>sender</em> is van het type <em>object</em>. De menuopties zijn van het type <em>MenuItem</em>, dus moeten we hier een typeconversie uitvoeren van <em>object</em> naar <em>MenuItem</em>. Start de toepassing en selecteer de optie A1 om het volgende bericht te krijgen:</p>
 <p><img src="images/100000000000008B00000057BB0046BA.png" width="139" height="87" style="width:3.678cm;height:2.302cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000008B00000057BB0046BA.png" /></p>
 <p>De relevante code van deze applicatie is, naast die van de methode <em>affiche</em>, de code voor het opbouwen van het menu in de formulierbouwer (<em>InitializeComponent</em>):</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> InitializeComponent()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Me</span>.mainMenu1 = <span style="color:#0000ff">New</span> System.Windows.Forms.MainMenu</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Me</span>.mnuA = <span style="color:#0000ff">New</span> System.Windows.Forms.MenuItem</span></span>
@@ -2447,7 +2447,7 @@
 <p>Wanneer ze uit de &quot;ToolBox&quot; worden gehaald en op het formulier worden geplaatst, worden ze in een apart gebied onderaan het formulier geplaatst. De &quot;Dialog&quot;-componenten worden uit de &quot;ToolBox&quot; gehaald:</p>
 <p><img src="images/100000000000009E00000079E170DE3C.png" width="158" height="121" style="width:4.18cm;height:3.201cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000009E00000079E170DE3C.png" /></p>
 <p>De code van de knop <em>Effacer</em> is eenvoudig:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnEffacer_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnEffacer.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het invoerveld wordt gewist</span></span>
@@ -2472,7 +2472,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-70-1" name="__codelineno-70-1" href="#__codelineno-70-1"></a>string FileName
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de door de gebruiker opgegeven naam van het back-upbestand</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-71-1" name="__codelineno-71-1" href="#__codelineno-71-1"></a>DialogResult.ShowDialog()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-71-1" name="__codelineno-71-1" href="#__codelineno-71-1"></a><span class="n">DialogResult</span><span class="p">.</span><span class="n">ShowDialog</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">methode die het dialoogvenster voor het opslaan weergeeft. Levert een resultaat van het type DialogResult op.</div></td></tr></table>
 
@@ -2494,7 +2494,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">knoppen <b>Opslaan/Annuleren</b>. Als de knop <i>Enregistrer </i>wordt gebruikt, levert de functie <i>ShowDialog </i>het resultaat <b>DialogResult.OK</b> op</div></td></tr></table>
 
 <p>De opslagprocedure kan als volgt worden geschreven:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnSauvegarder_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnSauvegarder.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het invoerveld wordt opgeslagen in een tekstbestand</span></span>
@@ -2555,7 +2555,7 @@
   </li>
 </ul>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">If</span> saveFileDialog1.ShowDialog() = DialogResult.OK <span style="color:#0000ff">Then</span></span></span>
 </code></pre></div>
 
@@ -2580,7 +2580,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-82-1" name="__codelineno-82-1" href="#__codelineno-82-1"></a>string FileName
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">de door de gebruiker opgegeven naam van het te openen bestand</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-83-1" name="__codelineno-83-1" href="#__codelineno-83-1"></a>DialogResult.ShowDialog()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-83-1" name="__codelineno-83-1" href="#__codelineno-83-1"></a><span class="n">DialogResult</span><span class="p">.</span><span class="n">ShowDialog</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">methode die het dialoogvenster voor het opslaan weergeeft. Levert een resultaat van het type <i>DialogResult</i> op.</div></td></tr></table>
 
@@ -2602,7 +2602,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">knoppen <b>Openen/Annuleren</b>. Als de knop <i>Ouvrir </i>wordt gebruikt, levert de functie <i>ShowDialog </i>het resultaat <b>DialogResult.OK</b> op</div></td></tr></table>
 
 <p>De procedure voor het openen kan als volgt worden geschreven:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnCharger_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnCharger.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; een tekstbestand in het invoerveld laden</span></span>
@@ -2662,7 +2662,7 @@
   </li>
 </ul>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">If</span> openFileDialog1.ShowDialog() = DialogResult.OK <span style="color:#0000ff">Then</span></span></span>
 </code></pre></div>
 
@@ -2692,7 +2692,7 @@
 <p>Als de gebruiker het dialoogvenster verlaat met de knop <em>OK</em>, is het resultaat van de methode <em>ShowDialog DialogResult.OK</em> en staat de gekozen kleur in de eigenschap <em>Color</em> van het gebruikte object <em>ColorDialog</em>. Met de methode <em>ShowDialog</em> van de klasse <em>FontDialog</em> kan een lettertype worden gekozen:</p>
 <p><img src="images/10000000000001B100000157DA8B42CE.png" width="433" height="343" style="width:11.455cm;height:9.073cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B100000157DA8B42CE.png" /></p>
 <p>Als de gebruiker het dialoogvenster sluit met de knop <em>OK</em>, is het resultaat van de methode <em>ShowDialog DialogResult.OK</em> en staat het gekozen lettertype in de eigenschap <em>Font</em> van het gebruikte object <em>FontDialog</em>. We hebben de elementen om klikken op de knoppen <em>Couleur</em> en <em>Police</em> te verwerken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnCouleur_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnCouleur.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; tekstkleur kiezen</span></span>
@@ -2740,7 +2740,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt de timer actief (true) of inactief (false)</div></td></tr></table>
 
 <p>In ons voorbeeld heet de timer <em>timer1</em> en is <em>timer1.Interval</em> ingesteld op 1000 ms (1 s). De gebeurtenis <em>Tick</em> zal dus elke seconde plaatsvinden. Het klikken op de knop Stop/Start wordt verwerkt door de volgende procedure:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> btnArretMarche_Click(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> btnArretMarche.Click</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; uit of aan?</span></span>
@@ -2783,7 +2783,7 @@
   </li>
 </ul>
 
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> Timer1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">Inherits</span> System.Windows.Forms.Form</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">Private</span> <span style="color:#0000ff">WithEvents</span> timer1 <span style="color:#0000ff">As</span> System.Windows.Forms.Timer</span></span>
@@ -2797,7 +2797,7 @@
 </code></pre></div>
 
 <p>Het bovenstaande attribuut <em>début</em> is bekend in alle methoden van de klasse. We moeten nu nog de gebeurtenis <em>Tick</em> op het object <em>timer1</em> afhandelen, een gebeurtenis die elke seconde plaatsvindt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> timer1_Tick(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> e <span style="color:#0000ff">As</span> System.EventArgs) _</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Handles</span> timer1.Tick</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; er is één seconde verstreken</span></span>
@@ -2849,7 +2849,7 @@
 
 <p><img src="images/10000000000001960000011D362EB790.png" width="406" height="285" style="width:10.74cm;height:7.539cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001960000011D362EB790.png" /></p>
 <p>Het programma staat hieronder. Het maakt gebruik van de klasse <em>impot</em> die in het hoofdstuk over klassen is aangemaakt. Een deel van de code die automatisch door VS.NET wordt gegenereerd, is hier niet weergegeven.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System.Drawing;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">using</span> System.Collections;</span></span>
@@ -2910,13 +2910,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span> </span></span>
 </code></pre></div>
 
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">Protected</span> <span style="color:#0000ff">Overloads</span> <span style="color:#0000ff">Sub</span> Dispose(<span style="color:#0000ff">ByVal</span> disposing <span style="color:#0000ff">As</span> <span style="color:#0000ff">Boolean</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">....</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
 </code></pre></div>
 
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#0000ff">Private</span> <span style="color:#0000ff">Sub</span> InitializeComponent()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Me</span>.btnQuitter = <span style="color:#0000ff">New</span> System.Windows.Forms.Button</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Me</span>.groupBox1 = <span style="color:#0000ff">New</span> System.Windows.Forms.GroupBox</span></span>

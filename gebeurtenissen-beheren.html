@@ -735,7 +735,7 @@
 <p>In het vorige hoofdstuk hebben we het begrip ‘gebeurtenissen gekoppeld aan componenten’ besproken. We gaan nu bekijken hoe we gebeurtenissen in onze eigen klassen kunnen aanmaken. Dit is een moeilijk begrip dat niet interessant is voor beginnende ontwikkelaars; zij kunnen beter direct doorgaan naar het volgende hoofdstuk.</p>
 <h2 id="61-delegate-objecten">6.1. <span style="color: #4f81bd">Delegate-objecten</span></h2>
 <p>De instructie</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>    Delegate Function opération(ByVal n1 As Integer, ByVal n2 As Integer) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="w">    </span><span class="k">Delegate</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">opération</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">n1</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">n2</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 <p>definieert een type met de naam <em>opération</em>, dat in feite een functieprototype is dat twee gehele getallen accepteert en een geheel getal retourneert. Het is het sleutelwoord <span style="color: #0000ff">delegate </span>dat van <em>opération</em> een functieprototypedefinitie maakt. Het type [opération] kan als volgt aan een variabele worden toegewezen:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
@@ -749,7 +749,7 @@
 </code></pre></div>
 
 <p>De delegate [opération] is gedefinieerd als een functie die twee parameters van het type [integer] ontvangt en een resultaat van hetzelfde type retourneert. De hierboven genoemde instantie [op] wordt dus als een dergelijke functie gebruikt. Laten we het volgende voorbeeld bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; gedelegeerde functies</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -813,13 +813,13 @@
 <p>Zoals we in het volgende voorbeeld zullen zien, wordt het vooral gebruikt voor het beheer van gebeurtenissen. Een klasse van het type <em>C1</em> kan gebeurtenissen van het type <em>evti</em> genereren. Bij een gebeurtenis van het type <em>evti</em> zal een object van het type <em>C1</em> de uitvoering van een object van het type <em>evtiDéclenché (dat zelf</em> van het type <em>delegate is</em>) starten. Alle functies die zijn geregistreerd in het delegate-object <em>evtiDéclenché</em> worden dan uitgevoerd. Als een object van <em>het type C2,</em> dat gebruikmaakt van een object van <em>het type C1,</em> op de hoogte wil worden gesteld van het optreden van de gebeurtenis <em>evti</em> op het object van het type <em>C1</em>, zal het een van zijn methoden <em>C2.f</em> registreren in het gedelegeerde object <em>C1.evtiDéclenché</em> van het object <em>C1</em>, zodat de methode <em>C2.f</em> wordt uitgevoerd telkens wanneer degebeurtenis <em>evti</em> zich voordoet op het object <em>C1</em>. Aangezien het gedelegeerde object <em>C1.evtiDéclenché</em> meerdere functies kan registreren, kunnen verschillende objecten <em>Ci</em> zich registreren bij de delegatie <em>C1.evtiDéclenché</em> om op de hoogte te worden gesteld van de gebeurtenis <em>evti</em> op <em>C1</em>. </p>
 <h3 id="621-aangifte-van-een-gebeurtenis">6.2.1. <span style="color: #4f81bd">Aangifte van een gebeurtenis</span></h3>
 <p>Een gebeurtenis wordt als volgt gemeld (1):</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Delegate</span> <span style="color:#0000ff">Sub</span> proc(<span style="color:#0000ff">liste d&#x27;arguments</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Public Event événement as proc</span></span>
 </code></pre></div>
 
 <p>of (2)</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">Public Event événement(<span style="color:#0000ff">liste d&#x27;arguments</span>)</span></span>
 </code></pre></div>
 
@@ -838,7 +838,7 @@
 <p>Er kunnen zoveel handlers aan een gebeurtenis worden gekoppeld als men wil. Ze worden allemaal uitgevoerd wanneer de gebeurtenis waaraan ze zijn gekoppeld, wordt geactiveerd.</p>
 <h3 id="623-een-gebeurtenis-activeren">6.2.3. <span style="color: #4f81bd">Een gebeurtenis activeren</span></h3>
 <p>Om een gebeurtenis programmatisch te activeren, gebruikt men de instructie [RaiseEvent]:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>RaiseEvent eventname[( argumentlist )]
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">RaiseEvent</span><span class="w"> </span><span class="n">eventname</span><span class="o">[</span><span class="p">(</span><span class="w"> </span><span class="n">argumentlist</span><span class="w"> </span><span class="p">)</span><span class="o">]</span>
 </code></pre></div>
 <ul>
   <li><b>eventname</b>: gebeurtenisvariabele (gedeclareerd met het sleutelwoord Event)
@@ -850,7 +850,7 @@
 <p>Alle handlers die via de instructie AddHandler aan de gebeurtenis zijn gekoppeld, worden aangeroepen. Zij ontvangen als parameters de parameters die in de handtekening van de gebeurtenis zijn gedefinieerd.</p>
 <h3 id="624-een-voorbeeld">6.2.4. <span style="color: #4f81bd">Een voorbeeld</span></h3>
 <p>Laten we het volgende voorbeeld eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27;gebeurtenisafhandeling</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -957,7 +957,7 @@
 </code></pre></div>
 
 <p>De bovenstaande code is vrij complex. Laten we deze eens nader bekijken. In een gebeurtenisbeheer is er een gebeurtenisverzender (<em>sender</em>) die de details van de gebeurtenissen (<em>EventArgs</em>) verstuurt naar abonnees die hebben aangegeven geïnteresseerd te zijn in de betreffende gebeurtenissen. De klasse die de gebeurtenissen verzendt, is hier als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> émetteur</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; de klasse die een gebeurtenis genereert</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; attribuut</span></span>
@@ -989,7 +989,7 @@
 </code></pre></div>
 
 <p>Elk object <em>émetteur</em> heeft een <em>nom dat</em> bij aanmaak wordt vastgelegd. De methode <em>ToString</em> is zodanig geherdefinieerd dat bij het omzetten van een object <em>émetteur</em> naar <em>string,</em> de naam ervan wordt overgenomen. De klasse definieert een gebeurtenis:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; het prototype van de functies die de gebeurtenis verwerken</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Delegate</span> <span style="color:#0000ff">Sub</span> _evtHandler(<span style="color:#0000ff">ByVal</span> sender <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>, <span style="color:#0000ff">ByVal</span> evt <span style="color:#0000ff">As</span> myEventArgs)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -998,7 +998,7 @@
 </code></pre></div>
 
 <p>Het eerste argument van een functie die een gebeurtenis verwerkt, is het object dat de gebeurtenis genereert. Het tweede argument is van het type <em>myEventArgs</em>, een object dat details over de gebeurtenis geeft en waarop we later terugkomen. Om een gebeurtenis van buitenaf te kunnen activeren vanuit een object <em>émetteur</em>, voegen we de methode <em>envoyerEvt</em> toe aan de klasse:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; methode om het genereren van een gebeurtenis aan te vragen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> envoyerEvt(<span style="color:#0000ff">ByVal</span> evt <span style="color:#0000ff">As</span> myEventArgs)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; alle abonnees worden op de hoogte gebracht</span></span>
@@ -1008,7 +1008,7 @@
 </code></pre></div>
 
 <p>We moeten definiëren welk type gebeurtenissen door de klasse <em>émetteur</em> worden geactiveerd. Hiervoor hebben we de klasse <em>myEventArgs</em> gedefinieerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> myEventArgs</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; de klasse van een gebeurtenis</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; attribuut</span></span>
@@ -1028,7 +1028,7 @@
 
 <p>De gebeurtenissen die voor ons van belang zijn, zijn foutieve toetsaanslagen. We vragen een gebruiker om gehele getallen in te voeren via het toetsenbord en zodra hij een tekenreeks invoert die geen geheel getal vertegenwoordigt, wordt er een gebeurtenis geactiveerd. Als detail van de gebeurtenis volstaat het om de foutieve invoer te vermelden. Dit is de betekenis van het attribuut <em>_saisie</em> van de klasse. Er wordt dus een object <em>myEventArgs</em> aangemaakt met de foutieve invoer als parameter. Daarnaast herdefiniëren we de methode <em>ToString</em>, zodat wanneer een object <em>myEventArgs</em> in een tekenreeks wordt omgezet, het attribuut <em>_saisie</em> wordt verkregen. </p>
 <p>We hebben de verzender van de gebeurtenissen en het type gebeurtenissen dat deze verzendt gedefinieerd. Vervolgens definiëren we het type abonnees dat geïnteresseerd is in deze gebeurtenissen.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; een klasse voor de afhandeling van de gebeurtenis</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> souscripteur</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; attribuut</span></span>
@@ -1060,7 +1060,7 @@
 </code></pre></div>
 
 <p>De bij de zender geregistreerde functie is <em>traitementEvt</em>. Deze methode van de klasse <em>souscripteur</em> geeft de twee ontvangen argumenten weer (<em>sender</em>, <em>evt</em>) evenals de naam van de ontvanger (<em>nom</em>). Het type van de gegenereerde gebeurtenissen, het type van de verzender van deze gebeurtenissen en het type van de abonnees zijn gedefinieerd. We hoeven ze nu alleen nog maar te implementeren:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; een testprogramma</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> test</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shared</span> <span style="color:#0000ff">Sub</span> Main()</span></span>

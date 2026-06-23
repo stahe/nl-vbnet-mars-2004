@@ -941,61 +941,61 @@
 <h2 id="43-de-klasse-string">4.3. <span style="color: #4f81bd">De klasse String</span></h2>
 <p>De klasse <strong>String</strong> beschikt over talrijke eigenschappen en methoden. Hier volgen er enkele:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Public ReadOnly Property Length As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">Length</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">aantal tekens in de tekenreeks</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Public Default ReadOnly Property 
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Chars(ByVal index As Integer) As Char
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Default</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nf">Chars</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Char</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">standaard geïndexeerde eigenschap. [String].Chars(i) is het teken met nummer i in de tekenreeks</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Public Function EndsWith(ByVal value As String) 
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">EndsWith</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">geeft ‘waar’ terug als de tekenreeks eindigt op waarde</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Public Function StartsWith(ByVal value As String) 
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">StartsWith</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">is waar als de tekenreeks begint met de waarde</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Overloads Public Function Equals(ByVal value 
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>As String) As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Equals</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">geeft &#x27;waar&#x27; terug als de tekenreeks gelijk is aan &#x27;value&#x27;</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Overloads Public Function IndexOf(ByVal value 
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>As String) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">IndexOf</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">geeft de eerste positie in de tekenreeks &#x27;value&#x27; weer – het zoeken begint bij teken nr. 0</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Overloads Public Function IndexOf(ByVal value 
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>As String,ByVal startIndex As Integer) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">IndexOf</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">startIndex</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">geeft de eerste positie in de tekenreeks &#x27;value&#x27; weer – de zoekopdracht begint bij teken nr. </span>startIndex</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Overloads Public Shared Function 
-<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>Join(ByVal separator As String,ByVal value() 
-<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>As String) As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="nf">Join</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">separator</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">klassemethode - retourneert een tekenreeks die het resultaat is van het samenvoegen van de waarden uit de array value met het scheidingsteken separator</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Overloads Public Function Replace(ByVal oldChar 
-<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>As Char,ByVal newChar As Char) As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Replace</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">oldChar</span><span class="w"> </span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Char</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">newChar</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Char</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">geeft een kopie van de huidige tekenreeks terug, waarbij het teken oldChar is vervangen door het teken newChar</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>Overloads Public Function Split(ByVal ParamArray
-<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>separator() As Char) As String()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Split</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="k">ParamArray</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">separator</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Char</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">de tekenreeks wordt gezien als een reeks velden, gescheiden door de tekens in de array separator. Het resultaat is de array van deze velden</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Overloads Public Function Substring(
-<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>ByVal startIndex As Integer,ByVal length As Integer) 
-<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Substring</span><span class="p">(</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="k">ByVal</span><span class="w"> </span><span class="n">startIndex</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">length</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">substring van de huidige tekenreeks die begint op positie startIndex en length tekens lang is</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Overloads Public Function ToLower() 
-<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ToLower</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">zet de huidige tekenreeks in kleine letters</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Overloads Public Function ToUpper() 
-<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ToUpper</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">zet de huidige tekenreeks in hoofdletters</span></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>Overloads Public Function Trim() 
-<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Trim</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><span style="color: #000000">verwijdert de spaties aan het begin en einde van de huidige tekenreeks</span></div></td></tr></table>
 
@@ -1008,7 +1008,7 @@
 </ul>
 
 <p>Laten we het volgende voorbeeld eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1048,30 +1048,30 @@
 </code></pre></div>
 
 <p>De uitvoering levert de volgende resultaten op:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>dos&gt;vbc string1.vb
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="n">dos</span><span class="o">&gt;</span><span class="n">vbc</span><span class="w"> </span><span class="n">string1</span><span class="p">.</span><span class="n">vb</span>
 <a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>
-<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>dos&gt;string1
-<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>uneChaine=l&#39;oiseau vole au-dessus des nuages
-<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>uneChaine.Length=34
-<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>chaine[10]=o
-<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a>uneChaine.IndexOf(&quot;vole&quot;)=9
-<a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>uneChaine.IndexOf(&quot;x&quot;)=-1
-<a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>uneChaine.LastIndexOf(&#39;a&#39;)=30
-<a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a>uneChaine.LastIndexOf(&#39;x&#39;)=-1
-<a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a>uneChaine.Substring(4,7)=seau vo
-<a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a>uneChaine.ToUpper()=L&#39;OISEAU VOLE AU-DESSUS DES NUAGES
-<a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a>uneChaine.ToLower()=l&#39;oiseau vole au-dessus des nuages
-<a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a>uneChaine.Replace(&#39;a&#39;,&#39;A&#39;)=l&#39;oiseAu vole Au-dessus des nuAges
-<a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a>champs[0]=[l&#39;oiseau]
-<a id="__codelineno-14-16" name="__codelineno-14-16" href="#__codelineno-14-16"></a>champs[1]=[vole]
-<a id="__codelineno-14-17" name="__codelineno-14-17" href="#__codelineno-14-17"></a>champs[2]=[au-dessus]
-<a id="__codelineno-14-18" name="__codelineno-14-18" href="#__codelineno-14-18"></a>champs[3]=[des]
-<a id="__codelineno-14-19" name="__codelineno-14-19" href="#__codelineno-14-19"></a>champs[4]=[nuages]
-<a id="__codelineno-14-20" name="__codelineno-14-20" href="#__codelineno-14-20"></a>Join(&quot;:&quot;,champs)=l&#39;oiseau:vole:au-dessus:des:nuages
-<a id="__codelineno-14-21" name="__codelineno-14-21" href="#__codelineno-14-21"></a>(&quot;  abc  &quot;).Trim()=[abc]
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="n">dos</span><span class="o">&gt;</span><span class="n">string1</span>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="n">uneChaine</span><span class="o">=</span><span class="n">l</span><span class="c">&#39;oiseau vole au-dessus des nuages</span>
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">Length</span><span class="o">=</span><span class="mi">34</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="n">chaine</span><span class="o">[</span><span class="mi">10</span><span class="o">]=</span><span class="n">o</span>
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">IndexOf</span><span class="p">(</span><span class="s">&quot;vole&quot;</span><span class="p">)</span><span class="o">=</span><span class="mi">9</span>
+<a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">IndexOf</span><span class="p">(</span><span class="s">&quot;x&quot;</span><span class="p">)</span><span class="o">=-</span><span class="mi">1</span>
+<a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">LastIndexOf</span><span class="p">(</span><span class="c">&#39;a&#39;)=30</span>
+<a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">LastIndexOf</span><span class="p">(</span><span class="c">&#39;x&#39;)=-1</span>
+<a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">Substring</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span><span class="mi">7</span><span class="p">)</span><span class="o">=</span><span class="n">seau</span><span class="w"> </span><span class="n">vo</span>
+<a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">ToUpper</span><span class="p">()</span><span class="o">=</span><span class="n">L</span><span class="c">&#39;OISEAU VOLE AU-DESSUS DES NUAGES</span>
+<a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">ToLower</span><span class="p">()</span><span class="o">=</span><span class="n">l</span><span class="c">&#39;oiseau vole au-dessus des nuages</span>
+<a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a><span class="n">uneChaine</span><span class="p">.</span><span class="n">Replace</span><span class="p">(</span><span class="c">&#39;a&#39;,&#39;A&#39;)=l&#39;oiseAu vole Au-dessus des nuAges</span>
+<a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a><span class="n">champs</span><span class="o">[</span><span class="mi">0</span><span class="o">]=[</span><span class="n">l</span><span class="c">&#39;oiseau]</span>
+<a id="__codelineno-14-16" name="__codelineno-14-16" href="#__codelineno-14-16"></a><span class="n">champs</span><span class="o">[</span><span class="mi">1</span><span class="o">]=[</span><span class="n">vole</span><span class="o">]</span>
+<a id="__codelineno-14-17" name="__codelineno-14-17" href="#__codelineno-14-17"></a><span class="n">champs</span><span class="o">[</span><span class="mi">2</span><span class="o">]=[</span><span class="n">au</span><span class="o">-</span><span class="n">dessus</span><span class="o">]</span>
+<a id="__codelineno-14-18" name="__codelineno-14-18" href="#__codelineno-14-18"></a><span class="n">champs</span><span class="o">[</span><span class="mi">3</span><span class="o">]=[</span><span class="n">des</span><span class="o">]</span>
+<a id="__codelineno-14-19" name="__codelineno-14-19" href="#__codelineno-14-19"></a><span class="n">champs</span><span class="o">[</span><span class="mi">4</span><span class="o">]=[</span><span class="n">nuages</span><span class="o">]</span>
+<a id="__codelineno-14-20" name="__codelineno-14-20" href="#__codelineno-14-20"></a><span class="n">Join</span><span class="p">(</span><span class="s">&quot;:&quot;</span><span class="p">,</span><span class="n">champs</span><span class="p">)</span><span class="o">=</span><span class="n">l</span><span class="c">&#39;oiseau:vole:au-dessus:des:nuages</span>
+<a id="__codelineno-14-21" name="__codelineno-14-21" href="#__codelineno-14-21"></a><span class="p">(</span><span class="s">&quot;  abc  &quot;</span><span class="p">).</span><span class="n">Trim</span><span class="p">()</span><span class="o">=[</span><span class="n">abc</span><span class="o">]</span>
 </code></pre></div>
 <p>Laten we eens een nieuw voorbeeld bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1106,7 +1106,7 @@
 <a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>join=[un:deux::trois:]
 </code></pre></div>
 <p>Met de methode <strong>Split</strong> van de klasse <em>String</em> kunnen de velden van een tekenreeks in een array worden geplaatst. De definitie van de hier gebruikte methode is als volgt:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Overloads Public Function Split(ByVal ParamArray separator() As Char) As String()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Split</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="k">ParamArray</span><span class="w"> </span><span class="n">separator</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Char</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">()</span>
 </code></pre></div>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>separator
@@ -1118,7 +1118,7 @@
 
 <p>De methode <strong>Join</strong> is een statische methode van de klasse <em>String</em>:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>Overloads Public Shared Function Join(ByVal separator As String,ByVal value() As String) As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Join</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">separator</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td></tr></table>
 
@@ -1136,25 +1136,25 @@
 <h2 id="44-de-klasse-array">4.4. <span style="color: #4f81bd">De klasse Array</span></h2>
 <p>De klasse <strong>Array</strong> implementeert een array. In ons voorbeeld gebruiken we de volgende eigenschappen en methoden:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Public ReadOnly Property Length As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">Length</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">eigenschap – aantal elementen in de array</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Overloads Public Shared Function BinarySearch
-<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>(ByVal array As Array,ByVal index As Integer,
-<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>ByVal length As Integer,ByVal value As Object) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">BinarySearch</span>
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">array</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">Array</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">,</span>
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a><span class="k">ByVal</span><span class="w"> </span><span class="n">length</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">klassemethode - geeft de positie van <i>value </i>in de gesorteerde array <i>array </i>weer - zoekt vanaf de positie <i>index </i>en met <i>length </i>elementen</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Overloads Public Shared Sub Copy(ByVal sourceArray 
-<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>As Array,ByVal destinationArray As Array,
-<a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>ByVal length As Integer)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Copy</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">sourceArray</span><span class="w"> </span>
+<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="ow">As</span><span class="w"> </span><span class="n">Array</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">destinationArray</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">Array</span><span class="p">,</span>
+<a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a><span class="k">ByVal</span><span class="w"> </span><span class="n">length</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">klassemethode - kopieert elementen van <i>length </i>uit <i>sourceArray </i>naar <i>destinationArray </i>- <i>destinationArray </i>wordt hiervoor aangemaakt</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Overloads Public Shared Sub Sort(ByVal array As Array)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Sort</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">array</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">Array</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">klassenmethode - sorteert de array <i>array </i>- deze moet een gegevenstype bevatten met een standaard sorteerfunctie (tekenreeksen, getallen).</div></td></tr></table>
 
 <p>Het volgende programma illustreert het gebruik van de klasse <em>Array</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1301,61 +1301,61 @@
 <h2 id="45-de-klasse-arraylist">4.5. <span style="color: #4f81bd">De klasse ArrayList</span></h2>
 <p>Met de klasse <em>ArrayList</em> kunnen arrays met variabele grootte tijdens de uitvoering van het programma worden geïmplementeerd, wat met de vorige klasse <em>Array</em> niet mogelijk is. Hieronder volgen enkele veelgebruikte eigenschappen en methoden:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>Public Sub New()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt een lege lijst aan</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>Public Overridable ReadOnly Property Count 
-<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>As Integer  Implements ICollection.Count
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">Count</span><span class="w"> </span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="w">  </span><span class="k">Implements</span><span class="w"> </span><span class="n">ICollection</span><span class="p">.</span><span class="n">Count</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">aantal elementen in de verzameling</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>Public Overridable Function Add(ByVal value 
-<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>As Object) As Integer Implements IList.Add
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Add</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span>
+<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="w"> </span><span class="k">Implements</span><span class="w"> </span><span class="n">IList</span><span class="p">.</span><span class="n">Add</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">voegt het object &#x27;value&#x27; toe aan het einde van de verzameling</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>Public Overridable Sub Clear() 
-<a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a>Implements IList.Clear
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Clear</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a><span class="k">Implements</span><span class="w"> </span><span class="n">IList</span><span class="p">.</span><span class="n">Clear</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">wist de lijst</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>Overloads Public Overridable Function 
-<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a>IndexOf(ByVal value As Object) As Integer 
-<a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a>Implements IList.IndexOf
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="nf">IndexOf</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="w"> </span>
+<a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a><span class="k">Implements</span><span class="w"> </span><span class="n">IList</span><span class="p">.</span><span class="n">IndexOf</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">index van het object &#x27;value&#x27; in de lijst of -1 als het niet bestaat</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>Overloads Public Overridable Function 
-<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a>IndexOf(ByVal value As Object, ByVal startIndex 
-<a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a>As Integer) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="nf">IndexOf</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">startIndex</span><span class="w"> </span>
+<a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">idem, maar zoekend vanaf element nr. startIndex</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>Overloads Public Overridable Function 
-<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>LastIndexOf(ByVal value As Object) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a><span class="nf">LastIndexOf</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">idem, maar geeft de index van de laatste keer dat &#x27;value&#x27; in de lijst voorkomt</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>Overloads Public Overridable Function 
-<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>LastIndexOf(ByVal value As Object, ByVal startIndex As Integer) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a><span class="nf">LastIndexOf</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">,</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">startIndex</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">idem, maar zoekend vanaf element nr. startIndex</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>Public Overridable Sub Remove( ByVal obj As Object)
-<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>Implements IList.Remove
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Remove</span><span class="p">(</span><span class="w"> </span><span class="k">ByVal</span><span class="w"> </span><span class="n">obj</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span>
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a><span class="k">Implements</span><span class="w"> </span><span class="n">IList</span><span class="p">.</span><span class="n">Remove</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">verwijder het object obj als het in de lijst voorkomt</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>Public Overridable Sub RemoveAt(ByVal index As Integer) 
-<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>Implements IList.RemoveAt
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">RemoveAt</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">index</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span><span class="w"> </span>
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a><span class="k">Implements</span><span class="w"> </span><span class="n">IList</span><span class="p">.</span><span class="n">RemoveAt</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">verwijdert het element met index uit de lijst</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Overloads Public Overridable Function 
-<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>BinarySearch(ByVal value As Object) As Integer
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a><span class="nf">BinarySearch</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft de positie van het object &#x27;value&#x27; in de lijst terug, of -1 als het er niet in voorkomt. De lijst moet gesorteerd zijn</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>Overloads Public Overridable Sub Sort()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Sort</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">sorteert de lijst. Deze moet objecten bevatten met een vooraf gedefinieerde volgorde (tekenreeksen, getallen)</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>Overloads Public Overridable Sub 
-<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>Sort(ByVal comparer As IComparer)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span>
+<a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a><span class="nf">Sort</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">comparer</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">IComparer</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">sorteert de lijst volgens de volgorde die door de functie ‘vergelijken’ is vastgesteld</div></td></tr></table>
 
 <p>Laten we het voorbeeld met objecten van het type <em>Array</em> nog eens bekijken en het nu toepassen op objecten van het type <em>ArrayList</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1474,49 +1474,49 @@
 
 <p>De sleutels zijn uniek, c.a.d, wat betekent dat er geen twee identieke sleutels kunnen zijn. De belangrijkste methoden en eigenschappen van de klasse <strong>Hashtable</strong> zijn de volgende:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>Public Sub New()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt een leeg woordenboek aan</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>Public Overridable Sub Add(ByVal key As
-<a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>Object,ByVal value As Object) 
-<a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a>Implements IDictionary.Add
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Add</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="ow">As</span>
+<a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a><span class="kt">Object</span><span class="p">,</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span>
+<a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a><span class="k">Implements</span><span class="w"> </span><span class="n">IDictionary</span><span class="p">.</span><span class="n">Add</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">voegt een regel (key, value) toe aan het woordenboek, waarbij key en value verwijzingen naar objecten zijn.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>Public Overridable Sub Remove
-<a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>(ByVal key As Object) Implements IDictionary.Remove
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Remove</span>
+<a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="k">Implements</span><span class="w"> </span><span class="n">IDictionary</span><span class="p">.</span><span class="n">Remove</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">verwijdert de regel met sleutel=key uit het woordenboek</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>Public Overridable Sub Clear() 
-<a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a>Implements IDictionary.Clear
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Clear</span><span class="p">()</span><span class="w"> </span>
+<a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a><span class="k">Implements</span><span class="w"> </span><span class="n">IDictionary</span><span class="p">.</span><span class="n">Clear</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">maakt het woordenboek leeg</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>Public Overridable Function ContainsKey
-<a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a>(ByVal key As Object) As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ContainsKey</span>
+<a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft &#x27;true&#x27; terug als de sleutel &#x27;key&#x27; in het woordenboek voorkomt.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>Public Overridable Function 
-<a id="__codelineno-47-2" name="__codelineno-47-2" href="#__codelineno-47-2"></a>ContainsValue(ByVal value As Object) As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span>
+<a id="__codelineno-47-2" name="__codelineno-47-2" href="#__codelineno-47-2"></a><span class="nf">ContainsValue</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geeft &#x27;true&#x27; terug als de waarde &#x27;value&#x27; in het woordenboek voorkomt.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>Public Overridable ReadOnly Property 
-<a id="__codelineno-48-2" name="__codelineno-48-2" href="#__codelineno-48-2"></a>Count As Integer  Implements ICollection.Count
+<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span>
+<a id="__codelineno-48-2" name="__codelineno-48-2" href="#__codelineno-48-2"></a><span class="nf">Count</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="w">  </span><span class="k">Implements</span><span class="w"> </span><span class="n">ICollection</span><span class="p">.</span><span class="n">Count</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">eigenschap: aantal elementen in het woordenboek (sleutel, waarde)</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>Public Overridable ReadOnly Property 
-<a id="__codelineno-49-2" name="__codelineno-49-2" href="#__codelineno-49-2"></a>Keys As ICollection Implements IDictionary.Keys
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span>
+<a id="__codelineno-49-2" name="__codelineno-49-2" href="#__codelineno-49-2"></a><span class="nf">Keys</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">ICollection</span><span class="w"> </span><span class="k">Implements</span><span class="w"> </span><span class="n">IDictionary</span><span class="p">.</span><span class="n">Keys</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">eigenschap: verzameling van de sleutels van het woordenboek</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>Public Overridable ReadOnly Property 
-<a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>Values As ICollection Implements IDictionary.Values
+<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span>
+<a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a><span class="nf">Values</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">ICollection</span><span class="w"> </span><span class="k">Implements</span><span class="w"> </span><span class="n">IDictionary</span><span class="p">.</span><span class="n">Values</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">eigenschap: verzameling van de waarden van het woordenboek</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>Public Overridable Default Property 
-<a id="__codelineno-51-2" name="__codelineno-51-2" href="#__codelineno-51-2"></a>Item(ByVal key As Object) As Object  Implements IDictionary.Item
+<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Default</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span>
+<a id="__codelineno-51-2" name="__codelineno-51-2" href="#__codelineno-51-2"></a><span class="nf">Item</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Object</span><span class="w">  </span><span class="k">Implements</span><span class="w"> </span><span class="n">IDictionary</span><span class="p">.</span><span class="n">Item</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">geïndexeerde eigenschap: maakt het mogelijk om de waarde te achterhalen of vast te stellen die aan een sleutel is gekoppeld</div></td></tr></table>
 
 <p>Laten we het volgende voorbeeldprogramma eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1634,34 +1634,34 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">zet de iterator terug naar het begin van de verzameling, c.a.d, vóór het eerste element.</div></td></tr></table>
 
 <p>De iteratiestructuur voor de elementen van een verzameling (<em>ICollection</em>) in C is dus als volgt:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a><span class="s1">&#39; de verzameling definiëren</span>
-<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a><span class="n">dim</span> <span class="n">C</span> <span class="k">as</span> <span class="n">ICollection</span> <span class="n">C</span><span class="o">=...</span>
-<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a><span class="s1">&#39; een enumerator voor deze verzameling ophalen</span>
-<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a><span class="n">dim</span> <span class="n">itérateur</span> <span class="k">as</span> <span class="n">IEnumerator</span><span class="o">=</span><span class="n">C</span><span class="o">.</span><span class="n">GetEnumerator</span><span class="p">();</span>
-<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a><span class="s1">&#39; de verzameling doorlopen met deze iterator</span>
-<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a><span class="k">while</span><span class="p">(</span><span class="n">itérateur</span><span class="o">.</span><span class="n">MoveNext</span><span class="p">())</span>
-<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a>    <span class="s1">&#39; we hebben een huidig element</span>
-<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a>     <span class="s1">&#39; itérateur.Current verwerken</span>
-<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a><span class="n">end</span> <span class="k">while</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a><span class="c">&#39; de verzameling definiëren</span>
+<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a><span class="k">dim</span><span class="w"> </span><span class="n">C</span><span class="w"> </span><span class="ow">as</span><span class="w"> </span><span class="n">ICollection</span><span class="w"> </span><span class="n">C</span><span class="o">=</span><span class="p">...</span>
+<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a><span class="c">&#39; een enumerator voor deze verzameling ophalen</span>
+<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a><span class="k">dim</span><span class="w"> </span><span class="n">itérateur</span><span class="w"> </span><span class="ow">as</span><span class="w"> </span><span class="n">IEnumerator</span><span class="o">=</span><span class="n">C</span><span class="p">.</span><span class="n">GetEnumerator</span><span class="p">()</span><span class="err">;</span>
+<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a><span class="c">&#39; de verzameling doorlopen met deze iterator</span>
+<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a><span class="k">while</span><span class="p">(</span><span class="n">itérateur</span><span class="p">.</span><span class="n">MoveNext</span><span class="p">())</span>
+<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a><span class="w">    </span><span class="c">&#39; we hebben een huidig element</span>
+<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a><span class="w">     </span><span class="c">&#39; itérateur.Current verwerken</span>
+<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a><span class="k">end</span><span class="w"> </span><span class="k">while</span>
 </code></pre></div>
 <h2 id="47-de-klasse-streamreader">4.7. <span style="color: #4f81bd">De klasse StreamReader</span></h2>
 <p>Met de klasse <em>StreamReader</em> kunt u de inhoud van een bestand lezen. Hieronder volgen enkele van de eigenschappen en methoden:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>Public Sub New(ByVal path As String)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">path</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">opent een stream vanuit het bestand path. Er wordt een uitzondering gegenereerd als het bestand niet bestaat</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>Overrides Public Sub Close()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a><span class="k">Overrides</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Close</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">sluit de stream</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>Overrides Public Function ReadLine() As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a><span class="k">Overrides</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ReadLine</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">leest een regel uit de geopende stream</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>Overrides Public Function ReadToEnd() As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a><span class="k">Overrides</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">ReadToEnd</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">leest de rest van de feed vanaf de huidige positie</div></td></tr></table>
 
 <p>Hier is een voorbeeld:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1731,30 +1731,30 @@
 <h2 id="48-de-klasse-streamwriter">4.8. <span style="color: #4f81bd">De klasse StreamWriter</span></h2>
 <p>Met de klasse <em>StreamWriter</em> kunt u naar een bestand schrijven. Hieronder volgen enkele van de eigenschappen en methoden:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>Public Sub New(ByVal path As String)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">path</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">opent een schrijfstream vanuit het bestand path. Er wordt een uitzondering gegenereerd als dit bestand niet kan worden aangemaakt</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>Public Overridable Property AutoFlush 
-<a id="__codelineno-63-2" name="__codelineno-63-2" href="#__codelineno-63-2"></a>As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">AutoFlush</span><span class="w"> </span>
+<a id="__codelineno-63-2" name="__codelineno-63-2" href="#__codelineno-63-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">als deze waarde waar is, wordt er zonder tussenkomst van een buffer naar de stream geschreven; anders gebeurt het schrijven niet onmiddellijk: er wordt eerst naar een buffer geschreven en pas naar de stream wanneer de buffer vol is. Standaard wordt de gebufferde modus gebruikt. Deze is geschikt voor bestandsstromen, maar over het algemeen niet voor netwerkstromen.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a>Public Overridable Property NewLine 
-<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a>As String
+<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">NewLine</span><span class="w"> </span>
+<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">om het teken voor het einde van de regel vast te stellen of te achterhalen dat door de methode WriteLine moet worden gebruikt</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a>Overrides Public Sub Close()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a><span class="k">Overrides</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Close</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">sluit de stream</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>Overloads Public Overridable Sub 
-<a id="__codelineno-66-2" name="__codelineno-66-2" href="#__codelineno-66-2"></a>WriteLine(ByVal value As String)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Overridable</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span>
+<a id="__codelineno-66-2" name="__codelineno-66-2" href="#__codelineno-66-2"></a><span class="nf">WriteLine</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">schrijft een regel naar de schrijfstroom</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a>Overrides Public Sub Flush()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a><span class="k">Overrides</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">Flush</span><span class="p">()</span>
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">schrijft de buffer naar de stream</div></td></tr></table>
 
 <p>Laten we het volgende voorbeeld eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1987,13 +1987,13 @@
 <p>De deelverzamelingen van een patroon kunnen worden &quot;opgehaald&quot;. Zo kan niet alleen worden gecontroleerd of een tekenreeks overeenkomt met een bepaald patroon, maar kunnen ook de elementen in die tekenreeks worden opgehaald die overeenkomen met de deelverzamelingen van het patroon die <strong>tussen haakjes zijn geplaatst</strong>. Als we bijvoorbeeld een tekenreeks analyseren die een datum dd/mm/jj bevat en we willen bovendien de elementen dd, mm en jj van deze datum ophalen, dan gebruiken we het patroon (\d\d)/(\d\d)/(\d\d).</p>
 <h3 id="491-controleren-of-een-tekenreeks-overeenkomt-met-een-bepaald-patroon">4.9.1. <span style="color: #4f81bd">Controleren of een tekenreeks overeenkomt met een bepaald patroon</span></h3>
 <p>Een object van het type Regex wordt als volgt opgebouwd:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-115-1" name="__codelineno-115-1" href="#__codelineno-115-1"></a>Public Sub New(ByVal pattern As String)
+<div class="highlight"><pre><span></span><code><a id="__codelineno-115-1" name="__codelineno-115-1" href="#__codelineno-115-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">pattern</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span>
 </code></pre></div>
 <p>De constructor maakt een „reguliere expressie”-object aan op basis van een als parameter doorgegeven patroon (pattern). Zodra de reguliere expressie is aangemaakt, kan deze worden vergeleken met tekenreeksen met behulp van de methode <strong>IsMatch</strong>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-116-1" name="__codelineno-116-1" href="#__codelineno-116-1"></a>Overloads Public Function IsMatch(ByVal input As String) As Boolean
+<div class="highlight"><pre><span></span><code><a id="__codelineno-116-1" name="__codelineno-116-1" href="#__codelineno-116-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">IsMatch</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">input</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Boolean</span>
 </code></pre></div>
 <p><strong>IsMatch</strong> retourneert &#x27;waar&#x27; als de invoerreeks overeenkomt met het patroon van de reguliere expressie. Hier volgt een voorbeeld:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2041,10 +2041,10 @@
 </code></pre></div>
 <h3 id="492-zoek-alle-elementen-in-een-tekenreeks-die-aan-een-patroon-voldoen">4.9.2. <span style="color: #4f81bd">Zoek alle elementen in een tekenreeks die aan een patroon voldoen</span></h3>
 <p>De methode <strong>Matches</strong></p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-118-1" name="__codelineno-118-1" href="#__codelineno-118-1"></a>Overloads Public Function Matches(ByVal input As String) As MatchCollection
+<div class="highlight"><pre><span></span><code><a id="__codelineno-118-1" name="__codelineno-118-1" href="#__codelineno-118-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Matches</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">input</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">MatchCollection</span>
 </code></pre></div>
 <p>levert een verzameling elementen uit de tekenreeks <em>input</em> op die aan het patroon voldoen, zoals in het volgende voorbeeld te zien is:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2097,7 +2097,7 @@
 </code></pre></div>
 <h3 id="493-delen-van-een-patroon-ophalen">4.9.3. <span style="color: #4f81bd">Delen van een patroon ophalen</span></h3>
 <p>Deelverzamelingen van een patroon kunnen worden &quot;opgehaald&quot;. Zo kan niet alleen worden gecontroleerd of een tekenreeks overeenkomt met een bepaald patroon, maar kunnen ook de elementen uit die tekenreeks worden opgehaald die overeenkomen met de deelverzamelingen van het patroon die <strong>tussen haakjes zijn geplaatst</strong>. Als we dus een tekenreeks analyseren die een datum dd/mm/jj bevat en we willen bovendien de elementen dd, mm en jj van deze datum ophalen, dan gebruiken we het patroon (\d\d)/(\d\d)/(\d\d). Laten we het volgende voorbeeld eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2186,7 +2186,7 @@
 
 <h3 id="494-een-oefenprogramma">4.9.4. <span style="color: #4f81bd">Een oefenprogramma</span></h3>
 <p>Het vinden van de reguliere expressie waarmee we kunnen controleren of een tekenreeks wel degelijk overeenkomt met een bepaald patroon, is soms een echte uitdaging. Met het volgende programma kun je oefenen. Het vraagt om een patroon en een tekenreeks en geeft vervolgens aan of de tekenreeks al dan niet overeenkomt met het patroon.</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2302,17 +2302,17 @@
 </code></pre></div>
 <h3 id="495-de-methode-split">4.9.5. <span style="color: #4f81bd">De methode Split</span></h3>
 <p>We zijn deze methode al tegengekomen in de klasse <em>String</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-122-1" name="__codelineno-122-1" href="#__codelineno-122-1"></a>Overloads Public Function Split(ByVal ParamArray separator() As Char) As String()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-122-1" name="__codelineno-122-1" href="#__codelineno-122-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Split</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="k">ParamArray</span><span class="w"> </span><span class="n">separator</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Char</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">()</span>
 </code></pre></div>
 <p>De tekenreeks wordt gezien als een reeks velden, gescheiden door de tekens die in de tabel [separator] staan. Het resultaat is de tabel met deze velden.</p>
 <p>Het veldscheidingsteken van de tekenreeks is hier een van de tekens uit de tabel <em>separator</em>. Met de methode <em>Split</em> van de klasse <em>Regex</em> kunnen we het scheidingsteken op basis van een patroon specificeren:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-123-1" name="__codelineno-123-1" href="#__codelineno-123-1"></a>Overloads Public Function Split(ByVal input As String) As String()
+<div class="highlight"><pre><span></span><code><a id="__codelineno-123-1" name="__codelineno-123-1" href="#__codelineno-123-1"></a><span class="k">Overloads</span><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">Split</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">input</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">()</span>
 </code></pre></div>
 <p>De tekenreeks [input] wordt opgesplitst in velden, die worden gescheiden door een scheidingsteken dat overeenkomt met het sjabloon van het huidige object <em>Regex</em>. Stel bijvoorbeeld dat we in een tekstbestand regels hebben in de vorm <em>veld1, veld2, …, veldn</em>. De velden worden gescheiden door een komma, maar deze kan worden voorafgegaan of gevolgd door spaties. De methode <em>Split</em> van de klasse <em>string</em> is dan niet geschikt. De methode <em>RegEx</em> biedt de oplossing. Als <code>ligne</code> de gelezen regel is, kunnen de velden worden verkregen via</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-124-1" name="__codelineno-124-1" href="#__codelineno-124-1"></a><span class="kd">dim</span><span class="w"> </span><span class="nv">champs</span><span class="p">()</span><span class="w"> </span><span class="n">as</span><span class="w"> </span><span class="nb">string</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">Regex</span><span class="p">(</span><span class="s2">&quot;s*,\s*&quot;</span><span class="p">).</span><span class="nb">Split</span><span class="p">(</span><span class="n">ligne</span><span class="p">)</span>
 </code></pre></div>
 <p>zoals het volgende voorbeeld laat zien:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2362,7 +2362,7 @@
 <a id="__codelineno-127-4" name="__codelineno-127-4" href="#__codelineno-127-4"></a>sylvain : 12
 </code></pre></div>
 <p>Het programma ziet er als volgt uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2504,7 +2504,7 @@
 <a id="__codelineno-129-4" name="__codelineno-129-4" href="#__codelineno-129-4"></a>     &#39; het tekstbestand bevat regels in de vorm naam : leeftijd
 </code></pre></div>
 <p>We voeren dus de omgekeerde bewerking uit. We lezen een binair bestand in om een tekstbestand te maken. Als het gegenereerde tekstbestand identiek is aan het oorspronkelijke bestand, weten we dat de conversie tekst --&gt; binair --&gt; tekst goed is verlopen. De code is als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>

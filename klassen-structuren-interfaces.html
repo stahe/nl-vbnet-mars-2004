@@ -983,22 +983,22 @@
 <h2 id="31-het-object-aan-de-hand-van-het-voorbeeld">3.1. <span style="color: #4f81bd">Het object aan de hand van het voorbeeld</span></h2>
 <h3 id="311-algemeen">3.1.1. <span style="color: #4f81bd">Algemeen</span></h3>
 <p>We gaan nu aan de hand van een voorbeeld in op objectgeoriënteerd programmeren. Een object is een entiteit die gegevens bevat die de toestand ervan bepalen (dit noemen we eigenschappen) en functies (dit noemen we methoden).  Een object wordt aangemaakt volgens een model dat we een klasse noemen:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Public Class c1
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>     &#39; attributen
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    Private p1 As type1
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    Private p2 As type2
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>....
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">c1</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">     </span><span class="c">&#39; attributen</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">p1</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">type1</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">p2</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">type2</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">....</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>     &#39; methode
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    Public Sub m1(....)
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>...
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    End Sub    
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">     </span><span class="c">&#39; methode</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">m1</span><span class="p">(....)</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="p">...</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span><span class="w">    </span>
 <a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>     &#39; methode
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    Public Function m2(...)
-<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>....
-<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    End Function    
-<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>End Class
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">     </span><span class="c">&#39; methode</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">m2</span><span class="p">(...)</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="p">....</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span><span class="w">    </span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="k">End</span><span class="w"> </span><span class="k">Class</span>
 </code></pre></div>
 <p>Op basis van de vorige klasse <em>C1</em> kunnen we talrijke objecten aanmaken, zoals <em>O1, O2, …</em> Ze zullen allemaal de eigenschappen <em>p1, p2, …</em> en de methoden <em>m3, m4, …</em> hebben. Maar ze zullen verschillende waarden hebben voor hun eigenschappen <em>pi</em>, waardoor ze elk een eigen toestand hebben. Naar analogie geldt de declaratie </p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="w">    </span><span class="kd">dim</span><span class="w"> </span><span class="nv">i</span><span class="p">,</span><span class="w"> </span><span class="nv">j</span><span class="w"> </span><span class="n">as</span><span class="w"> </span><span class="n">integer</span>
@@ -1006,7 +1006,7 @@
 <p>twee objecten (de term is hier onjuist) van het type (klasse) <em>Integer</em>. Hun enige eigenschap is hun waarde. Als <em>O1</em> een object is van het type <em>C1</em>, verwijst <em>O1.p1</em> naar de eigenschap <em>p1</em> van <em>O1</em> en <em>O1.m1</em> naar de methode <em>m1</em> van <em>O1</em>. Laten we een eerste objectmodel bekijken: de klasse <em>personne</em>.</p>
 <h3 id="312-definitie-van-de-klasse-persoon">3.1.2. <span style="color: #4f81bd">Definitie van de klasse ‘persoon’</span></h3>
 <p>De definitie van de klasse <em>personne</em> luidt als volgt:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> personne</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; attributen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> prenom <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
@@ -1059,7 +1059,7 @@
 <p>De volgorde waarin de attributen <code>*private</code>, <code>protected</code> en <code>public</code>* worden gedeclareerd, maakt niet uit.</p>
 <h3 id="313-de-methode-initialiseert">3.1.3. <span style="color: #4f81bd">De methode initialiseert</span></h3>
 <p>Laten we teruggaan naar onze klasse [personne], die als volgt is gedeclareerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> personne</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; attributen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> prenom <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
@@ -1114,7 +1114,7 @@
 <p>geldig.</p>
 <h3 id="315-het-sleutelwoord-me">3.1.5. <span style="color: #4f81bd">Het sleutelwoord Me</span></h3>
 <p>Laten we de code van de methode <em>initialise eens</em> bekijken:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> initialise(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> age <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Me</span>.prenom = P</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Me</span>.nom = N</span></span>
@@ -1126,7 +1126,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>p1.initialise(&quot;Jean&quot;,&quot;Dupont&quot;,30)
 </code></pre></div>
 <p>Er wordt een beroep gedaan op de methode <em>initialise</em> van het object <em>p1</em>. Wanneer in deze methode naar het object <em>Me</em> wordt verwezen, wordt in feite naar het object <em>p1</em> verwezen. De methode <em>initialise</em> had ook als volgt geschreven kunnen worden:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> initialise(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> age <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        prenom = P</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        nom = N</span></span>
@@ -1142,7 +1142,7 @@
 <p>waarbij <em>age</em> verwijst naar zowel een attribuut van het huidige object als naar de parameter <em>age die</em> door de methode wordt ontvangen. De dubbelzinnigheid moet dan worden opgeheven door het attribuut <em>age</em> aan te duiden als <em>Me.age</em>.</p>
 <h3 id="316-een-testprogramma">3.1.6. <span style="color: #4f81bd">Een testprogramma</span></h3>
 <p>Hier volgt een kort testprogramma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> personne</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; attributen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Private</span> prenom <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
@@ -1181,7 +1181,7 @@
 </li>
 </ul>
 <p>De twee bronbestanden zien er dan als volgt uit:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>test.vb</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>test.vb</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Module</span> test1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Sub</span> Main()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Dim</span> p1 <span style="color:#0000ff">As</span> <span style="color:#0000ff">New</span> personne</span></span>
@@ -1189,7 +1189,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        p1.identifie()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">End</span> <span style="color:#0000ff">Sub</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">End</span> <span style="color:#0000ff">module</span></span></span>
-</code></pre></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>personne2.vb</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+</code></pre></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>personne2.vb</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1246,7 +1246,7 @@
 </code></pre></div>
 <h3 id="318-een-andere-methode-initialiseert">3.1.8. <span style="color: #4f81bd">Een andere methode initialiseert</span></h3>
 <p>Laten we nogmaals de klasse <em>personne</em> bekijken en de volgende methode eraan toevoegen:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; methode</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> initialise(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> personne)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        prenom = P.prenom</span></span>
@@ -1256,7 +1256,7 @@
 </code></pre></div>
 
 <p>We hebben nu twee methoden met de naam <em>initialise</em>: dit is toegestaan zolang ze verschillende parameters accepteren. Dat is hier het geval. De parameter is nu een verwijzing <em>P</em> naar een persoon. De attributen van de persoon <em>P</em> worden vervolgens toegewezen aan het huidige object (<em>Me</em>). Merk op dat de methode <em>initialise</em> directe toegang heeft tot de attributen van het object <em>P</em>, hoewel deze van het type <em>private</em> zijn. Dit geldt altijd: een object <em>O1</em> van de klasse <em>C</em> heeft altijd toegang tot de attributen van objecten van dezelfde klasse <em>C</em>. Hier volgt een test van de nieuwe klasse <em>personne</em>, die zoals eerder uitgelegd is gecompileerd in <em>personne.dll</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1300,7 +1300,7 @@
 <a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a><span class="w">    </span><span class="n">p1</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">personne</span>
 </code></pre></div>
 <p>Laten we twee constructors maken voor onze klasse <em>personne</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1345,7 +1345,7 @@
 </code></pre></div>
 
 <p>Onze twee constructors roepen gewoon de bijbehorende methoden <em>initialise</em> aan. Ter herinnering: wanneer we in een constructor bijvoorbeeld de notatie <em>initialise(P)</em> tegenkomen, vertaalt de compiler dit naar <em>Me.initialise(P)</em>. In de constructor wordt de methode <em>initialise</em> dus aangeroepen om te werken aan het object waarnaar wordt verwezen door <em>Me</em>, dat wil zeggen het huidige object, het object dat op dat moment wordt geconstrueerd. Hier volgt een kort testprogramma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1372,7 +1372,7 @@
 </code></pre></div>
 <h3 id="3110-objectreferenties">3.1.10. <span style="color: #4f81bd">Objectreferenties</span></h3>
 <p>We gebruiken altijd dezelfde klasse <em>personne</em>. Het testprogramma ziet er als volgt uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1439,7 +1439,7 @@
 <p>wordt er een nieuw object aangemaakt, een kopie van het object waarnaar wordt verwezen door <em>p1</em>. Naar dit nieuwe object wordt verwezen door <em>p3</em>. Als het object waarnaar wordt verwezen door <em>p1</em> wordt gewijzigd, heeft dit geen enkele invloed op het object waarnaar wordt verwezen door <em>p3</em>. Dit blijkt uit de verkregen resultaten.</p>
 <h3 id="3111-tijdelijke-objecten">3.1.11. <span style="color: #4f81bd">Tijdelijke objecten</span></h3>
 <p>In een uitdrukking kan expliciet een beroep worden gedaan op de constructor van een object: dit object wordt aangemaakt, maar we hebben er geen toegang toe (om het bijvoorbeeld te wijzigen). Dit tijdelijke object wordt aangemaakt om de uitdrukking te kunnen evalueren en wordt daarna vrijgegeven. De geheugenruimte die het in beslag nam, wordt later automatisch vrijgemaakt door een programma dat ‘garbage collector’ wordt genoemd en dat tot taak heeft de geheugenruimte vrij te maken die wordt ingenomen door objecten waarnaar niet langer wordt verwezen door gegevens in het programma. Laten we het volgende nieuwe testprogramma eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1457,7 +1457,7 @@
 </code></pre></div>
 
 <p>en laten we de constructors van de klasse <em>personne</em> aanpassen zodat ze een bericht weergeven:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; constructors</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> [String], <span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> [String], <span style="color:#0000ff">ByVal</span> age <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine(&quot;Constructeur personne(String, String, integer)&quot;)</span></span>
@@ -1479,7 +1479,7 @@
 <p>waarin de opeenvolgende opbouw van de twee tijdelijke objecten wordt weergegeven.</p>
 <h3 id="3112-methoden-voor-het-lezen-en-schrijven-van-prive-attributen">3.1.12. <span style="color: #4f81bd">Methoden voor het lezen en schrijven van privé-attributen</span></h3>
 <p>We voegen aan de klasse <em>personne</em> de methoden toe die nodig zijn om de status van de attributen van de objecten te lezen of te wijzigen:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> System</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> personne</span></span>
@@ -1536,7 +1536,7 @@
 </code></pre></div>
 
 <p>We testen de nieuwe klasse met het volgende programma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1561,7 +1561,7 @@
 </code></pre></div>
 <h3 id="3113-de-eigenschappen">3.1.13. <span style="color: #4f81bd">De eigenschappen</span></h3>
 <p>Er is nog een andere manier om toegang te krijgen tot de attributen van een klasse, namelijk door eigenschappen aan te maken. Hiermee kunnen we privé-attributen bewerken alsof ze openbaar zijn. Laten we eens kijken naar de volgende klasse <em>personne,</em> waarin de eerdere accessors en modifiers zijn vervangen door <strong>eigenschappen</strong> die zowel lees- als schrijftoegang bieden:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1633,7 +1633,7 @@
 </code></pre></div>
 
 <p>Met een eigenschap <mark style="background-color: #fff5ce">(Property) </mark>kun je de waarde van een attribuut opvragen (<strong>get</strong>) of instellen (<strong>set</strong>). In ons voorbeeld hebben we de namen van de attributen voorafgegaan met het teken _, zodat de eigenschappen dezelfde naam dragen als de primitieve attributen. Een eigenschap mag namelijk niet dezelfde naam hebben als het attribuut dat ze beheert, omdat er dan een naamconflict in de klasse ontstaat. We hebben onze attributen daarom <em>_prenom</em>, <em>_nom</em> en <em>_age</em> genoemd en de constructors en methoden dienovereenkomstig aangepast. Vervolgens hebben we drie eigenschappen aangemaakt: <em>nom</em>, <em>prenom</em> en <em>age</em>. Een eigenschap wordt als volgt gedeclareerd:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Property</span> nom() <span style="color:#0000ff">As</span> <span style="color:#0000ff">Type</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Get</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
@@ -1646,7 +1646,7 @@
 
 <p>waarbij <em>Type</em> het type moet zijn van het attribuut dat door de eigenschap wordt beheerd. De eigenschap kan twee methoden hebben, namelijk <strong>get</strong> en <strong>set</strong>. <strong>De get-methode</strong> is doorgaans verantwoordelijk voor het retourneren van de waarde van het attribuut dat zij beheert (zij zou ook iets anders kunnen retourneren; niets staat dat in de weg). De methode <strong><code>set</code></strong> ontvangt een parameter genaamd <code>**value**</code>, die ze normaal gesproken toekent aan het attribuut dat ze beheert. Ze kan van de gelegenheid gebruikmaken om de geldigheid van de ontvangen waarde te controleren en eventueel een uitzondering te genereren als de waarde ongeldig blijkt te zijn. Dit is wat hier wordt gedaan voor de leeftijd.</p>
 <p>Hoe worden deze <strong>get-</strong> en <strong>set-methoden</strong> aangeroepen? Laten we eens kijken naar het volgende testprogramma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1690,14 +1690,14 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>    Private Shared _nbPersonnes As Long = 0
 </code></pre></div>
 <p>Om ernaar te verwijzen, schrijven we <em>personne._nbPersonnes</em> om aan te geven dat het een attribuut is van de klasse <em>personne</em> zelf. Hier hebben we een privé-attribuut aangemaakt waartoe we buiten de klasse geen directe toegang hebben. We maken daarom een openbare eigenschap aan om toegang te geven tot het klasseattribuut <em>nbPersonnes</em>. Om de waarde van <em>nbPersonnes</em> in te stellen, heeft de methode <em>get</em> van deze eigenschap geen specifiek <em>personne-object</em> nodig: _nbPersonnes is namelijk niet het attribuut van een specifiek object, maar het attribuut van een hele klasse. Daarom is er ook een eigenschap nodig die eveneens is gedeclareerd als <em>Shared</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>    Public Shared ReadOnly Property nbPersonnes() As Long
-<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>        Get
-<a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a>            Return _nbPersonnes
-<a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>        End Get
-<a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a>    End Property
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Shared</span><span class="w"> </span><span class="k">ReadOnly</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">nbPersonnes</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Long</span>
+<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a><span class="w">        </span><span class="k">Get</span>
+<a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a><span class="w">            </span><span class="k">Return</span><span class="w"> </span><span class="n">_nbPersonnes</span>
+<a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Get</span>
+<a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Property</span>
 </code></pre></div>
 <p>die van buitenaf wordt aangeroepen met de syntaxis <em>personne.nbPersonnes</em>. De eigenschap is als alleen-lezen gedefinieerd (ReadOnly) omdat er geen set-methode voor is. Hier volgt een voorbeeld. De klasse <em>personne</em> ziet er als volgt uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
@@ -1779,7 +1779,7 @@
 </code></pre></div>
 
 <p>Met het volgende programma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1805,7 +1805,7 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000034D00000198D0DC8356.png" width="423" height="204" style="display:inline-block; margin:4px;width:11.18cm;height:5.398cm;" class="odt-zoomable" data-zoom-src="images/100000000000034D00000198D0DC8356.png" /></td></tr></table>
 
 <p>Dit wordt geïllustreerd in het volgende voorbeeld:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1855,7 +1855,7 @@
 <p>We zien dat er slechts één object is aangemaakt: dat van de persoon <em>p1</em> uit de procedure <em>Main</em>, en dat het object inderdaad is gewijzigd door de functie <em>modifie</em>.</p>
 <h3 id="3116-een-array-van-personen">3.1.16. <span style="color: #4f81bd">Een array van personen</span></h3>
 <p>Een object is een gegeven zoals elk ander en daarom kunnen meerdere objecten in een array worden verzameld:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -1889,13 +1889,13 @@
 <h2 id="32-overerving-aan-de-hand-van-een-voorbeeld">3.2. <span style="color: #4f81bd">Overerving aan de hand van een voorbeeld</span></h2>
 <h3 id="321-algemeen">3.2.1. <span style="color: #4f81bd">Algemeen</span></h3>
 <p>Hier bespreken we het begrip overerving. Het doel van overerving is om een bestaande klasse aan te passen zodat deze aan onze behoeften voldoet. Stel dat we een klasse <em>enseignant</em> willen maken: een leraar is een specifiek persoon. Hij heeft eigenschappen die een ander niet heeft: het vak dat hij onderwijst bijvoorbeeld. Maar hij heeft ook de eigenschappen die iedereen heeft: voornaam, achternaam en leeftijd. Een leraar maakt dus volledig deel uit van de klasse <em>personne,</em> maar heeft extra eigenschappen. In plaats van een klasse <em>enseignant</em> helemaal vanaf nul te schrijven, geven we er de voorkeur aan om voort te bouwen op de bestaande klasse <em>personne</em> en deze aan te passen aan het specifieke karakter van leraren. Het concept van <strong>overerving</strong> maakt dit mogelijk. Om aan te geven dat de klasse <em>enseignant</em> de eigenschappen van de klasse <em>personne</em> erft, schrijven we:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> enseignant</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Inherits</span> personne</span></span>
 </code></pre></div>
 
 <p>Let op de specifieke syntaxis over twee regels. De klasse <em>personne</em> wordt de bovenliggende (of moeder)klasse genoemd en de klasse <em>enseignant</em> de afgeleide (of dochter)klasse. Een object <em>enseignant</em> bezit alle eigenschappen van een object <em>personne</em>: het heeft dezelfde attributen en dezelfde methoden. Deze attributen en methoden van de bovenliggende klasse worden niet herhaald in de definitie van de afgeleide klasse: er worden alleen de attributen en methoden vermeld die door de afgeleide klasse zijn toegevoegd. We nemen aan dat de klasse <em>personne</em> als volgt is gedefinieerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -1988,7 +1988,7 @@
 </code></pre></div>
 
 <p>De methode <em>identifie</em> is vervangen door de alleen-lezen eigenschap <em>identité</em>, die de persoon identificeert. We maken een klasse <em>enseignant</em> die erft van de klasse <em>personne</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2030,7 +2030,7 @@
 </ul>
 
 <p>De declaratie</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> enseignant</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Inherits</span> personne</span></span>
 </code></pre></div>
@@ -2038,7 +2038,7 @@
 <p>geeft aan dat de klasse <em>enseignant</em> is afgeleid van de klasse <em>personne</em>.</p>
 <h3 id="322-een-docentobject-aanmaken">3.2.2. <span style="color: #4f81bd">Een docentobject aanmaken</span></h3>
 <p>De constructor van de klasse <em>enseignant</em> is als volgt:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; constructor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> age <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>, <span style="color:#0000ff">ByVal</span> section <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">MyBase</span>.New(P, N, age)</span></span>
@@ -2049,7 +2049,7 @@
 </code></pre></div>
 
 <p>De verklaring</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> age <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>, <span style="color:#0000ff">ByVal</span> section <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>)</span></span>
 </code></pre></div>
 
@@ -2072,7 +2072,7 @@
 </ul>
 
 <p>Men had ook het volgende kunnen schrijven:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Sub</span> <span style="color:#0000ff">New</span>(<span style="color:#0000ff">ByVal</span> P <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>, <span style="color:#0000ff">ByVal</span> age <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>, <span style="color:#0000ff">ByVal</span> section <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Me</span>._prenom = P</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Me</span>._nom = N</span></span>
@@ -2099,7 +2099,7 @@
 <a id="__codelineno-39-12" name="__codelineno-39-12" href="#__codelineno-39-12"></a>25/02/2004  10:16                3 584 enseignant.dll
 </code></pre></div>
 <p>Merk op dat voor het compileren van de dochterklasse <em>enseignant</em> het bestand <em>personne.dll</em> moest worden gerefereerd, dat de klasse <em>personne</em> bevat. Laten we een eerste testprogramma proberen:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2133,7 +2133,7 @@
 
 <h3 id="323-overbelasting-van-een-methode-of-eigenschap">3.2.3. <span style="color: #4f81bd">Overbelasting van een methode of eigenschap</span></h3>
 <p>In het vorige voorbeeld hadden we de identiteit van het onderdeel <em>personne</em> van de docent, maar er ontbreekt bepaalde informatie die specifiek is voor de klasse <em>enseignant</em> (de sectie). We moeten dus een eigenschap schrijven waarmee de docent kan worden geïdentificeerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2174,7 +2174,7 @@
 </code></pre></div>
 
 <p>De methode <em>identite</em> van de klasse <em>enseignant</em> is gebaseerd op de methode <em>identite</em> van de bovenliggende klasse (<span style="color: #0000ff"><mark style="background-color: #fff5ce">MyBase.identite</mark></span>) om het gedeelte „<em>personne</em>” weer te geven en vult dit vervolgens aan met het veld _section, dat specifiek is voor de klasse <em>enseignant</em>. Let op de declaratie van de eigenschap <em>identite</em>:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shadows</span> <span style="color:#0000ff">ReadOnly</span> <span style="color:#0000ff">Property</span> identite() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 </code></pre></div>
 
@@ -2182,7 +2182,7 @@
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002EC000002180EB25813.png" width="374" height="268" style="display:inline-block; margin:4px;width:9.895cm;height:7.091cm;" class="odt-zoomable" data-zoom-src="images/10000000000002EC000002180EB25813.png" /></td></tr></table>
 
 <p>De eigenschap &#x27;identity&#x27; is zowel gedefinieerd in de klasse <em>enseignant</em> als in de bovenliggende klasse <em>personne</em>. In de dochterklasse <em>enseignant</em> moet de eigenschap <em>identite</em> worden voorafgegaan door het sleutelwoord <code>**shadows</code><em><em> om aan te geven dat er een nieuwe eigenschap </em>identite</em> wordt gedefinieerd voor de klasse <em>enseignant.</em></p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shadows</span> <span style="color:#0000ff">ReadOnly</span> <span style="color:#0000ff">Property</span> identite() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 </code></pre></div>
 
@@ -2207,7 +2207,7 @@
 </ul>
 
 <p>Erfenis maakt het dus mogelijk om in de dochterklasse methoden/eigenschappen met dezelfde naam als in de bovenliggende klasse opnieuw te definiëren. Hierdoor kan de dochterklasse aan haar eigen behoeften worden aangepast. In combinatie met polymorfisme, dat we straks zullen bespreken, is het overschrijven van methoden/eigenschappen het belangrijkste voordeel van erfenis. Laten we hetzelfde voorbeeld als eerder bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2236,7 +2236,7 @@
 </code></pre></div>
 <p>zorgt ervoor dat Oi een verwijzing is naar het object van het type Ci dat in het object Oj is opgenomen.</p>
 <p>Het feit dat een variabele <em>Oi</em> van de klasse <em>Ci</em> in feite niet alleen kan verwijzen naar een object van de klasse <em>Ci,</em> maar ook naar elk object dat is afgeleid van de klasse <em>Ci</em>, wordt <strong>polymorfisme</strong> genoemd: het vermogen van een variabele om naar verschillende soorten objecten te verwijzen. Laten we een voorbeeld nemen en de volgende functie bekijken, die onafhankelijk is van welke klasse dan ook:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Sub</span> affiche(<span style="color:#0000ff">ByVal</span> p <span style="color:#0000ff">As</span> personne)</span></span>
 </code></pre></div>
 
@@ -2253,7 +2253,7 @@
 <p>In dit laatste geval krijgt de formele parameter van het type <em>personne</em> van de functie <em>affiche</em> een waarde van het type <em>enseignant</em>. Aangezien het type <em>enseignant</em> is afgeleid van het type <em>personne</em>, is dit toegestaan.</p>
 <h3 id="325-herdefinitie-en-polymorfisme">3.2.5. <span style="color: #4f81bd">Herdefinitie en polymorfisme</span></h3>
 <p>Laten we onze procedure <em>affiche</em> aanvullen: </p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Sub</span> affiche(<span style="color:#0000ff">ByVal</span> p <span style="color:#0000ff">As</span> personne)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">         &#x27; identiteit van p weergeven</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Console.Out.WriteLine(p.identite)</span></span>
@@ -2267,7 +2267,7 @@
 </code></pre></div>
 
 <p>Laten we eens naar het volgende voorbeeld kijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2301,7 +2301,7 @@
 <a id="__codelineno-46-5" name="__codelineno-46-5" href="#__codelineno-46-5"></a>personne(Jean,Dupont,30)
 </code></pre></div>
 <p>Uit de uitvoering blijkt dat de instructie <em>p.identite</em> telkens de eigenschap <em>identite</em> van een <em>personne</em> heeft uitgevoerd, de persoon in <em>de enseignant</em> e, en vervolgens de <em>personne</em> p zelf. Het heeft zich niet aangepast aan het object dat daadwerkelijk als parameter aan <em>affiche</em> is doorgegeven. We hadden liever de volledige identiteit van <em>de enseignant</em> gehad. Hiervoor had de notatie <em>p.identite</em> moeten verwijzen naar de eigenschap <em>identite</em> van het object waarnaar daadwerkelijk wordt verwezen door <em>p</em>, in plaats van naar de eigenschap <em>identite</em> van het deel &quot;<em>personne</em>&quot; van het object waarnaar <em>p</em> daadwerkelijk verwijst. Dit resultaat kan worden bereikt door <em>identite</em> te declareren als een <strong>overschrijfbare</strong> eigenschap (<strong>overridable</strong>) in de basisklasse <em>personne</em>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overridable</span> <span style="color:#0000ff">ReadOnly</span> <span style="color:#0000ff">Property</span> identite() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Get</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">Return</span> &quot;personne(&quot; &amp; _prenom &amp; &quot;,&quot; &amp; _nom &amp; &quot;,&quot; &amp; age &amp; &quot;)&quot;</span></span>
@@ -2310,7 +2310,7 @@
 </code></pre></div>
 
 <p>Het sleutelwoord <code>**overridable</code><strong> maakt van <em>identite</em> een overschrijfbare of virtuele eigenschap. Dit sleutelwoord kan ook op methoden worden toegepast. Afgeleide klassen die een virtuele eigenschap of methode herdefiniëren, moeten dan het sleutelwoord <code>**overrides</code></strong> gebruiken in plaats van <strong><code>shadows</code></strong> om hun herdefinieerde eigenschap/methode aan te duiden. Zo wordt in de klasse <em>enseignant</em> de eigenschap <em>identite</em> als volgt gedefinieerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; identiteitsattribuut overschrijven</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overrides</span> <span style="color:#0000ff">ReadOnly</span> <span style="color:#0000ff">Property</span> identite() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Get</span></span></span>
@@ -2320,7 +2320,7 @@
 </code></pre></div>
 
 <p>Het testprogramma:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2363,7 +2363,7 @@
 <p>De klasse <em>object</em> definieert een virtuele methode <strong>ToString</strong>:</p>
 <p><img src="images/100000000000014A000000ABF7BBC932.png" width="330" height="171" style="width:8.729cm;height:4.524cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014A000000ABF7BBC932.png" /></p>
 <p>De methode <em>ToString</em> retourneert de naam van de klasse waartoe het object behoort, zoals in het volgende voorbeeld te zien is:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2389,7 +2389,7 @@
 <a id="__codelineno-50-5" name="__codelineno-50-5" href="#__codelineno-50-5"></a>personne
 </code></pre></div>
 <p>Opgemerkt moet worden dat, hoewel we de methode <em>ToString</em> niet opnieuw hebben gedefinieerd in de klassen <em>personne</em> en <em>enseignant</em>, kunnen we toch vaststellen dat de methode <em>ToString</em> van de klasse <em>object</em> toch in staat is om de werkelijke klassenaam van het object weer te geven. Laten we de methode <em>ToString</em> in de klassen <em>personne</em> en <em>enseignant</em> opnieuw definiëren:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; ToString</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overrides</span> <span style="color:#0000ff">Function</span> ToString() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; we maken de eigenschap identiteit</span></span>
@@ -2398,7 +2398,7 @@
 </code></pre></div>
 
 <p>De definitie is in beide klassen hetzelfde. Laten we het volgende testprogramma eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2433,7 +2433,7 @@
 </code></pre></div>
 <h2 id="33-een-indexer-voor-een-klasse-definieren">3.3. <span style="color: #4f81bd">Een indexer voor een klasse definiëren</span></h2>
 <p>Laten we eens kijken naar de vooraf gedefinieerde klasse [ArrayList] in het platform .NET. Met deze klasse kunnen objecten in een lijst worden opgeslagen. Ze behoort tot de naamruimte [System.Collections]. In het volgende voorbeeld gebruiken we deze klasse om een lijst met personen (in de breedste zin van het woord) op te slaan:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2507,7 +2507,7 @@
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">methode die het i-de element van de lijst oplevert</div></td></tr></table>
 
 <p>We merken op dat we, om element nr. i van de lijst op te halen, niet [liste.Item(i)] hebben geschreven, maar direct [liste(i)], wat op het eerste gezicht onjuist lijkt. Dit is echter mogelijk omdat de klasse [ArrayList] een standaard-eigenschap [Item] definieert volgens een syntaxis die vergelijkbaar is met de volgende:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Default</span> <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Property</span> Item(<span style="color:#0000ff">ByVal</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>) <span style="color:#0000ff">As</span> Object</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Get</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
@@ -2519,7 +2519,7 @@
 </code></pre></div>
 
 <p>Wanneer de compiler de notatie [liste(i)] tegenkomt, controleert hij of de klasse [ArrayList] een eigenschap heeft gedefinieerd met de volgende handtekening:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Default</span> <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Property</span> Proc(<span style="color:#0000ff">ByVal</span> var <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>) <span style="color:#0000ff">As</span> Type</span></span>
 </code></pre></div>
 
@@ -2543,7 +2543,7 @@
 <a id="__codelineno-57-8" name="__codelineno-57-8" href="#__codelineno-57-8"></a>enseignant(personne(jacques,sileau,33),61)
 </code></pre></div>
 <p>Laten we een klasse aanmaken met de naam [listeDePersonnes], die een lijst met personen zou zijn, dus een specifieke lijst die logischerwijs kan worden afgeleid van de klasse [ArrayList]:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2609,7 +2609,7 @@
 
 <p>Laten we eens kijken naar de nieuwe punten:</p>
 <p>Er is een nieuwe methode [Add] aangemaakt.</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">     &#x27; om een persoon aan de lijst toe te voegen</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shadows</span> <span style="color:#0000ff">Sub</span> Add(<span style="color:#0000ff">ByVal</span> p <span style="color:#0000ff">As</span> <span style="color:#0000ff">Object</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; moet p een persoon zijn</span></span>
@@ -2623,7 +2623,7 @@
 
 <p>Er bestaat al een procedure in de bovenliggende klasse [ArrayList] met dezelfde handtekening; vandaar het trefwoord [Shadows] om aan te geven dat de nieuwe procedure die van de bovenliggende klasse vervangt. De methode [Add] van de dochterklasse controleert of het toegevoegde object inderdaad van het type [personne] is of daarvan is afgeleid met de functie [TypeOf]. Als dit niet het geval is, wordt er een uitzondering gegenereerd met de instructie [Throw]. Als het toegevoegde object wel van het type [personne] is, wordt de methode [Add] van de basisklasse gebruikt om de toevoeging uit te voeren.</p>
 <p>Er wordt een geïndexeerde eigenschap aangemaakt:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; een indexer</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Default</span> <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shadows</span> <span style="color:#0000ff">Property</span> Index(<span style="color:#0000ff">ByVal</span> i <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span>) <span style="color:#0000ff">As</span> personne</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Get</span></span></span>
@@ -2637,7 +2637,7 @@
 
 <p>Er bestaat al een standaardeigenschap met de naam [Item] in de basisklasse met dezelfde handtekening. Daarom moet het sleutelwoord [Shadows] worden gebruikt om aan te geven dat de nieuwe geïndexeerde eigenschap [Index] die van de basisklasse [Item] zal &quot;verbergen&quot;. Merk op dat dit zelfs geldt als de twee eigenschappen niet dezelfde naam hebben. Met de eigenschap [Index] kan naar persoon nr. i in de lijst worden verwezen. Deze eigenschap is gebaseerd op de eigenschap [Item] van de basisklasse om toegang te krijgen tot element nr. i van het onderliggende object [ArrayList]. Er worden typewijzigingen doorgevoerd om er rekening mee te houden dat de eigenschap [Item] werkt met elementen van het type [Object], terwijl de eigenschap [Index] werkt met elementen van het type [personne].</p>
 <p>Ten slotte herdefiniëren we (Overrides) de methode [ToString] van de klasse [ArrayList]:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; toString</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Overrides</span> <span style="color:#0000ff">Function</span> ToString() <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &#x27; geeft (element1, element2, ..., elementn) terug</span></span>
@@ -2673,7 +2673,7 @@
 <a id="__codelineno-63-5" name="__codelineno-63-5" href="#__codelineno-63-5"></a>11/03/2004  18:26             4 096 personne.dll
 </code></pre></div>
 <p>Er wordt een testprogramma opgesteld:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
@@ -2731,7 +2731,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a><span class="kd">dim</span><span class="w"> </span><span class="nv">p</span><span class="w"> </span><span class="n">as</span><span class="w"> </span><span class="n">personne</span><span class="o">=</span><span class="n">l</span><span class="p">(</span><span class="s2">&quot;nom&quot;</span><span class="p">)</span>
 </code></pre></div>
 <p>waarbij l van het type [listeDePersonnes] zou zijn. Hier willen we de lijst l niet langer op een elementnummer indexeren, maar op een persoonsnaam. Hiervoor definiëren we een nieuwe, standaard geïndexeerde eigenschap:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    &#x27; een andere indexeerder</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Default</span> <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shadows</span> <span style="color:#0000ff">ReadOnly</span> <span style="color:#0000ff">Property</span> Item(<span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>) <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">Get</span></span></span>
@@ -2748,14 +2748,14 @@
 </code></pre></div>
 
 <p>De eerste regel</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Default</span> <span style="color:#0000ff">Public</span> <span style="color:#0000ff">Shadows</span> <span style="color:#0000ff">ReadOnly</span> <span style="color:#0000ff">Property</span> Index(<span style="color:#0000ff">ByVal</span> N <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span>) <span style="color:#0000ff">As</span> <span style="color:#0000ff">Integer</span></span></span>
 </code></pre></div>
 
 <p>geeft aan dat er opnieuw een standaard geïndexeerde eigenschap wordt aangemaakt. Alle standaardeigenschappen moeten dezelfde naam hebben, in dit geval [Index]. De nieuwe eigenschap [Index] indexeert de klasse <em>listeDePersonnes</em> op basis van de tekenreeks N. Het resultaat van <em>listeDePersonnes(N)</em> is een geheel getal. Dit gehele getal is de positie in de lijst van de persoon met de naam N, of -1 als deze persoon niet in de lijst voorkomt. We definiëren alleen de eigenschap <em>get,</em> waardoor het schrijven van <em>listeDePersonnes</em> wordt verhinderd (<em>&quot;nom&quot;)=valeur</em> zou de definitie van de eigenschap <em>set</em> hebben vereist). Vandaar het sleutelwoord [ReadOnly]. Het sleutelwoord [Shadows] is nodig om de standaard-eigenschap van de basisklasse te verbergen (hoewel deze niet dezelfde signatuur heeft). </p>
 <p>In de body van <em>get</em> wordt de lijst met personen doorlopen op zoek naar de naam N die als parameter is doorgegeven. Als deze op positie i wordt gevonden, wordt i geretourneerd; anders wordt -1 geretourneerd.</p>
 <p>Een nieuw testprogramma zou er als volgt uit kunnen zien:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2823,7 +2823,7 @@
 </code></pre></div>
 
 <p>Ondanks de gelijkenis in de syntaxis zijn er belangrijke verschillen tussen <strong>klassen</strong> en <strong>structuren</strong>. Het begrip overerving bestaat bijvoorbeeld niet bij structuren. Als we een klasse schrijven die niet afgeleid mag worden, welke verschillen tussen structuren en klassen helpen ons dan bij de keuze tussen beide? Laten we het volgende voorbeeld gebruiken om dit te ontdekken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -2949,7 +2949,7 @@
 </ul>
 
 <p>Zodra dit fundamentele verschil begrepen is, blijkt de structuur sterk op de klasse te lijken, zoals het volgende nieuwe voorbeeld laat zien:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3022,10 +3022,10 @@
 <p>Het enige opvallende verschil tussen structuur en klasse is dat bij een klasse de objecten p1 en p2 aan het einde van het programma dezelfde waarde zouden hebben gehad, namelijk die van p2.</p>
 <h2 id="35-interfaces">3.5. <span style="color: #4f81bd">Interfaces</span></h2>
 <p>Een interface is een verzameling prototypes van methoden of eigenschappen die samen een contract vormen. Een klasse die besluit een interface te implementeren, verbindt zich ertoe een implementatie te leveren van alle methoden die in de interface zijn gedefinieerd. De compiler controleert deze implementatie. Hier volgt bijvoorbeeld de definitie van de interface <em>Istats</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-71-1" name="__codelineno-71-1" href="#__codelineno-71-1"></a>Public Interface Istats
-<a id="__codelineno-71-2" name="__codelineno-71-2" href="#__codelineno-71-2"></a>    Function moyenne() As Double
-<a id="__codelineno-71-3" name="__codelineno-71-3" href="#__codelineno-71-3"></a>    Function écartType() As Double
-<a id="__codelineno-71-4" name="__codelineno-71-4" href="#__codelineno-71-4"></a>End Interface
+<div class="highlight"><pre><span></span><code><a id="__codelineno-71-1" name="__codelineno-71-1" href="#__codelineno-71-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Interface</span><span class="w"> </span><span class="n">Istats</span>
+<a id="__codelineno-71-2" name="__codelineno-71-2" href="#__codelineno-71-2"></a><span class="w">    </span><span class="k">Function</span><span class="w"> </span><span class="nf">moyenne</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-71-3" name="__codelineno-71-3" href="#__codelineno-71-3"></a><span class="w">    </span><span class="k">Function</span><span class="w"> </span><span class="nf">écartType</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-71-4" name="__codelineno-71-4" href="#__codelineno-71-4"></a><span class="k">End</span><span class="w"> </span><span class="k">Interface</span>
 </code></pre></div>
 <p>Elke klasse die deze interface implementeert, wordt gedeclareerd als</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-72-1" name="__codelineno-72-1" href="#__codelineno-72-1"></a><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">C</span><span class="w"> </span>
@@ -3040,7 +3040,7 @@
 <a id="__codelineno-72-10" name="__codelineno-72-10" href="#__codelineno-72-10"></a><span class="n">end</span><span class="w"> </span><span class="k">class</span>
 </code></pre></div>
 <p>De methoden <em>[moyenne]</em> en <em>[écartType]</em> moeten in klasse C worden gedefinieerd. Laten we de volgende code eens bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3101,7 +3101,7 @@
 </code></pre></div>
 
 <p>De attributen worden gedeclareerd als <em>protected,</em> zodat ze toegankelijk zijn vanuit een afgeleide klasse. Het type <em>élève</em> is een structuur waarin de naam van de leerling en zijn cijfer voor het vak worden opgeslagen:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Structure</span> élève</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> _nom <span style="color:#0000ff">As</span> <span style="color:#0000ff">String</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Public</span> _note <span style="color:#0000ff">As</span> <span style="color:#0000ff">Double</span></span></span>
@@ -3115,7 +3115,7 @@
 </code></pre></div>
 
 <p>We besluiten deze klasse <em>notes</em> af te leiden naar een klasse <em>notesStats</em> met twee extra attributen: het gemiddelde en de standaardafwijking van de cijfers:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Public</span> <span style="color:#0000ff">Class</span> notesStats</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Inherits</span> notes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">Implements</span> Istats</span></span>
@@ -3126,13 +3126,13 @@
 </code></pre></div>
 
 <p>De klasse <em>notesStats</em> implementeert de volgende interface <em>Istats</em>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-73-1" name="__codelineno-73-1" href="#__codelineno-73-1"></a>Public Interface Istats
-<a id="__codelineno-73-2" name="__codelineno-73-2" href="#__codelineno-73-2"></a>    Function moyenne() As Double
-<a id="__codelineno-73-3" name="__codelineno-73-3" href="#__codelineno-73-3"></a>    Function écartType() As Double
-<a id="__codelineno-73-4" name="__codelineno-73-4" href="#__codelineno-73-4"></a>End Interface
+<div class="highlight"><pre><span></span><code><a id="__codelineno-73-1" name="__codelineno-73-1" href="#__codelineno-73-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Interface</span><span class="w"> </span><span class="n">Istats</span>
+<a id="__codelineno-73-2" name="__codelineno-73-2" href="#__codelineno-73-2"></a><span class="w">    </span><span class="k">Function</span><span class="w"> </span><span class="nf">moyenne</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-73-3" name="__codelineno-73-3" href="#__codelineno-73-3"></a><span class="w">    </span><span class="k">Function</span><span class="w"> </span><span class="nf">écartType</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Double</span>
+<a id="__codelineno-73-4" name="__codelineno-73-4" href="#__codelineno-73-4"></a><span class="k">End</span><span class="w"> </span><span class="k">Interface</span>
 </code></pre></div>
 <p>Dit betekent dat de klasse <em>notesStats</em> twee methoden moet hebben met de namen <em>moyenne</em> en <em>écartType,</em> met de handtekening zoals aangegeven in de interface <em>Istats</em>. De klasse <em>notesStats</em> ziet er als volgt uit:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3194,7 +3194,7 @@
 
 <p>Het gemiddelde <em>_moyenne</em> en de standaardafwijking <em>_ecartType</em> worden berekend zodra het object wordt aangemaakt. Daarom hoeven de methoden <em>moyenne</em> en <em>écartType</em> alleen de waarde van de attributen <em>_moyenne</em> en <em>_ecartType</em> terug te geven. Beide methoden geven -1 terug als de tabel met leerlingen leeg is.</p>
 <p>De volgende testklasse:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3222,7 +3222,7 @@
 <a id="__codelineno-74-2" name="__codelineno-74-2" href="#__codelineno-74-2"></a>matière=anglais, notes=([paul,14],[nicole,16],[jacques,18]),moyenne=16,écart-type=1,63299316185545
 </code></pre></div>
 <p>De klasse <em>notesStats</em> had de methoden <em>moyenne</em> en <em>écartType</em> heel goed voor zichzelf kunnen implementeren zonder aan te geven dat ze de interface <em>Istats</em> implementeerde. Wat is het nut van interfaces? Het is als volgt: een functie kan als formele parameter een waarde van het type van een interface I accepteren. Elk object van een klasse C dat de interface I implementeert, kan dan als effectieve parameter van deze functie dienen. Laten we het volgende voorbeeld bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3264,7 +3264,7 @@
 </code></pre></div>
 
 <p>De interface <em>Iexemple</em> definieert twee methoden: <em>ajouter</em> en <em>soustraire</em>. De klassen <em>classe1</em> en <em>classe2</em> implementeren deze interface. Merk op dat deze klassen verder niets doen, dit om het voorbeeld eenvoudig te houden. Laten we nu het volgende voorbeeld bekijken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3346,7 +3346,7 @@
 </code></pre></div>
 
 <p>Laten we ter illustratie in een naamruimte onze eerder besproken klasse <em>personne</em> aanmaken. We kiezen <em>istia.st</em> als naamruimte. De klasse <em>personne</em> wordt dan:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3389,7 +3389,7 @@
 <a id="__codelineno-83-3" name="__codelineno-83-3" href="#__codelineno-83-3"></a>11/03/2004  18:27               610 personne.vb
 </code></pre></div>
 <p>Laten we nu de klasse <em>personne</em> in een testklasse gebruiken:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3414,7 +3414,7 @@
 </code></pre></div>
 
 <p>hebben we de naamruimte <em>istia.st</em> geïmporteerd met een <em>imports</em>-clausule:</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Imports</span> istia.st</span></span>
 </code></pre></div>
 
@@ -3462,7 +3462,7 @@
 </code></pre></div>
 <p>wat resulteert in de belasting I = 0,65 * R - 49062 * nbParts.</p>
 <p>De klasse <strong>„impot“</strong> wordt als volgt gedefinieerd:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
@@ -3515,7 +3515,7 @@
 </code></pre></div>
 
 <p>Er wordt een <strong>belastingobject</strong> aangemaakt met de gegevens die nodig zijn om de belasting van een belastingplichtige te berekenen. Dit is het vaste deel van het object. Zodra dit object is aangemaakt, kan de methode **<code>calculer**</code> herhaaldelijk worden aangeroepen om de belasting van de belastingplichtige te berekenen op basis van zijn burgerlijke staat (gehuwd of ongehuwd), het aantal kinderen en zijn jaarsalaris. Een testprogramma zou er als volgt uit kunnen zien:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vb.net">
 <span class="odt-code-line"><span class="odt-code-line-content">&#x27; opties</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Strict</span> <span style="color:#0000ff">On</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">Option</span> <span style="color:#0000ff">Explicit</span> <span style="color:#0000ff">On</span> </span></span>
